@@ -1,0 +1,83 @@
+LAST SEEN   TYPE     REASON              OBJECT                          MESSAGE
+60m         Normal   ScalingReplicaSet   deployment/backend              Scaled up replica set backend-665fd9cf6b from 0 to 2
+60m         Normal   SuccessfulCreate    replicaset/backend-665fd9cf6b   Created pod: backend-665fd9cf6b-tvq7s
+60m         Normal   SuccessfulCreate    replicaset/backend-665fd9cf6b   Created pod: backend-665fd9cf6b-v6h8r
+60m         Normal   Pulled              pod/backend-665fd9cf6b-v6h8r    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+60m         Normal   Scheduled           pod/backend-665fd9cf6b-v6h8r    Successfully assigned forum-dotnet/backend-665fd9cf6b-v6h8r to forum
+60m         Normal   Scheduled           pod/backend-665fd9cf6b-tvq7s    Successfully assigned forum-dotnet/backend-665fd9cf6b-tvq7s to forum
+60m         Normal   Pulled              pod/backend-665fd9cf6b-tvq7s    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+60m         Normal   Started             pod/backend-665fd9cf6b-v6h8r    Container started
+60m         Normal   Created             pod/backend-665fd9cf6b-v6h8r    Container created
+60m         Normal   Started             pod/backend-665fd9cf6b-tvq7s    Container started
+60m         Normal   Created             pod/backend-665fd9cf6b-tvq7s    Container created
+58m         Normal   Pulled              pod/db-seed-benchmark-kmgmd     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+58m         Normal   Scheduled           pod/db-seed-benchmark-kmgmd     Successfully assigned forum-dotnet/db-seed-benchmark-kmgmd to forum
+58m         Normal   Created             pod/db-seed-benchmark-kmgmd     Container created
+58m         Normal   SuccessfulCreate    job/db-seed-benchmark           Created pod: db-seed-benchmark-kmgmd
+58m         Normal   Started             pod/db-seed-benchmark-kmgmd     Container started
+58m         Normal   Completed           job/db-seed-benchmark           Job completed
+58m         Normal   Scheduled           pod/backend-746d5f4fcf-phq62    Successfully assigned forum-dotnet/backend-746d5f4fcf-phq62 to forum
+58m         Normal   ScalingReplicaSet   deployment/backend              Scaled up replica set backend-746d5f4fcf from 0 to 1
+58m         Normal   SuccessfulCreate    replicaset/backend-746d5f4fcf   Created pod: backend-746d5f4fcf-phq62
+58m         Normal   Started             pod/backend-746d5f4fcf-phq62    Container started
+58m         Normal   Created             pod/backend-746d5f4fcf-phq62    Container created
+58m         Normal   Pulled              pod/backend-746d5f4fcf-phq62    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+58m         Normal   SuccessfulDelete    replicaset/backend-665fd9cf6b   Deleted pod: backend-665fd9cf6b-v6h8r
+58m         Normal   SuccessfulCreate    replicaset/backend-746d5f4fcf   Created pod: backend-746d5f4fcf-7z7rf
+58m         Normal   Pulled              pod/backend-746d5f4fcf-7z7rf    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+58m         Normal   Created             pod/backend-746d5f4fcf-7z7rf    Container created
+58m         Normal   ScalingReplicaSet   deployment/backend              Scaled down replica set backend-665fd9cf6b from 2 to 1
+58m         Normal   ScalingReplicaSet   deployment/backend              Scaled up replica set backend-746d5f4fcf from 1 to 2
+58m         Normal   Scheduled           pod/backend-746d5f4fcf-7z7rf    Successfully assigned forum-dotnet/backend-746d5f4fcf-7z7rf to forum
+58m         Normal   Killing             pod/backend-665fd9cf6b-v6h8r    Stopping container backend
+58m         Normal   Started             pod/backend-746d5f4fcf-7z7rf    Container started
+58m         Normal   ScalingReplicaSet   deployment/backend              Scaled down replica set backend-665fd9cf6b from 1 to 0
+58m         Normal   Killing             pod/backend-665fd9cf6b-tvq7s    Stopping container backend
+58m         Normal   SuccessfulDelete    replicaset/backend-665fd9cf6b   Deleted pod: backend-665fd9cf6b-tvq7s
+46m         Normal   SuccessfulDelete    replicaset/backend-746d5f4fcf   Deleted pod: backend-746d5f4fcf-phq62
+46m         Normal   Killing             pod/backend-746d5f4fcf-phq62    Stopping container backend
+46m         Normal   SuccessfulDelete    replicaset/backend-746d5f4fcf   Deleted pod: backend-746d5f4fcf-7z7rf
+46m         Normal   Killing             pod/backend-746d5f4fcf-7z7rf    Stopping container backend
+46m         Normal   ScalingReplicaSet   deployment/backend              Scaled down replica set backend-746d5f4fcf from 2 to 0
+22m         Normal   SuccessfulCreate    job/db-seed-benchmark           Created pod: db-seed-benchmark-w5qkp
+22m         Normal   Scheduled           pod/db-seed-benchmark-w5qkp     Successfully assigned forum-dotnet/db-seed-benchmark-w5qkp to forum
+22m         Normal   Pulled              pod/db-seed-benchmark-w5qkp     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+22m         Normal   Started             pod/db-seed-benchmark-w5qkp     Container started
+22m         Normal   Created             pod/db-seed-benchmark-w5qkp     Container created
+21m         Normal   NoPods              poddisruptionbudget/backend     No matching pods found
+21m         Normal   Completed           job/db-seed-benchmark           Job completed
+21m         Normal   Scheduled           pod/backend-8d5d7fbb4-z2k9r     Successfully assigned forum-dotnet/backend-8d5d7fbb4-z2k9r to forum
+21m         Normal   ScalingReplicaSet   deployment/backend              Scaled up replica set backend-8d5d7fbb4 from 0 to 2
+21m         Normal   SuccessfulCreate    replicaset/backend-8d5d7fbb4    Created pod: backend-8d5d7fbb4-lj8fz
+21m         Normal   SuccessfulCreate    replicaset/backend-8d5d7fbb4    Created pod: backend-8d5d7fbb4-z2k9r
+21m         Normal   Scheduled           pod/backend-8d5d7fbb4-lj8fz     Successfully assigned forum-dotnet/backend-8d5d7fbb4-lj8fz to forum
+21m         Normal   Created             pod/backend-8d5d7fbb4-lj8fz     Container created
+21m         Normal   Started             pod/backend-8d5d7fbb4-z2k9r     Container started
+21m         Normal   Created             pod/backend-8d5d7fbb4-z2k9r     Container created
+21m         Normal   Pulled              pod/backend-8d5d7fbb4-z2k9r     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+21m         Normal   Pulled              pod/backend-8d5d7fbb4-lj8fz     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+21m         Normal   Started             pod/backend-8d5d7fbb4-lj8fz     Container started
+10m         Normal   Scheduled           pod/db-seed-benchmark-drdfm     Successfully assigned forum-dotnet/db-seed-benchmark-drdfm to forum
+10m         Normal   SuccessfulCreate    job/db-seed-benchmark           Created pod: db-seed-benchmark-drdfm
+10m         Normal   Started             pod/db-seed-benchmark-drdfm     Container started
+10m         Normal   Created             pod/db-seed-benchmark-drdfm     Container created
+10m         Normal   Pulled              pod/db-seed-benchmark-drdfm     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+9m45s       Normal   Completed           job/db-seed-benchmark           Job completed
+9m43s       Normal   ScalingReplicaSet   deployment/backend              Scaled up replica set backend-55f885664c from 0 to 1
+9m43s       Normal   Scheduled           pod/backend-55f885664c-gts8v    Successfully assigned forum-dotnet/backend-55f885664c-gts8v to forum
+9m43s       Normal   SuccessfulCreate    replicaset/backend-55f885664c   Created pod: backend-55f885664c-gts8v
+9m42s       Normal   Started             pod/backend-55f885664c-gts8v    Container started
+9m42s       Normal   Created             pod/backend-55f885664c-gts8v    Container created
+9m42s       Normal   Pulled              pod/backend-55f885664c-gts8v    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+9m30s       Normal   Created             pod/backend-55f885664c-ldrdx    Container created
+9m30s       Normal   SuccessfulCreate    replicaset/backend-55f885664c   Created pod: backend-55f885664c-ldrdx
+9m30s       Normal   ScalingReplicaSet   deployment/backend              Scaled up replica set backend-55f885664c from 1 to 2
+9m30s       Normal   Started             pod/backend-55f885664c-ldrdx    Container started
+9m30s       Normal   Pulled              pod/backend-55f885664c-ldrdx    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+9m30s       Normal   Scheduled           pod/backend-55f885664c-ldrdx    Successfully assigned forum-dotnet/backend-55f885664c-ldrdx to forum
+9m30s       Normal   ScalingReplicaSet   deployment/backend              Scaled down replica set backend-8d5d7fbb4 from 2 to 1
+9m30s       Normal   Killing             pod/backend-8d5d7fbb4-z2k9r     Stopping container backend
+9m30s       Normal   SuccessfulDelete    replicaset/backend-8d5d7fbb4    Deleted pod: backend-8d5d7fbb4-z2k9r
+9m18s       Normal   SuccessfulDelete    replicaset/backend-8d5d7fbb4    Deleted pod: backend-8d5d7fbb4-lj8fz
+9m18s       Normal   ScalingReplicaSet   deployment/backend              Scaled down replica set backend-8d5d7fbb4 from 1 to 0
+9m18s       Normal   Killing             pod/backend-8d5d7fbb4-lj8fz     Stopping container backend

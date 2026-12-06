@@ -1,0 +1,20 @@
+# v5 artifacts, measured 2026-11-22 from the images deployed in minikube (forum-dotnet-api/web:git-1ae3c46 = thesis-v5-a,
+# gomx:bench = gomx:bench-cdabf42 = thesis-v5-b, B start-up log "version":"cdabf42"); gzip -9 like the v3 campaign (04-static).
+# A first load = files of the "/page" entry of .next/app-build-manifest.json (method of scripts/artifact-size.sh);
+# B first load = the stylesheet and scripts the community page links (<link styles.css>, bridge.js, forum.js; Alpine bridge removed in v5).
+container_image_size_bytes{image="forum-dotnet-api:git-1ae3c46"} 179059580
+container_image_size_bytes{image="forum-dotnet-web:git-1ae3c46"} 248777409
+container_image_size_bytes{image="gomx:bench-cdabf42"} 45767083
+artifact_size_bytes{side="A",artifact="first_load_js",encoding="raw"} 645987
+artifact_size_bytes{side="A",artifact="first_load_js",encoding="gzip"} 195243
+artifact_size_bytes{side="A",artifact="first_load_css",encoding="gzip"} 16380
+web_assets_total_bytes{side="A",encoding="gzip"} 211623
+artifact_size_bytes{side="B",artifact="styles.css",encoding="raw"} 212004
+artifact_size_bytes{side="B",artifact="styles.css",encoding="gzip"} 31935
+artifact_size_bytes{side="B",artifact="forum.js",encoding="raw"} 112647
+artifact_size_bytes{side="B",artifact="forum.js",encoding="gzip"} 34169
+artifact_size_bytes{side="B",artifact="bridge.js",encoding="raw"} 127423
+artifact_size_bytes{side="B",artifact="bridge.js",encoding="gzip"} 38451
+web_assets_total_bytes{side="B",encoding="gzip"} 104555
+artifact_size_bytes{side="B",artifact="server",encoding="raw"} 43954338
+artifact_size_bytes{side="B",artifact="server",encoding="gzip"} 14976900

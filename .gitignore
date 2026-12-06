@@ -76,3 +76,7 @@ thesis/results/**/logs-before-round/
 thesis/results/Archive.zip
 thesis/results/rounds/LATEST
 thesis/wyniki-huberta/
+# Hubert's raw transfer (2026-11-08): its 3 new rounds were copied into thesis/results/rounds/,
+# the other 18 folders duplicate tracked rounds. Kept locally + in the D: backup tarball.
+thesis/rounds/
+thesis/rounds.zip

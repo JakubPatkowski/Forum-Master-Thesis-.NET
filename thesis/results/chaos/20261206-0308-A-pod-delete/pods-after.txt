@@ -1,0 +1,8 @@
+NAME                        READY   STATUS      RESTARTS         AGE     IP               NODE    NOMINATED NODE   READINESS GATES
+backend-6bfd4c8958-9kmjd    1/1     Running     0                2m20s   10.244.133.142   forum   <none>           <none>
+backend-6bfd4c8958-rnvhm    1/1     Running     0                9m21s   10.244.133.164   forum   <none>           <none>
+frontend-67f77c9848-4p8nj   1/1     Running     5 (6h11m ago)    29d     10.244.133.184   forum   <none>           <none>
+minio-0                     1/1     Running     12 (6h11m ago)   50d     10.244.133.175   forum   <none>           <none>
+minio-create-bucket-8kpr7   0/1     Completed   0                29d     <none>           forum   <none>           <none>
+postgres-0                  1/1     Running     3 (13d ago)      27d     10.244.133.134   forum   <none>           <none>
+rabbitmq-0                  1/1     Running     10 (13d ago)     29d     10.244.133.179   forum   <none>           <none>

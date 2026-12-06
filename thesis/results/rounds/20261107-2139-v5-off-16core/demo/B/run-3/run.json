@@ -1,0 +1,51 @@
+{
+  "target": "b",
+  "profile": "demo",
+  "repeat": 3,
+  "position_in_pair": 2,
+  "started_epoch": 1794087811,
+  "finished_epoch": 1794088319,
+  "seed_before": {
+    "users": 800,
+    "threads": 1612,
+    "comments": 9044,
+    "reactions": 15031,
+    "messages": 2003
+  },
+  "seed_after": {
+    "users": 800,
+    "threads": 2725,
+    "comments": 13116,
+    "reactions": 19293,
+    "messages": 3551
+  },
+  "write_check": {
+    "comments": {
+      "accepted": 4072,
+      "new_rows": 4072
+    },
+    "threads": {
+      "accepted": 1113,
+      "new_rows": 1113
+    },
+    "messages": {
+      "accepted": 1548,
+      "new_rows": 1548
+    }
+  },
+  "checks_failed": 0,
+  "checks_failed_pct": 0,
+  "pod_restarts_during_run": [],
+  "k6_cpu": {
+    "mean_pct": 21.0,
+    "peak_pct": 45.0,
+    "judged_mean_pct": 21.0,
+    "judged_peak_pct": 45.0,
+    "judged_until_epoch": null,
+    "host_cores": 16,
+    "peak_limit_pct": 400.0,
+    "rule": "whole run"
+  },
+  "valid": true,
+  "invalid_reasons": []
+}

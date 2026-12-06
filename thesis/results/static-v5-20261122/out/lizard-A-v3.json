@@ -1,0 +1,194 @@
+{
+ "ALL": {
+  "core_incl_tests": {
+   "files": 696,
+   "nloc": 34677,
+   "functions": 2777,
+   "ccn_sum": 5146,
+   "ccn_gt10": 37,
+   "max_ccn": 28,
+   "ccn_per_kloc": 148.4,
+   "share_ccn_gt10_pct": 1.33,
+   "avg_ccn": 1.85
+  },
+  "prod_only": {
+   "files": 617,
+   "nloc": 27082,
+   "functions": 2101,
+   "ccn_sum": 4284,
+   "ccn_gt10": 37,
+   "max_ccn": 28,
+   "max_fn": "frontend/src/app/t/[id]/page.tsx:49 ThreadPage",
+   "ccn_per_kloc": 158.2,
+   "share_ccn_gt10_pct": 1.76,
+   "avg_ccn": 2.04
+  },
+  "tests_only": {
+   "files": 79,
+   "nloc": 7595,
+   "functions": 676,
+   "ccn_sum": 862,
+   "ccn_gt10": 0,
+   "max_ccn": 8,
+   "max_fn": "frontend/e2e/helpers.ts:212 (anonymous)",
+   "ccn_per_kloc": 113.5,
+   "share_ccn_gt10_pct": 0.0,
+   "avg_ccn": 1.28
+  }
+ },
+ "C#": {
+  "core_incl_tests": {
+   "files": 565,
+   "nloc": 23964,
+   "functions": 1532,
+   "ccn_sum": 2741,
+   "ccn_gt10": 11,
+   "max_ccn": 17,
+   "ccn_per_kloc": 114.4,
+   "share_ccn_gt10_pct": 0.72,
+   "avg_ccn": 1.79
+  },
+  "prod_only": {
+   "files": 507,
+   "nloc": 17983,
+   "functions": 1065,
+   "ccn_sum": 2140,
+   "ccn_gt10": 11,
+   "max_ccn": 17,
+   "max_fn": "backend/src/Modules/Social/Forum.Modules.Social/Infrastructure/Seeding/SocialSeeder.cs:102 SocialSeeder::SeedDemoCastAsync",
+   "ccn_per_kloc": 119.0,
+   "share_ccn_gt10_pct": 1.03,
+   "avg_ccn": 2.01
+  },
+  "tests_only": {
+   "files": 58,
+   "nloc": 5981,
+   "functions": 467,
+   "ccn_sum": 601,
+   "ccn_gt10": 0,
+   "max_ccn": 8,
+   "max_fn": "backend/tests/Forum.IntegrationTests/ObservabilityFlowTests.cs:30 ObservabilityFlowTests::Domain_metrics_appear_on_the_prometheus_endpoint_after_real_traffic",
+   "ccn_per_kloc": 100.5,
+   "share_ccn_gt10_pct": 0.0,
+   "avg_ccn": 1.29
+  }
+ },
+ "TSX": {
+  "core_incl_tests": {
+   "files": 73,
+   "nloc": 6691,
+   "functions": 650,
+   "ccn_sum": 1474,
+   "ccn_gt10": 21,
+   "max_ccn": 28,
+   "ccn_per_kloc": 220.3,
+   "share_ccn_gt10_pct": 3.23,
+   "avg_ccn": 2.27
+  },
+  "prod_only": {
+   "files": 71,
+   "nloc": 6564,
+   "functions": 618,
+   "ccn_sum": 1440,
+   "ccn_gt10": 21,
+   "max_ccn": 28,
+   "max_fn": "frontend/src/app/t/[id]/page.tsx:49 ThreadPage",
+   "ccn_per_kloc": 219.4,
+   "share_ccn_gt10_pct": 3.4,
+   "avg_ccn": 2.33
+  },
+  "tests_only": {
+   "files": 2,
+   "nloc": 127,
+   "functions": 32,
+   "ccn_sum": 34,
+   "ccn_gt10": 0,
+   "max_ccn": 2,
+   "max_fn": "frontend/src/components/markdown/MarkdownView.test.tsx:18 (anonymous)",
+   "ccn_per_kloc": 267.7,
+   "share_ccn_gt10_pct": 0.0,
+   "avg_ccn": 1.06
+  }
+ },
+ "TypeScript": {
+  "core_incl_tests": {
+   "files": 58,
+   "nloc": 4022,
+   "functions": 595,
+   "ccn_sum": 931,
+   "ccn_gt10": 5,
+   "max_ccn": 16,
+   "ccn_per_kloc": 231.5,
+   "share_ccn_gt10_pct": 0.84,
+   "avg_ccn": 1.56
+  },
+  "prod_only": {
+   "files": 39,
+   "nloc": 2535,
+   "functions": 418,
+   "ccn_sum": 704,
+   "ccn_gt10": 5,
+   "max_ccn": 16,
+   "max_fn": "frontend/src/lib/realtime/invalidation.ts:17 applyNotificationInvalidation",
+   "ccn_per_kloc": 277.7,
+   "share_ccn_gt10_pct": 1.2,
+   "avg_ccn": 1.68
+  },
+  "tests_only": {
+   "files": 19,
+   "nloc": 1487,
+   "functions": 177,
+   "ccn_sum": 227,
+   "ccn_gt10": 0,
+   "max_ccn": 8,
+   "max_fn": "frontend/e2e/helpers.ts:212 (anonymous)",
+   "ccn_per_kloc": 152.7,
+   "share_ccn_gt10_pct": 0.0,
+   "avg_ccn": 1.28
+  }
+ },
+ "_skipped_non_lizard": 0,
+ "_top10_prod_ccn": [
+  [
+   28,
+   "frontend/src/app/t/[id]/page.tsx:49 ThreadPage"
+  ],
+  [
+   24,
+   "frontend/src/components/social/GroupDetailPanel.tsx:50 GroupDetailPanel"
+  ],
+  [
+   23,
+   "frontend/src/components/compose/ComposeThreadModal.tsx:51 ComposeThreadModal"
+  ],
+  [
+   22,
+   "frontend/src/app/c/[slug]/page.tsx:41 CategoryPage"
+  ],
+  [
+   19,
+   "frontend/src/components/social/ChatWindow.tsx:45 ChatWindow"
+  ],
+  [
+   19,
+   "frontend/src/components/comments/CommentNode.tsx:41 CommentNode"
+  ],
+  [
+   19,
+   "frontend/src/components/category/CategoryModal.tsx:59 CategoryModal"
+  ],
+  [
+   17,
+   "frontend/src/app/social/page.tsx:73 SocialPageInner"
+  ],
+  [
+   17,
+   "backend/src/Modules/Social/Forum.Modules.Social/Infrastructure/Seeding/SocialSeeder.cs:102 SocialSeeder::SeedDemoCastAsync"
+  ],
+  [
+   16,
+   "frontend/src/lib/realtime/notification-href.ts:10 notificationHref"
+  ]
+ ],
+ "_lizard_version": "1.26.1"
+}

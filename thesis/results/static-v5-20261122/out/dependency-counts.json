@@ -1,0 +1,40 @@
+{
+ "A-v3": {
+  "nuget_central_package_versions": 42,
+  "npm_direct": {
+   "dependencies": 9,
+   "devDependencies": 15
+  },
+  "npm_lockfile_packages": 669
+ },
+ "B-v3": {
+  "go_modules": {
+   "direct": 29,
+   "indirect": 105
+  },
+  "bun_direct": {
+   "dependencies": 9,
+   "devDependencies": 27
+  },
+  "bun_lock_packages": 1320
+ },
+ "A-v5": {
+  "nuget_central_package_versions": 43,
+  "npm_direct": {
+   "dependencies": 9,
+   "devDependencies": 15
+  },
+  "npm_lockfile_packages": 669
+ },
+ "B-v5": {
+  "go_modules": {
+   "direct": 34,
+   "indirect": 108
+  },
+  "bun_direct": {
+   "dependencies": 6,
+   "devDependencies": 29
+  },
+  "bun_lock_packages": 1276
+ }
+}

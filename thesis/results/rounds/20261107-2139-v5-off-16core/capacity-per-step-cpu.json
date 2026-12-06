@@ -1,0 +1,226 @@
+{
+  "A": [
+    {
+      "step": "c01",
+      "offered_jps": 25,
+      "achieved_jps": 25,
+      "p95_ms": 21,
+      "db_cores": 0.109,
+      "app_cores_2_replicas": 0.235,
+      "ingress_cores": 0.037,
+      "repeats": 3
+    },
+    {
+      "step": "c02",
+      "offered_jps": 50,
+      "achieved_jps": 50,
+      "p95_ms": 17,
+      "db_cores": 0.175,
+      "app_cores_2_replicas": 0.307,
+      "ingress_cores": 0.06,
+      "repeats": 3
+    },
+    {
+      "step": "c03",
+      "offered_jps": 100,
+      "achieved_jps": 100,
+      "p95_ms": 11,
+      "db_cores": 0.262,
+      "app_cores_2_replicas": 0.442,
+      "ingress_cores": 0.094,
+      "repeats": 3
+    },
+    {
+      "step": "c04",
+      "offered_jps": 150,
+      "achieved_jps": 150,
+      "p95_ms": 10,
+      "db_cores": 0.357,
+      "app_cores_2_replicas": 0.705,
+      "ingress_cores": 0.134,
+      "repeats": 3
+    },
+    {
+      "step": "c05",
+      "offered_jps": 200,
+      "achieved_jps": 200,
+      "p95_ms": 10,
+      "db_cores": 0.468,
+      "app_cores_2_replicas": 0.873,
+      "ingress_cores": 0.183,
+      "repeats": 3
+    },
+    {
+      "step": "c06",
+      "offered_jps": 250,
+      "achieved_jps": 249.385,
+      "p95_ms": 96.9,
+      "db_cores": 0.604,
+      "app_cores_2_replicas": 1.203,
+      "ingress_cores": 0.226,
+      "repeats": 3
+    },
+    {
+      "step": "c07",
+      "offered_jps": 300,
+      "achieved_jps": 299.585,
+      "p95_ms": 134.7,
+      "db_cores": 0.777,
+      "app_cores_2_replicas": 1.58,
+      "ingress_cores": 0.281,
+      "repeats": 3
+    },
+    {
+      "step": "c08",
+      "offered_jps": 350,
+      "achieved_jps": 348.889,
+      "p95_ms": 361.1,
+      "db_cores": 0.948,
+      "app_cores_2_replicas": 1.373,
+      "ingress_cores": 0.342,
+      "repeats": 3
+    },
+    {
+      "step": "c09",
+      "offered_jps": 400,
+      "achieved_jps": 357.541,
+      "p95_ms": 1667.7,
+      "db_cores": 1.0,
+      "app_cores_2_replicas": 1.275,
+      "ingress_cores": 0.347,
+      "repeats": 3
+    },
+    {
+      "step": "c10",
+      "offered_jps": 450,
+      "achieved_jps": 341.326,
+      "p95_ms": 1808.9,
+      "db_cores": 0.907,
+      "app_cores_2_replicas": 1.17,
+      "ingress_cores": 0.305,
+      "repeats": 3
+    },
+    {
+      "step": "c11",
+      "offered_jps": 500,
+      "achieved_jps": 349.704,
+      "p95_ms": 1799.7,
+      "db_cores": 0.999,
+      "app_cores_2_replicas": 1.136,
+      "ingress_cores": 0.331,
+      "repeats": 3
+    }
+  ],
+  "B": [
+    {
+      "step": "c01",
+      "offered_jps": 25,
+      "achieved_jps": 25,
+      "p95_ms": 15,
+      "db_cores": 0.057,
+      "app_cores_2_replicas": 0.046,
+      "ingress_cores": 0.035,
+      "repeats": 3
+    },
+    {
+      "step": "c02",
+      "offered_jps": 50,
+      "achieved_jps": 50,
+      "p95_ms": 11,
+      "db_cores": 0.092,
+      "app_cores_2_replicas": 0.081,
+      "ingress_cores": 0.067,
+      "repeats": 3
+    },
+    {
+      "step": "c03",
+      "offered_jps": 100,
+      "achieved_jps": 100,
+      "p95_ms": 9,
+      "db_cores": 0.15,
+      "app_cores_2_replicas": 0.141,
+      "ingress_cores": 0.126,
+      "repeats": 3
+    },
+    {
+      "step": "c04",
+      "offered_jps": 150,
+      "achieved_jps": 150,
+      "p95_ms": 8,
+      "db_cores": 0.198,
+      "app_cores_2_replicas": 0.173,
+      "ingress_cores": 0.165,
+      "repeats": 3
+    },
+    {
+      "step": "c05",
+      "offered_jps": 200,
+      "achieved_jps": 200,
+      "p95_ms": 8,
+      "db_cores": 0.256,
+      "app_cores_2_replicas": 0.232,
+      "ingress_cores": 0.216,
+      "repeats": 3
+    },
+    {
+      "step": "c06",
+      "offered_jps": 250,
+      "achieved_jps": 250,
+      "p95_ms": 9,
+      "db_cores": 0.329,
+      "app_cores_2_replicas": 0.294,
+      "ingress_cores": 0.249,
+      "repeats": 3
+    },
+    {
+      "step": "c07",
+      "offered_jps": 300,
+      "achieved_jps": 299.889,
+      "p95_ms": 16.3,
+      "db_cores": 0.396,
+      "app_cores_2_replicas": 0.338,
+      "ingress_cores": 0.318,
+      "repeats": 3
+    },
+    {
+      "step": "c08",
+      "offered_jps": 350,
+      "achieved_jps": 350,
+      "p95_ms": 13.6,
+      "db_cores": 0.478,
+      "app_cores_2_replicas": 0.413,
+      "ingress_cores": 0.375,
+      "repeats": 3
+    },
+    {
+      "step": "c09",
+      "offered_jps": 400,
+      "achieved_jps": 397.548,
+      "p95_ms": 167.2,
+      "db_cores": 0.631,
+      "app_cores_2_replicas": 0.479,
+      "ingress_cores": 0.439,
+      "repeats": 3
+    },
+    {
+      "step": "c10",
+      "offered_jps": 450,
+      "achieved_jps": 448.911,
+      "p95_ms": 178.3,
+      "db_cores": 0.763,
+      "app_cores_2_replicas": 0.579,
+      "ingress_cores": 0.434,
+      "repeats": 3
+    },
+    {
+      "step": "c11",
+      "offered_jps": 500,
+      "achieved_jps": 492.867,
+      "p95_ms": 697.8,
+      "db_cores": 0.921,
+      "app_cores_2_replicas": 0.651,
+      "ingress_cores": 0.588,
+      "repeats": 3
+    }
+  ]
+}

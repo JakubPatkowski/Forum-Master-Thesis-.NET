@@ -1,0 +1,157 @@
+LAST SEEN   TYPE      REASON                         OBJECT                       MESSAGE
+9m4s        Normal    Scheduled                      pod/gomx-6dd44568b4-qs7b4    Successfully assigned gomx/gomx-6dd44568b4-qs7b4 to forum
+2m40s       Normal    Scheduled                      pod/gomx-6dd44568b4-xb9xp    Successfully assigned gomx/gomx-6dd44568b4-xb9xp to forum
+2m40s       Normal    Scheduled                      pod/gomx-6dd44568b4-t74pn    Successfully assigned gomx/gomx-6dd44568b4-t74pn to forum
+9m14s       Normal    Scheduled                      pod/gomx-6dd44568b4-sk45j    Successfully assigned gomx/gomx-6dd44568b4-sk45j to forum
+3m46s       Normal    Scheduled                      pod/gomx-6dd44568b4-wb92p    Successfully assigned gomx/gomx-6dd44568b4-wb92p to forum
+13d         Normal    SandboxChanged                 pod/postgres-0               Pod sandbox changed, it will be killed and re-created.
+13d         Normal    SandboxChanged                 pod/gomx-5599f5b976-r442m    Pod sandbox changed, it will be killed and re-created.
+13d         Normal    SandboxChanged                 pod/gomx-5599f5b976-v65d9    Pod sandbox changed, it will be killed and re-created.
+13d         Normal    SandboxChanged                 pod/redis-677c94c855-xnc42   Pod sandbox changed, it will be killed and re-created.
+13d         Normal    SandboxChanged                 pod/minio-0                  Pod sandbox changed, it will be killed and re-created.
+13d         Normal    Pulled                         pod/gomx-5599f5b976-r442m    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+13d         Normal    Pulled                         pod/gomx-5599f5b976-v65d9    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+13d         Normal    Created                        pod/gomx-5599f5b976-v65d9    Container created
+13d         Normal    Started                        pod/gomx-5599f5b976-r442m    Container started
+13d         Normal    Started                        pod/gomx-5599f5b976-v65d9    Container started
+13d         Normal    Created                        pod/gomx-5599f5b976-r442m    Container created
+13d         Normal    Pulled                         pod/gomx-5599f5b976-v65d9    Container image "gomx:bench" already present on machine and can be accessed by the pod
+13d         Normal    Pulled                         pod/gomx-5599f5b976-r442m    Container image "gomx:bench" already present on machine and can be accessed by the pod
+13d         Normal    Started                        pod/gomx-5599f5b976-v65d9    Container started
+13d         Normal    Created                        pod/gomx-5599f5b976-v65d9    Container created
+13d         Normal    Created                        pod/gomx-5599f5b976-r442m    Container created
+13d         Normal    Started                        pod/gomx-5599f5b976-r442m    Container started
+13d         Normal    Sync                           ingress/gomx                 Scheduled for sync
+13d         Warning   Unhealthy                      pod/gomx-5599f5b976-v65d9    Liveness probe failed: Get "http://10.244.133.152:8080/healthz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy                      pod/postgres-0               Liveness probe failed: command timed out: "pg_isready -U gomx -d gomx" timed out after 5s
+13d         Warning   Unhealthy                      pod/minio-0                  Liveness probe failed: Get "http://10.244.133.157:9000/minio/health/live": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-v65d9    Pod "gomx"/"gomx-5599f5b976-v65d9" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+13d         Warning   Unhealthy                      pod/gomx-5599f5b976-v65d9    Readiness probe failed: Get "http://10.244.133.152:8080/readyz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy                      pod/redis-677c94c855-xnc42   Liveness probe failed: command timed out: "redis-cli ping" timed out after 5s
+13d         Warning   Unhealthy                      pod/gomx-5599f5b976-r442m    Liveness probe failed: Get "http://10.244.133.136:8080/healthz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   NodeNotReady                   pod/postgres-0               Node is not ready
+13d         Warning   NodeNotReady                   pod/redis-677c94c855-xnc42   Node is not ready
+13d         Warning   NodeNotReady                   pod/gomx-5599f5b976-r442m    Node is not ready
+13d         Warning   NodeNotReady                   pod/gomx-5599f5b976-v65d9    Node is not ready
+13d         Warning   NodeNotReady                   pod/minio-0                  Node is not ready
+13d         Normal    TaintManagerEviction           pod/gomx-5599f5b976-v65d9    Cancelling deletion of Pod gomx/gomx-5599f5b976-v65d9
+13d         Normal    TaintManagerEviction           pod/gomx-5599f5b976-r442m    Cancelling deletion of Pod gomx/gomx-5599f5b976-r442m
+13d         Normal    TaintManagerEviction           pod/minio-0                  Cancelling deletion of Pod gomx/minio-0
+13d         Normal    TaintManagerEviction           pod/redis-677c94c855-xnc42   Cancelling deletion of Pod gomx/redis-677c94c855-xnc42
+13d         Normal    TaintManagerEviction           pod/postgres-0               Cancelling deletion of Pod gomx/postgres-0
+13d         Normal    Killing                        pod/postgres-0               Container postgres failed liveness probe, will be restarted
+13d         Normal    Created                        pod/postgres-0               Container created
+13d         Normal    Pulled                         pod/postgres-0               Container image "docker.io/library/postgres:18" already present on machine and can be accessed by the pod
+13d         Normal    Started                        pod/postgres-0               Container started
+13d         Warning   Unhealthy                      pod/redis-677c94c855-xnc42   Readiness probe failed: command timed out: "redis-cli ping" timed out after 5s
+13d         Warning   Unhealthy                      pod/gomx-5599f5b976-r442m    Readiness probe failed: HTTP probe failed with statuscode: 503
+13d         Normal    Killing                        pod/redis-677c94c855-xnc42   Container redis failed liveness probe, will be restarted
+13d         Normal    Pulled                         pod/redis-677c94c855-xnc42   Container image "docker.io/library/redis:7-alpine" already present on machine and can be accessed by the pod
+13d         Normal    Created                        pod/redis-677c94c855-xnc42   Container created
+13d         Normal    Started                        pod/redis-677c94c855-xnc42   Container started
+13d         Warning   Unhealthy                      pod/gomx-5599f5b976-v65d9    Readiness probe failed: HTTP probe failed with statuscode: 503
+13d         Warning   Unhealthy                      pod/redis-677c94c855-xnc42   Readiness probe errored and resulted in unknown state: rpc error: code = Unknown desc = container not running (2d9efceb67cf6fb3b03e416396dd8101548e2dc006216c40c0f91faed812b71e)
+13d         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-v65d9    Pod "gomx"/"gomx-5599f5b976-v65d9" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+13d         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-r442m    Pod "gomx"/"gomx-5599f5b976-r442m" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+13d         Warning   Unhealthy                      pod/minio-0                  Readiness probe failed: Get "http://10.244.133.157:9000/minio/health/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy                      pod/postgres-0               Readiness probe failed: command timed out: "pg_isready -U gomx -d gomx" timed out after 5s
+13d         Normal    Killing                        pod/minio-0                  Container minio failed liveness probe, will be restarted
+13d         Normal    Pulled                         pod/minio-0                  Container image "docker.io/minio/minio:RELEASE.2025-09-07T16-13-09Z" already present on machine and can be accessed by the pod
+13d         Warning   Unhealthy                      pod/gomx-5599f5b976-r442m    Readiness probe failed: Get "http://10.244.133.136:8080/readyz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Normal    Created                        pod/minio-0                  Container created
+13d         Normal    Started                        pod/minio-0                  Container started
+11m         Normal    SandboxChanged                 pod/postgres-0               Pod sandbox changed, it will be killed and re-created.
+11m         Normal    SandboxChanged                 pod/redis-677c94c855-xnc42   Pod sandbox changed, it will be killed and re-created.
+11m         Normal    SandboxChanged                 pod/minio-0                  Pod sandbox changed, it will be killed and re-created.
+11m         Normal    SandboxChanged                 pod/gomx-5599f5b976-r442m    Pod sandbox changed, it will be killed and re-created.
+11m         Normal    Started                        pod/postgres-0               Container started
+11m         Normal    Created                        pod/postgres-0               Container created
+11m         Normal    Pulled                         pod/postgres-0               Container image "docker.io/library/postgres:18" already present on machine and can be accessed by the pod
+11m         Normal    SandboxChanged                 pod/gomx-5599f5b976-v65d9    Pod sandbox changed, it will be killed and re-created.
+11m         Normal    Started                        pod/redis-677c94c855-xnc42   Container started
+11m         Normal    Created                        pod/redis-677c94c855-xnc42   Container created
+11m         Normal    Pulled                         pod/redis-677c94c855-xnc42   Container image "docker.io/library/redis:7-alpine" already present on machine and can be accessed by the pod
+11m         Normal    Pulled                         pod/minio-0                  Container image "docker.io/minio/minio:RELEASE.2025-09-07T16-13-09Z" already present on machine and can be accessed by the pod
+11m         Normal    Created                        pod/minio-0                  Container created
+11m         Normal    Created                        pod/gomx-5599f5b976-v65d9    Container created
+11m         Normal    Started                        pod/gomx-5599f5b976-r442m    Container started
+11m         Normal    Started                        pod/minio-0                  Container started
+11m         Normal    Pulled                         pod/gomx-5599f5b976-r442m    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+11m         Normal    Started                        pod/gomx-5599f5b976-v65d9    Container started
+11m         Normal    Created                        pod/gomx-5599f5b976-r442m    Container created
+11m         Normal    Pulled                         pod/gomx-5599f5b976-v65d9    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+10m         Normal    Created                        pod/gomx-5599f5b976-v65d9    Container created
+10m         Normal    Started                        pod/gomx-5599f5b976-v65d9    Container started
+10m         Normal    Pulled                         pod/gomx-5599f5b976-v65d9    Container image "gomx:bench" already present on machine and can be accessed by the pod
+10m         Normal    Started                        pod/gomx-5599f5b976-r442m    Container started
+10m         Normal    Created                        pod/gomx-5599f5b976-r442m    Container created
+10m         Normal    Pulled                         pod/gomx-5599f5b976-r442m    Container image "gomx:bench" already present on machine and can be accessed by the pod
+10m         Normal    Sync                           ingress/gomx                 Scheduled for sync
+9m15s       Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-sk45j
+9m14s       Normal    Pulled                         pod/gomx-6dd44568b4-sk45j    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+9m14s       Normal    Created                        pod/gomx-6dd44568b4-sk45j    Container created
+9m14s       Normal    Started                        pod/gomx-6dd44568b4-sk45j    Container started
+9m13s       Normal    Started                        pod/gomx-6dd44568b4-sk45j    Container started
+9m13s       Normal    Created                        pod/gomx-6dd44568b4-sk45j    Container created
+9m13s       Normal    Pulled                         pod/gomx-6dd44568b4-sk45j    Container image "gomx:bench" already present on machine and can be accessed by the pod
+9m4s        Normal    ScalingReplicaSet              deployment/gomx              Scaled up replica set gomx-6dd44568b4 from 1 to 2
+9m4s        Normal    Created                        pod/gomx-6dd44568b4-qs7b4    Container created
+9m4s        Normal    Pulled                         pod/gomx-6dd44568b4-qs7b4    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+9m4s        Normal    Killing                        pod/gomx-5599f5b976-r442m    Stopping container gomx
+9m4s        Normal    ScalingReplicaSet              deployment/gomx              Scaled down replica set gomx-5599f5b976 from 2 to 1
+9m4s        Normal    SuccessfulDelete               replicaset/gomx-5599f5b976   Deleted pod: gomx-5599f5b976-r442m
+9m4s        Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-qs7b4
+9m3s        Normal    Created                        pod/gomx-6dd44568b4-qs7b4    Container created
+9m3s        Normal    Started                        pod/gomx-6dd44568b4-qs7b4    Container started
+9m3s        Normal    Pulled                         pod/gomx-6dd44568b4-qs7b4    Container image "gomx:bench" already present on machine and can be accessed by the pod
+9m3s        Normal    Started                        pod/gomx-6dd44568b4-qs7b4    Container started
+9m1s        Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-r442m    Pod "gomx"/"gomx-5599f5b976-r442m" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+9m          Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-r442m    Pod "gomx"/"gomx-5599f5b976-r442m" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+8m53s       Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-v65d9    Pod "gomx"/"gomx-5599f5b976-v65d9" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+8m53s       Normal    Killing                        pod/gomx-5599f5b976-v65d9    Stopping container gomx
+8m53s       Normal    ScalingReplicaSet              deployment/gomx              Scaled down replica set gomx-5599f5b976 from 1 to 0
+8m53s       Normal    SuccessfulDelete               replicaset/gomx-5599f5b976   Deleted pod: gomx-5599f5b976-v65d9
+8m50s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-sk45j    Pod "gomx"/"gomx-6dd44568b4-sk45j" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+8m50s       Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-sk45j
+8m50s       Normal    ScalingReplicaSet              deployment/gomx              Scaled down replica set gomx-6dd44568b4 from 2 to 0
+8m50s       Normal    Killing                        pod/gomx-6dd44568b4-qs7b4    Stopping container gomx
+8m50s       Normal    Killing                        pod/gomx-6dd44568b4-sk45j    Stopping container gomx
+8m50s       Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-qs7b4
+8m50s       Warning   Unhealthy                      pod/gomx-5599f5b976-v65d9    Readiness probe failed: Get "http://10.244.133.133:8080/readyz": dial tcp 10.244.133.133:8080: connect: connection refused
+8m49s       Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-v65d9    Pod "gomx"/"gomx-5599f5b976-v65d9" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+8m46s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-sk45j    Pod "gomx"/"gomx-6dd44568b4-sk45j" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+8m46s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-qs7b4    Pod "gomx"/"gomx-6dd44568b4-qs7b4" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+8m46s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-qs7b4    Pod "gomx"/"gomx-6dd44568b4-qs7b4" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+3m46s       Normal    ScalingReplicaSet              deployment/gomx              Scaled up replica set gomx-6dd44568b4 from 0 to 1
+3m46s       Normal    Pulled                         pod/gomx-6dd44568b4-wb92p    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+3m46s       Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-wb92p
+3m45s       Normal    Pulled                         pod/gomx-6dd44568b4-wb92p    Container image "gomx:bench" already present on machine and can be accessed by the pod
+3m45s       Normal    Started                        pod/gomx-6dd44568b4-wb92p    Container started
+3m45s       Normal    Created                        pod/gomx-6dd44568b4-wb92p    Container created
+3m44s       Normal    Created                        pod/gomx-6dd44568b4-wb92p    Container created
+3m44s       Normal    Started                        pod/gomx-6dd44568b4-wb92p    Container started
+2m56s       Warning   Unhealthy                      pod/gomx-6dd44568b4-wb92p    Startup probe failed: Get "http://10.244.133.188:8080/healthz": dial tcp 10.244.133.188:8080: connect: connection refused
+2m45s       Normal    ScalingReplicaSet              deployment/gomx              Scaled down replica set gomx-6dd44568b4 from 1 to 0
+2m45s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-wb92p    Pod "gomx"/"gomx-6dd44568b4-wb92p" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+2m45s       Normal    Killing                        pod/gomx-6dd44568b4-wb92p    Stopping container gomx
+2m45s       Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-wb92p
+2m41s       Normal    NoPods                         poddisruptionbudget/gomx     No matching pods found
+2m41s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-wb92p    Pod "gomx"/"gomx-6dd44568b4-wb92p" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+2m40s       Normal    ScalingReplicaSet              deployment/gomx              Scaled up replica set gomx-6dd44568b4 from 0 to 2
+2m40s       Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-xb9xp
+2m40s       Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-t74pn
+2m39s       Normal    Started                        pod/gomx-6dd44568b4-xb9xp    Container started
+2m39s       Normal    Created                        pod/gomx-6dd44568b4-xb9xp    Container created
+2m39s       Normal    Pulled                         pod/gomx-6dd44568b4-t74pn    Container image "gomx:bench" already present on machine and can be accessed by the pod
+2m39s       Normal    Created                        pod/gomx-6dd44568b4-t74pn    Container created
+2m39s       Normal    Created                        pod/gomx-6dd44568b4-xb9xp    Container created
+2m39s       Normal    Pulled                         pod/gomx-6dd44568b4-xb9xp    Container image "gomx:bench" already present on machine and can be accessed by the pod
+2m39s       Normal    Started                        pod/gomx-6dd44568b4-t74pn    Container started
+2m39s       Normal    Pulled                         pod/gomx-6dd44568b4-t74pn    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+2m39s       Normal    Pulled                         pod/gomx-6dd44568b4-xb9xp    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+2m39s       Normal    Created                        pod/gomx-6dd44568b4-t74pn    Container created
+2m38s       Normal    Started                        pod/gomx-6dd44568b4-t74pn    Container started
+2m38s       Normal    Started                        pod/gomx-6dd44568b4-xb9xp    Container started
+2m29s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-xb9xp    Pod "gomx"/"gomx-6dd44568b4-xb9xp" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+2m28s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-xb9xp    Pod "gomx"/"gomx-6dd44568b4-xb9xp" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+2m28s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-t74pn    Pod "gomx"/"gomx-6dd44568b4-t74pn" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.

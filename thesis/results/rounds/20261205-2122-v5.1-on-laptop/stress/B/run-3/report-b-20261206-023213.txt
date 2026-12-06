@@ -1,0 +1,39 @@
+
+target=b  profile=stress  mix=v2  harness=h7-2026-11-06  base=https://gomx.local  reads=anonymous  htmx=boosted
+http_reqs=86009  p95=30ms  p99=97ms  failed=0.00%  checks_failed=0 (0.00%)  (scenario 390s, setup excluded)
+
+endpoint          count    avg    med  p(95)  p(99)    max      ok  failed
+login               200     17     17     18     19     21       0       0
+communities        5956      5      3     15     49    187    5956       0
+space_page        22242      7      4     19     56    391   22242       0
+space_feed         6665      7      4     18     50    180    6665       0
+thread            14730      7      4     22     67    585   14730       0
+search             8038     12      8     28     66    475    8038       0
+profile            1500      7      3     19     74    162    1500       0
+comment_create     7313     17      7     57    238    564    7313       0
+vote               8867     14      6     48    204    676    8867       0
+upload             2225     42     18    107    421   2112    2225       0
+upload_poll        2389      5      2     18     62    175    2389       0
+thread_create      2225     15      9     38     92    403    2225       0
+dm_send            2986     16      7     50    191    388    2986       0
+probe_comment       400     42     35     91    134    160     400       0
+setup               273      4      4      6      6     11       0       0
+
+journey    count   /sec    med  p(95)  p(99)   (duration ms; /sec over the scenario window)
+J1         22242  57.03      6     27     75
+J2         14730  37.77      4     23     67
+J3          7313  18.75      7     57    238
+J4          2225   5.71    185    448    818
+J5          8867  22.74      6     48    204
+J6          8038  20.61      9     28     66
+J7          1500   3.85      4     20     74
+J8           120   0.31      0      0      0
+J9          2986   7.66      8     51    192
+nav         5956  15.27      3     15     50
+core journeys (without J4): med=6ms  p95=30ms  p99=101ms  — the headline latency (B's J4 waits ≥ 1 s for its upload poll by design)
+
+ws: subscribed=160  notifications=397432  errors=0  early_close=0
+ws receipt probes: sent=400  received=400  late=0  lost=0  unresolved=0  loss=0%  latency med=44ms p95=109ms max=165ms  (write request start → matching push; A floor = outbox relay poll)
+
+all thresholds passed
+

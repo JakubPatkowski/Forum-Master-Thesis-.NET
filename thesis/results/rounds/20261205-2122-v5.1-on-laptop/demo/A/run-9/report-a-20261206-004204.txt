@@ -1,0 +1,46 @@
+
+target=a  profile=demo  mix=v2  harness=h7-2026-11-06  base=https://forum.local  reads=anonymous
+http_reqs=78425  p95=12ms  p99=23ms  failed=0.00%  checks_failed=0 (0.00%)  (scenario 420s, setup excluded)
+
+endpoint          count    avg    med  p(95)  p(99)    max      ok  failed
+login               200    113    105    137    413    439       0       0
+categories         3076      3      2      7     14     76    3076       0
+feed              14731      5      5     10     18    104   14731       0
+thread             7733      4      3      8     15     67    7733       0
+comments           7733      5      4     10     21     95    7733       0
+reactions_batch   22464      3      2      6     12     67   22464       0
+search             4290      7      6     12     21     89    4290       0
+comment_create     3807      9      7     17     58    252    3807       0
+thread_create      1115      9      8     16     26     49    1115       0
+reaction_add       4456     10      8     19     58    176    4456       0
+reaction_remove     111     10      8     23     39     57     111       0
+file_initiate      1115      5      4     10     37    100    1115       0
+file_put           1115     11      9     16     56    241    1115       0
+file_commit        1115     12     11     20     36    124    1115       0
+file_attach        1115      9      7     16     27     69    1115       0
+dm_open             425      7      6     14     22     80     425       0
+dm_send            1664     11      9     21     50    186    1664       0
+probe_comment       220     19     15     46     73     77     220       0
+user_stats          814      4      3      8     19     42     814       0
+user_threads        814      5      4      8     17     49     814       0
+ticket               80     11      7     45     49     54      80       0
+setup               232      5      4     11     11     13       0       0
+
+journey    count   /sec    med  p(95)  p(99)   (duration ms; /sec over the scenario window)
+J1         11369  27.07      9     24     40
+J2          7733  18.41      8     17     34
+J3          3807   9.06      7     18     59
+J4          1115   2.65     43     80    150
+J5          4567  10.87      8     20     57
+J6          4290  10.21      6     12     21
+J7           814   1.94      4     10     23
+J8            60   0.14      0      0      0
+J9          1664   3.96     11     26     57
+nav         3076   7.32      3      7     14
+core journeys (without J4): med=8ms  p95=20ms  p99=39ms  — the headline latency (B's J4 waits ≥ 1 s for its upload poll by design)
+
+ws: subscribed=80  notifications=34154  errors=0  early_close=0
+ws receipt probes: sent=220  received=220  late=0  lost=0  unresolved=0  loss=0%  latency med=28ms p95=73ms max=98ms  (write request start → matching push; A floor = outbox relay poll)
+
+all thresholds passed
+

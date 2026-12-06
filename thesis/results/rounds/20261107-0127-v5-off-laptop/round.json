@@ -1,6 +1,6 @@
 {
   "label": "v5-off-laptop",
-  "plan": "demo:8,stress:2,capacity:2",
+  "plan": "demo:10,stress:3,capacity:2",
   "started_epoch": 1794011243.014056,
   "cooldown_s": 60,
   "reseed_each_run": true,
@@ -17,5 +17,12 @@
     "real_spa": false,
     "read_cache": "off",
     "k6_env": []
-  }
+  },
+  "resumed_epochs": [
+    1794103722.0326009
+  ],
+  "plans": [
+    "demo:10,stress:3,capacity:2",
+    "demo:10,stress:3,capacity:2"
+  ]
 }

@@ -1,0 +1,12 @@
+[
+ {
+  "fault": "pod-crash",
+  "at_epoch": 1794112331,
+  "detail": "gomx-5599f5b976-nc72p killed (grace 0, force)"
+ },
+ {
+  "fault": "db-restart",
+  "at_epoch": 1794112513,
+  "detail": "postgres-0 deleted (StatefulSet recreates it)"
+ }
+]

@@ -1,0 +1,131 @@
+{
+ "trivy-a-v3.json": {
+  "vulns_total": 0,
+  "vulns_by_severity": {},
+  "vulns": [],
+  "secrets": 0,
+  "misconfig_total": 5,
+  "misconfig": [
+   "HIGH KSV-0014 Root file system is not read-only (k8s/gomx-bench/app-patch.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (k8s/gomx-bench/postgres-patch.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (k8s/rabbitmq/statefulset.yaml)",
+   "HIGH KSV-0118 Default security context configured (k8s/gomx-bench/app-patch.yaml)",
+   "HIGH KSV-0118 Default security context configured (k8s/gomx-bench/app-patch.yaml)"
+  ],
+  "created": "2026-11-22T15:23:28.805092054+01:00",
+  "targets": [
+   "backend/Directory.Packages.props (packages-props)",
+   "frontend/package-lock.json (npm)",
+   "frontend/src-tauri/Cargo.lock (cargo)"
+  ]
+ },
+ "trivy-a-v5.json": {
+  "vulns_total": 0,
+  "vulns_by_severity": {},
+  "vulns": [],
+  "secrets": 0,
+  "misconfig_total": 5,
+  "misconfig": [
+   "HIGH KSV-0014 Root file system is not read-only (k8s/gomx-bench/app-patch.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (k8s/gomx-bench/postgres-patch.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (k8s/rabbitmq/statefulset.yaml)",
+   "HIGH KSV-0118 Default security context configured (k8s/gomx-bench/app-patch.yaml)",
+   "HIGH KSV-0118 Default security context configured (k8s/gomx-bench/app-patch.yaml)"
+  ],
+  "created": "2026-11-22T15:23:37.104370768+01:00",
+  "targets": [
+   "backend/Directory.Packages.props (packages-props)",
+   "frontend/package-lock.json (npm)",
+   "frontend/src-tauri/Cargo.lock (cargo)"
+  ]
+ },
+ "trivy-b-v3.json": {
+  "vulns_total": 1,
+  "vulns_by_severity": {
+   "HIGH": 1
+  },
+  "vulns": [
+   "HIGH golang.org/x/net@v0.61.0 fix 0.62.0 CVE-2026-78661 [go.mod]"
+  ],
+  "secrets": 0,
+  "misconfig_total": 5,
+  "misconfig": [
+   "HIGH DS-0002 Image user should not be 'root' (ci/e2e.Dockerfile)",
+   "HIGH KSV-0014 Root file system is not read-only (deploy/k8s/bench/app-patch.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (deploy/k8s/bench/postgres-patch.yaml)",
+   "HIGH KSV-0118 Default security context configured (deploy/k8s/bench/app-patch.yaml)",
+   "HIGH KSV-0118 Default security context configured (deploy/k8s/bench/app-patch.yaml)"
+  ],
+  "created": "2026-11-22T15:23:41.697971407+01:00",
+  "targets": [
+   "bun.lock (bun)",
+   "go.mod (gomod)",
+   "src-tauri/Cargo.lock (cargo)"
+  ]
+ },
+ "trivy-b-v5.json": {
+  "vulns_total": 1,
+  "vulns_by_severity": {
+   "HIGH": 1
+  },
+  "vulns": [
+   "HIGH golang.org/x/net@v0.61.0 fix 0.62.0 CVE-2026-78661 [go.mod]"
+  ],
+  "secrets": 0,
+  "misconfig_total": 6,
+  "misconfig": [
+   "HIGH DS-0002 Image user should not be 'root' (ci/e2e.Dockerfile)",
+   "HIGH KSV-0014 Root file system is not read-only (deploy/k8s/base/pgbouncer.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (deploy/k8s/bench/app-patch.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (deploy/k8s/bench/postgres-patch.yaml)",
+   "HIGH KSV-0118 Default security context configured (deploy/k8s/bench/app-patch.yaml)",
+   "HIGH KSV-0118 Default security context configured (deploy/k8s/bench/app-patch.yaml)"
+  ],
+  "created": "2026-11-22T15:23:44.778504867+01:00",
+  "targets": [
+   "bun.lock (bun)",
+   "go.mod (gomod)",
+   "src-tauri/Cargo.lock (cargo)"
+  ]
+ },
+ "trivy-report-A.json": {
+  "vulns_total": 0,
+  "vulns_by_severity": {},
+  "vulns": [],
+  "secrets": 0,
+  "misconfig_total": 5,
+  "misconfig": [
+   "HIGH KSV-0014 Root file system is not read-only (k8s/gomx-bench/app-patch.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (k8s/gomx-bench/postgres-patch.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (k8s/rabbitmq/statefulset.yaml)",
+   "HIGH KSV-0118 Default security context configured (k8s/gomx-bench/app-patch.yaml)",
+   "HIGH KSV-0118 Default security context configured (k8s/gomx-bench/app-patch.yaml)"
+  ],
+  "created": "2026-10-25T02:57:03.821982159+01:00",
+  "targets": [
+   "backend/Directory.Packages.props (packages-props)",
+   "frontend/package-lock.json (npm)",
+   "frontend/src-tauri/Cargo.lock (cargo)"
+  ]
+ },
+ "trivy-report-B.json": {
+  "vulns_total": 0,
+  "vulns_by_severity": {},
+  "vulns": [],
+  "secrets": 0,
+  "misconfig_total": 5,
+  "misconfig": [
+   "HIGH DS-0002 Image user should not be 'root' (ci/e2e.Dockerfile)",
+   "HIGH KSV-0014 Root file system is not read-only (deploy/k8s/bench/app-patch.yaml)",
+   "HIGH KSV-0014 Root file system is not read-only (deploy/k8s/bench/postgres-patch.yaml)",
+   "HIGH KSV-0118 Default security context configured (deploy/k8s/bench/app-patch.yaml)",
+   "HIGH KSV-0118 Default security context configured (deploy/k8s/bench/app-patch.yaml)"
+  ],
+  "created": "2026-10-25T02:57:37.671516342+01:00",
+  "targets": [
+   "bun.lock (bun)",
+   "go.mod (gomod)",
+   "src-tauri/Cargo.lock (cargo)"
+  ]
+ }
+}

@@ -404,6 +404,39 @@ READ-CACHE-CONTRACT §7 rows signed.
   → `make ab-chaos ARGS="--target a|b --fault both"` × 3 per side → `--fault pod-delete` × 3 per side if time remains.
   The capacity runs of the 0127 archive stay in it but are not data (swap); laptop capacity comes from the new round.
 
+### 8.4 Where the v5 results are (state 2026-12-06)
+
+All archives below were measured on the frozen tags (`thesis-v5-a` / `thesis-v5.1-a` = same app tree, `thesis-v5-b`).
+Raw k6 point streams and logs are gitignored; they live on disk and in the D: backups listed at the end.
+
+| Archive | Host | What | Valid | Status |
+|---|---|---|---|---|
+| `thesis/results/rounds/20261107-2139-v5-off-16core/` | Hubert, 16 cores | cache OFF, demo:8, stress:2, capacity:3 | 26/26 | **main table**; top-up to demo:10, stress:3 (`--resume`) owed by Hubert |
+| `…/rounds/20261107-1623-v5-gate-off-16c/` | Hubert | gate for the round above | 2/2 | |
+| `…/rounds/20261107-2029-v5-off-16core-ABORTED-baloo-io/` | Hubert | aborted (desktop indexer I/O) | – | evidence only, not data |
+| `…/rounds/20261107-0127-v5-off-laptop/` | laptop | cache OFF, demo:10, stress:3, capacity:2 (top-up 2026-11-08) | 30/30 | complete; its capacity runs are not data (swap) |
+| `…/rounds/20261108-0005-v5.1-gate-off-laptop/` | laptop | gate | 2/2 | |
+| `…/rounds/20261108-0017-v5.1-capacity-laptop/` | laptop | capacity:3 under the memory gate | 3/6 | not H2 data (k6 RSS pushes the host into swap) |
+| `…/rounds/20261205-2109-v5.1-gate-on-laptop/` | laptop | gate, cache ON | 2/2 | |
+| `…/rounds/20261205-2122-v5.1-on-laptop/` | laptop | cache ON, demo:10, stress:3 | 26/26 | complete, one attempt; B/A ratios equal to the OFF round |
+| `thesis/results/chaos/20261108-0422…0527-{A,B}-both/` | laptop | pod-crash + db-restart, 3 per side | 6/6 | complete |
+| `thesis/results/chaos/20261206-0242…0345-{A,B}-pod-delete/` | laptop | pod-delete, 3 per side, cache OFF | 6/6 | complete |
+| `thesis/results/static-v5-20261122/` | – | H3 static metrics (cloc, trivy, lizard) on the v5 tags | – | complete |
+
+- Cache hit ratios are not in `REPORT.md`; the cache-ON night computed them from Prometheus over the k6 window
+  (`~/ab-session-logs/night-20261205/cache_hits.py`): feed ≈ 52 %, comments ≈ 0.5 %, search ≈ 1 %, the same on A and B.
+- Night reports (Polish, outside the repo): `~/ab-session-logs/night-20261205/SESJA.md`,
+  `~/ab-session-logs/20261108-0002-laptop-v5.1.md`.
+- Hubert's raw transfer `thesis/rounds.zip` (unpacked in `thesis/rounds/`, both gitignored): only the three
+  `20261107-*16c*` folders were new; they were copied into `thesis/results/rounds/`.
+- D: backups: `D:\StudiaMagisterka\backup-wyniki\2026-12-06\` (the cache-ON night) and
+  `D:\StudiaMagisterka\backup-wyniki\2026-12-06-pelna\thesis-results-20261206.tar.gz` (all of `thesis/results`
+  incl. ignored raw files, `thesis/rounds.zip`, `~/ab-session-logs`; 4 794 files, SHA-256 `074a801c…`).
+- Before another laptop night: A's MinIO keeps every J4 upload across reseeds (23 GB on 2026-12-06, ≈ 6 GB per
+  night); empty the `forum` bucket first. A results-only commit on top of `thesis-v5.1-a` keeps the provenance
+  check green (it compares `backend/ frontend/ Dockerfile .dockerignore`), but a night script that demands
+  `git describe --exact-match` = the tag must compare those paths instead.
+
 ### 8.1 Runbook for the v2 round (next session)
 
 1. Rebuild + deploy both images from the current trees (the seeders changed): A `make mk-deploy` (production

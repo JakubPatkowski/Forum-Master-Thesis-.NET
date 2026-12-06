@@ -1,0 +1,109 @@
+LAST SEEN   TYPE      REASON                         OBJECT                            MESSAGE
+53m         Warning   FailedCreatePodSandBox         pod/rabbitmq-0                    Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "e6486614240bdd26e68756cb6d28c66ed9884224264e44292e051f7792f8b7e9": plugin type="calico" failed (add): error creating calico client: host must be a URL or a host:port pair: "https://[10.96.0.1]:443"
+53m         Warning   FailedCreatePodSandBox         pod/postgres-0                    Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "3b19d33151a65183b1e98b53a9b82986a3b71c48732a6da863a42f1196f8f1b4": plugin type="calico" failed (add): error creating calico client: host must be a URL or a host:port pair: "https://[10.96.0.1]:443"
+53m         Warning   FailedCreatePodSandBox         pod/minio-0                       Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "9e0cf268a82676f2f22a42cf5c85db4b5180f92d47332cef2b1d40acb56134a4": plugin type="calico" failed (add): error creating calico client: host must be a URL or a host:port pair: "https://[10.96.0.1]:443"
+53m         Normal    SandboxChanged                 pod/postgres-0                    Pod sandbox changed, it will be killed and re-created.
+53m         Normal    Started                        pod/postgres-0                    Container started
+53m         Normal    Created                        pod/postgres-0                    Container created
+53m         Normal    Pulled                         pod/postgres-0                    Container image "postgres:18" already present on machine and can be accessed by the pod
+53m         Normal    SandboxChanged                 pod/rabbitmq-0                    Pod sandbox changed, it will be killed and re-created.
+53m         Normal    Pulled                         pod/rabbitmq-0                    Container image "rabbitmq:4-management" already present on machine and can be accessed by the pod
+53m         Normal    Created                        pod/rabbitmq-0                    Container created
+53m         Normal    Started                        pod/rabbitmq-0                    Container started
+53m         Normal    SandboxChanged                 pod/minio-0                       Pod sandbox changed, it will be killed and re-created.
+53m         Normal    Pulled                         pod/minio-0                       Container image "minio/minio:RELEASE.2025-09-07T16-13-09Z" already present on machine and can be accessed by the pod
+53m         Normal    Created                        pod/minio-0                       Container created
+53m         Normal    Started                        pod/minio-0                       Container started
+52m         Normal    SuccessfulCreate               job/minio-create-bucket           Created pod: minio-create-bucket-xdg2t
+52m         Normal    Scheduled                      pod/minio-create-bucket-xdg2t     Successfully assigned forum-dotnet/minio-create-bucket-xdg2t to forum
+52m         Normal    Started                        pod/minio-create-bucket-xdg2t     Container started
+52m         Normal    Pulled                         pod/minio-create-bucket-xdg2t     Container image "minio/mc:RELEASE.2025-08-13T08-35-41Z" already present on machine and can be accessed by the pod
+52m         Normal    Created                        pod/minio-create-bucket-xdg2t     Container created
+52m         Normal    SuccessfulCreate               job/db-migrate                    Created pod: db-migrate-rsqw6
+52m         Normal    Completed                      job/minio-create-bucket           Job completed
+52m         Normal    Scheduled                      pod/db-migrate-rsqw6              Successfully assigned forum-dotnet/db-migrate-rsqw6 to forum
+52m         Normal    Pulled                         pod/db-migrate-rsqw6              Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+52m         Normal    Started                        pod/db-migrate-rsqw6              Container started
+52m         Normal    Created                        pod/db-migrate-rsqw6              Container created
+52m         Normal    Scheduled                      pod/db-seed-benchmark-mbxgf       Successfully assigned forum-dotnet/db-seed-benchmark-mbxgf to forum
+52m         Normal    SuccessfulCreate               job/db-seed-benchmark             Created pod: db-seed-benchmark-mbxgf
+52m         Normal    Completed                      job/db-migrate                    Job completed
+52m         Normal    Created                        pod/db-seed-benchmark-mbxgf       Container created
+52m         Normal    Started                        pod/db-seed-benchmark-mbxgf       Container started
+52m         Normal    Pulled                         pod/db-seed-benchmark-mbxgf       Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+52m         Normal    SuccessfulCreate               replicaset/backend-844c57544b     Created pod: backend-844c57544b-l2ckl
+52m         Normal    ScalingReplicaSet              deployment/backend                Scaled up replica set backend-844c57544b from 0 to 1
+52m         Normal    Scheduled                      pod/backend-844c57544b-l2ckl      Successfully assigned forum-dotnet/backend-844c57544b-l2ckl to forum
+52m         Normal    Completed                      job/db-seed-benchmark             Job completed
+52m         Normal    Pulled                         pod/backend-844c57544b-l2ckl      Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+52m         Normal    Created                        pod/backend-844c57544b-l2ckl      Container created
+52m         Normal    Started                        pod/backend-844c57544b-l2ckl      Container started
+52m         Normal    ScalingReplicaSet              deployment/frontend               Scaled up replica set frontend-56f5c59558 from 0 to 1
+52m         Normal    SuccessfulCreate               replicaset/frontend-56f5c59558    Created pod: frontend-56f5c59558-q5m2s
+52m         Normal    Scheduled                      pod/frontend-56f5c59558-q5m2s     Successfully assigned forum-dotnet/frontend-56f5c59558-q5m2s to forum
+52m         Normal    Started                        pod/frontend-56f5c59558-q5m2s     Container started
+52m         Normal    Created                        pod/frontend-56f5c59558-q5m2s     Container created
+52m         Normal    Pulled                         pod/frontend-56f5c59558-q5m2s     Container image "forum-dotnet-web:git-1ae3c46" already present on machine and can be accessed by the pod
+51m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/backend   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+51m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/backend   failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+50m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/backend   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+50m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/backend   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+13m         Normal    Scheduled                      pod/minio-create-bucket-v4bvr     Successfully assigned forum-dotnet/minio-create-bucket-v4bvr to forum
+13m         Normal    SuccessfulCreate               job/minio-create-bucket           Created pod: minio-create-bucket-v4bvr
+13m         Normal    Pulled                         pod/minio-create-bucket-v4bvr     Container image "minio/mc:RELEASE.2025-08-13T08-35-41Z" already present on machine and can be accessed by the pod
+13m         Normal    Created                        pod/minio-create-bucket-v4bvr     Container created
+13m         Normal    Started                        pod/minio-create-bucket-v4bvr     Container started
+13m         Normal    SuccessfulCreate               job/db-migrate                    Created pod: db-migrate-d2lrf
+13m         Normal    Scheduled                      pod/db-migrate-d2lrf              Successfully assigned forum-dotnet/db-migrate-d2lrf to forum
+13m         Normal    Completed                      job/minio-create-bucket           Job completed
+13m         Normal    Started                        pod/db-migrate-d2lrf              Container started
+13m         Normal    Created                        pod/db-migrate-d2lrf              Container created
+13m         Normal    Pulled                         pod/db-migrate-d2lrf              Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+13m         Normal    Completed                      job/db-migrate                    Job completed
+13m         Normal    SuccessfulCreate               job/db-seed-benchmark             Created pod: db-seed-benchmark-s4xsh
+13m         Normal    Scheduled                      pod/db-seed-benchmark-s4xsh       Successfully assigned forum-dotnet/db-seed-benchmark-s4xsh to forum
+13m         Normal    Pulled                         pod/db-seed-benchmark-s4xsh       Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+13m         Normal    Started                        pod/db-seed-benchmark-s4xsh       Container started
+13m         Normal    Created                        pod/db-seed-benchmark-s4xsh       Container created
+12m         Normal    Completed                      job/db-seed-benchmark             Job completed
+12m         Normal    Sync                           ingress/minio                     Scheduled for sync
+12m         Normal    Sync                           ingress/forum                     Scheduled for sync
+4m10s       Normal    SuccessfulCreate               replicaset/backend-585d5d95c4     Created pod: backend-585d5d95c4-2cfgd
+4m10s       Normal    SuccessfulCreate               replicaset/backend-585d5d95c4     Created pod: backend-585d5d95c4-mld8k
+4m10s       Normal    Scheduled                      pod/backend-585d5d95c4-mld8k      Successfully assigned forum-dotnet/backend-585d5d95c4-mld8k to forum
+4m10s       Normal    ScalingReplicaSet              deployment/backend                Scaled up replica set backend-585d5d95c4 from 0 to 1
+4m10s       Normal    ScalingReplicaSet              deployment/backend                Scaled up replica set backend-585d5d95c4 from 1 to 2
+4m10s       Normal    Scheduled                      pod/backend-585d5d95c4-2cfgd      Successfully assigned forum-dotnet/backend-585d5d95c4-2cfgd to forum
+4m9s        Normal    Created                        pod/backend-585d5d95c4-mld8k      Container created
+4m9s        Normal    Started                        pod/backend-585d5d95c4-2cfgd      Container started
+4m9s        Normal    Created                        pod/backend-585d5d95c4-2cfgd      Container created
+4m9s        Normal    Pulled                         pod/backend-585d5d95c4-mld8k      Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+4m9s        Normal    Started                        pod/backend-585d5d95c4-mld8k      Container started
+4m9s        Normal    Pulled                         pod/backend-585d5d95c4-2cfgd      Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+3m58s       Normal    SuccessfulDelete               replicaset/backend-844c57544b     Deleted pod: backend-844c57544b-l2ckl
+3m58s       Normal    ScalingReplicaSet              deployment/backend                Scaled down replica set backend-844c57544b from 1 to 0
+3m58s       Normal    Killing                        pod/backend-844c57544b-l2ckl      Stopping container backend
+3m13s       Normal    SuccessfulCreate               job/db-seed-benchmark             Created pod: db-seed-benchmark-gvfkl
+3m13s       Normal    Started                        pod/db-seed-benchmark-gvfkl       Container started
+3m13s       Normal    Scheduled                      pod/db-seed-benchmark-gvfkl       Successfully assigned forum-dotnet/db-seed-benchmark-gvfkl to forum
+3m13s       Normal    Pulled                         pod/db-seed-benchmark-gvfkl       Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+3m13s       Normal    Created                        pod/db-seed-benchmark-gvfkl       Container created
+2m55s       Normal    SuccessfulCreate               replicaset/backend-f88d84764      Created pod: backend-f88d84764-5cct8
+2m55s       Normal    Scheduled                      pod/backend-f88d84764-5cct8       Successfully assigned forum-dotnet/backend-f88d84764-5cct8 to forum
+2m55s       Normal    Completed                      job/db-seed-benchmark             Job completed
+2m55s       Normal    ScalingReplicaSet              deployment/backend                Scaled up replica set backend-f88d84764 from 0 to 1
+2m54s       Normal    Pulled                         pod/backend-f88d84764-5cct8       Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+2m54s       Normal    Created                        pod/backend-f88d84764-5cct8       Container created
+2m54s       Normal    Started                        pod/backend-f88d84764-5cct8       Container started
+2m42s       Normal    Created                        pod/backend-f88d84764-c859k       Container created
+2m42s       Normal    Pulled                         pod/backend-f88d84764-c859k       Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+2m42s       Normal    Scheduled                      pod/backend-f88d84764-c859k       Successfully assigned forum-dotnet/backend-f88d84764-c859k to forum
+2m42s       Normal    Started                        pod/backend-f88d84764-c859k       Container started
+2m42s       Normal    SuccessfulCreate               replicaset/backend-f88d84764      Created pod: backend-f88d84764-c859k
+2m42s       Normal    SuccessfulDelete               replicaset/backend-585d5d95c4     Deleted pod: backend-585d5d95c4-2cfgd
+2m42s       Normal    ScalingReplicaSet              deployment/backend                Scaled down replica set backend-585d5d95c4 from 2 to 1
+2m42s       Normal    Killing                        pod/backend-585d5d95c4-2cfgd      Stopping container backend
+2m42s       Normal    ScalingReplicaSet              deployment/backend                Scaled up replica set backend-f88d84764 from 1 to 2
+2m30s       Normal    Killing                        pod/backend-585d5d95c4-mld8k      Stopping container backend
+2m30s       Normal    ScalingReplicaSet              deployment/backend                Scaled down replica set backend-585d5d95c4 from 1 to 0
+2m30s       Normal    SuccessfulDelete               replicaset/backend-585d5d95c4     Deleted pod: backend-585d5d95c4-mld8k

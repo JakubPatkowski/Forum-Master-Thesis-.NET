@@ -1,0 +1,112 @@
+LAST SEEN   TYPE      REASON                         OBJECT                       MESSAGE
+9m42s       Normal    Scheduled                      pod/gomx-6dd44568b4-cl9ch    Successfully assigned gomx/gomx-6dd44568b4-cl9ch to forum
+47m         Normal    Scheduled                      pod/gomx-6dd44568b4-jrzkx    Successfully assigned gomx/gomx-6dd44568b4-jrzkx to forum
+9m42s       Normal    Scheduled                      pod/gomx-6dd44568b4-dg8kz    Successfully assigned gomx/gomx-6dd44568b4-dg8kz to forum
+60m         Normal    Scheduled                      pod/gomx-6dd44568b4-r4p5z    Successfully assigned gomx/gomx-6dd44568b4-r4p5z to forum
+59m         Normal    Scheduled                      pod/gomx-6dd44568b4-9f95b    Successfully assigned gomx/gomx-6dd44568b4-9f95b to forum
+46m         Normal    Scheduled                      pod/gomx-6dd44568b4-9zz7z    Successfully assigned gomx/gomx-6dd44568b4-9zz7z to forum
+59m         Normal    Scheduled                      pod/gomx-6dd44568b4-nljb7    Successfully assigned gomx/gomx-6dd44568b4-nljb7 to forum
+46m         Normal    Scheduled                      pod/gomx-6dd44568b4-9kdcc    Successfully assigned gomx/gomx-6dd44568b4-9kdcc to forum
+10m         Normal    Scheduled                      pod/gomx-6dd44568b4-rtkzx    Successfully assigned gomx/gomx-6dd44568b4-rtkzx to forum
+60m         Normal    Created                        pod/gomx-6dd44568b4-r4p5z    Container created
+60m         Normal    Started                        pod/gomx-6dd44568b4-r4p5z    Container started
+60m         Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-r4p5z
+60m         Normal    Pulled                         pod/gomx-6dd44568b4-r4p5z    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+60m         Normal    Created                        pod/gomx-6dd44568b4-r4p5z    Container created
+60m         Normal    Started                        pod/gomx-6dd44568b4-r4p5z    Container started
+60m         Normal    Pulled                         pod/gomx-6dd44568b4-r4p5z    Container image "gomx:bench" already present on machine and can be accessed by the pod
+59m         Warning   Unhealthy                      pod/gomx-6dd44568b4-r4p5z    Startup probe failed: Get "http://10.244.133.188:8080/healthz": dial tcp 10.244.133.188:8080: connect: connection refused
+59m         Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-r4p5z
+59m         Normal    Killing                        pod/gomx-6dd44568b4-r4p5z    Stopping container gomx
+59m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-r4p5z    Pod "gomx"/"gomx-6dd44568b4-r4p5z" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+59m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-r4p5z    Pod "gomx"/"gomx-6dd44568b4-r4p5z" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+59m         Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-9f95b
+59m         Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-nljb7
+59m         Normal    Created                        pod/gomx-6dd44568b4-nljb7    Container created
+59m         Normal    Pulled                         pod/gomx-6dd44568b4-9f95b    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+59m         Normal    Pulled                         pod/gomx-6dd44568b4-nljb7    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+59m         Normal    Created                        pod/gomx-6dd44568b4-nljb7    Container created
+59m         Normal    Started                        pod/gomx-6dd44568b4-nljb7    Container started
+59m         Normal    Pulled                         pod/gomx-6dd44568b4-nljb7    Container image "gomx:bench" already present on machine and can be accessed by the pod
+59m         Normal    Created                        pod/gomx-6dd44568b4-9f95b    Container created
+59m         Normal    Started                        pod/gomx-6dd44568b4-nljb7    Container started
+59m         Normal    Started                        pod/gomx-6dd44568b4-9f95b    Container started
+59m         Normal    Pulled                         pod/gomx-6dd44568b4-9f95b    Container image "gomx:bench" already present on machine and can be accessed by the pod
+59m         Normal    Created                        pod/gomx-6dd44568b4-9f95b    Container created
+59m         Normal    Started                        pod/gomx-6dd44568b4-9f95b    Container started
+59m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-nljb7    Pod "gomx"/"gomx-6dd44568b4-nljb7" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+48m         Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-nljb7
+48m         Normal    Killing                        pod/gomx-6dd44568b4-nljb7    Stopping container gomx
+48m         Normal    Killing                        pod/gomx-6dd44568b4-9f95b    Stopping container gomx
+48m         Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-9f95b
+47m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-9f95b    Pod "gomx"/"gomx-6dd44568b4-9f95b" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+47m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-9f95b    Pod "gomx"/"gomx-6dd44568b4-9f95b" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+47m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-nljb7    Pod "gomx"/"gomx-6dd44568b4-nljb7" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+47m         Normal    Created                        pod/gomx-6dd44568b4-jrzkx    Container created
+47m         Normal    Pulled                         pod/gomx-6dd44568b4-jrzkx    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+47m         Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-jrzkx
+47m         Normal    Started                        pod/gomx-6dd44568b4-jrzkx    Container started
+47m         Normal    Created                        pod/gomx-6dd44568b4-jrzkx    Container created
+47m         Normal    Pulled                         pod/gomx-6dd44568b4-jrzkx    Container image "gomx:bench" already present on machine and can be accessed by the pod
+47m         Normal    Started                        pod/gomx-6dd44568b4-jrzkx    Container started
+47m         Warning   Unhealthy                      pod/gomx-6dd44568b4-jrzkx    Startup probe failed: Get "http://10.244.133.156:8080/healthz": dial tcp 10.244.133.156:8080: connect: connection refused
+46m         Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-jrzkx
+46m         Normal    Killing                        pod/gomx-6dd44568b4-jrzkx    Stopping container gomx
+46m         Warning   Unhealthy                      pod/gomx-6dd44568b4-jrzkx    Readiness probe failed: Get "http://10.244.133.156:8080/readyz": dial tcp 10.244.133.156:8080: connect: invalid argument
+46m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-jrzkx    Pod "gomx"/"gomx-6dd44568b4-jrzkx" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+46m         Normal    Created                        pod/gomx-6dd44568b4-9zz7z    Container created
+46m         Normal    Pulled                         pod/gomx-6dd44568b4-9zz7z    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+46m         Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-9zz7z
+46m         Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-9kdcc
+46m         Normal    Started                        pod/gomx-6dd44568b4-9zz7z    Container started
+46m         Normal    Created                        pod/gomx-6dd44568b4-9kdcc    Container created
+46m         Normal    Pulled                         pod/gomx-6dd44568b4-9zz7z    Container image "gomx:bench" already present on machine and can be accessed by the pod
+46m         Normal    Created                        pod/gomx-6dd44568b4-9zz7z    Container created
+46m         Normal    Started                        pod/gomx-6dd44568b4-9kdcc    Container started
+46m         Normal    Created                        pod/gomx-6dd44568b4-9kdcc    Container created
+46m         Normal    Started                        pod/gomx-6dd44568b4-9zz7z    Container started
+46m         Normal    Pulled                         pod/gomx-6dd44568b4-9kdcc    Container image "gomx:bench" already present on machine and can be accessed by the pod
+46m         Normal    Started                        pod/gomx-6dd44568b4-9kdcc    Container started
+46m         Normal    Pulled                         pod/gomx-6dd44568b4-9kdcc    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+35m         Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-9kdcc
+35m         Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-9zz7z
+35m         Normal    Killing                        pod/gomx-6dd44568b4-9kdcc    Stopping container gomx
+35m         Normal    Killing                        pod/gomx-6dd44568b4-9zz7z    Stopping container gomx
+35m         Normal    ScalingReplicaSet              deployment/gomx              Scaled down replica set gomx-6dd44568b4 from 2 to 0
+35m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-9kdcc    Pod "gomx"/"gomx-6dd44568b4-9kdcc" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+35m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-9kdcc    Pod "gomx"/"gomx-6dd44568b4-9kdcc" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+35m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-9zz7z    Pod "gomx"/"gomx-6dd44568b4-9zz7z" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+35m         Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-9zz7z    Pod "gomx"/"gomx-6dd44568b4-9zz7z" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+10m         Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-rtkzx
+10m         Normal    ScalingReplicaSet              deployment/gomx              Scaled up replica set gomx-6dd44568b4 from 0 to 1
+10m         Normal    Started                        pod/gomx-6dd44568b4-rtkzx    Container started
+10m         Normal    Pulled                         pod/gomx-6dd44568b4-rtkzx    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+10m         Normal    Created                        pod/gomx-6dd44568b4-rtkzx    Container created
+10m         Normal    Pulled                         pod/gomx-6dd44568b4-rtkzx    Container image "gomx:bench" already present on machine and can be accessed by the pod
+10m         Normal    Created                        pod/gomx-6dd44568b4-rtkzx    Container created
+10m         Normal    Started                        pod/gomx-6dd44568b4-rtkzx    Container started
+9m59s       Warning   Unhealthy                      pod/gomx-6dd44568b4-rtkzx    Startup probe failed: Get "http://10.244.133.138:8080/healthz": dial tcp 10.244.133.138:8080: connect: connection refused
+9m48s       Normal    ScalingReplicaSet              deployment/gomx              Scaled down replica set gomx-6dd44568b4 from 1 to 0
+9m48s       Normal    SuccessfulDelete               replicaset/gomx-6dd44568b4   Deleted pod: gomx-6dd44568b4-rtkzx
+9m47s       Normal    Killing                        pod/gomx-6dd44568b4-rtkzx    Stopping container gomx
+9m44s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-rtkzx    Pod "gomx"/"gomx-6dd44568b4-rtkzx" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+9m43s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-rtkzx    Pod "gomx"/"gomx-6dd44568b4-rtkzx" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+9m43s       Normal    NoPods                         poddisruptionbudget/gomx     No matching pods found
+9m42s       Normal    Started                        pod/gomx-6dd44568b4-cl9ch    Container started
+9m42s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-cl9ch    Pod "gomx"/"gomx-6dd44568b4-cl9ch" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+9m42s       Normal    Pulled                         pod/gomx-6dd44568b4-cl9ch    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+9m42s       Normal    ScalingReplicaSet              deployment/gomx              Scaled up replica set gomx-6dd44568b4 from 0 to 2
+9m42s       Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-cl9ch
+9m42s       Normal    Created                        pod/gomx-6dd44568b4-cl9ch    Container created
+9m42s       Normal    SuccessfulCreate               replicaset/gomx-6dd44568b4   Created pod: gomx-6dd44568b4-dg8kz
+9m42s       Normal    Pulled                         pod/gomx-6dd44568b4-dg8kz    Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+9m42s       Normal    Created                        pod/gomx-6dd44568b4-dg8kz    Container created
+9m42s       Normal    Started                        pod/gomx-6dd44568b4-dg8kz    Container started
+9m41s       Normal    Started                        pod/gomx-6dd44568b4-cl9ch    Container started
+9m41s       Normal    Created                        pod/gomx-6dd44568b4-cl9ch    Container created
+9m41s       Normal    Pulled                         pod/gomx-6dd44568b4-dg8kz    Container image "gomx:bench" already present on machine and can be accessed by the pod
+9m41s       Normal    Created                        pod/gomx-6dd44568b4-dg8kz    Container created
+9m41s       Normal    Started                        pod/gomx-6dd44568b4-dg8kz    Container started
+9m41s       Normal    Pulled                         pod/gomx-6dd44568b4-cl9ch    Container image "gomx:bench" already present on machine and can be accessed by the pod
+9m31s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-dg8kz    Pod "gomx"/"gomx-6dd44568b4-dg8kz" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+9m31s       Warning   MultiplePodDisruptionBudgets   pod/gomx-6dd44568b4-cl9ch    Pod "gomx"/"gomx-6dd44568b4-cl9ch" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.

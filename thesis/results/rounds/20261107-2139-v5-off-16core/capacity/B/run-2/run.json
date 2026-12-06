@@ -1,0 +1,51 @@
+{
+  "target": "b",
+  "profile": "capacity",
+  "repeat": 2,
+  "position_in_pair": 1,
+  "started_epoch": 1794100811,
+  "finished_epoch": 1794101595,
+  "seed_before": {
+    "users": 800,
+    "threads": 1610,
+    "comments": 9034,
+    "reactions": 15035,
+    "messages": 2009
+  },
+  "seed_after": {
+    "users": 800,
+    "threads": 6468,
+    "comments": 25412,
+    "reactions": 31399,
+    "messages": 8428
+  },
+  "write_check": {
+    "comments": {
+      "accepted": 16378,
+      "new_rows": 16378
+    },
+    "threads": {
+      "accepted": 4858,
+      "new_rows": 4858
+    },
+    "messages": {
+      "accepted": 6419,
+      "new_rows": 6419
+    }
+  },
+  "checks_failed": 0,
+  "checks_failed_pct": 0,
+  "pod_restarts_during_run": [],
+  "k6_cpu": {
+    "mean_pct": 62.0,
+    "peak_pct": 200.4,
+    "judged_mean_pct": 56.5,
+    "judged_peak_pct": 185.6,
+    "judged_until_epoch": 1794101504,
+    "host_cores": 16,
+    "peak_limit_pct": 400.0,
+    "rule": "capacity: samples up to the end of the last healthy step"
+  },
+  "valid": true,
+  "invalid_reasons": []
+}

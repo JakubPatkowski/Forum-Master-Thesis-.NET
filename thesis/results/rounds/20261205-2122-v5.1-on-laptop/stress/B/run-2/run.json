@@ -1,0 +1,62 @@
+{
+  "target": "b",
+  "profile": "stress",
+  "repeat": 2,
+  "position_in_pair": 1,
+  "started_epoch": 1796518586,
+  "finished_epoch": 1796519063,
+  "seed_before": {
+    "users": 800,
+    "threads": 1613,
+    "comments": 9042,
+    "reactions": 15037,
+    "messages": 2017
+  },
+  "seed_after": {
+    "users": 800,
+    "threads": 3895,
+    "comments": 16845,
+    "reactions": 23228,
+    "messages": 5013
+  },
+  "write_check": {
+    "comments": {
+      "accepted": 7803,
+      "new_rows": 7803
+    },
+    "threads": {
+      "accepted": 2282,
+      "new_rows": 2282
+    },
+    "messages": {
+      "accepted": 2996,
+      "new_rows": 2996
+    }
+  },
+  "checks_failed": 0,
+  "checks_failed_pct": 0,
+  "pod_restarts_during_run": [],
+  "k6_cpu": {
+    "mean_pct": 61.5,
+    "peak_pct": 146.8,
+    "judged_mean_pct": 61.5,
+    "judged_peak_pct": 146.8,
+    "judged_until_epoch": null,
+    "host_cores": 8,
+    "peak_limit_pct": 200.0,
+    "rule": "whole run"
+  },
+  "host_mem": {
+    "swap_out_mib": 0.0,
+    "swap_in_mib": 14.4,
+    "mem_available_min_mib": 3887,
+    "swap_used_start_mib": 1434,
+    "swap_used_max_mib": 1434,
+    "samples": 87,
+    "judged_until_epoch": null,
+    "rule": "invalid if swap_in > 64 MiB, swap_out > 512 MiB or MemAvailable < 768 MiB in the judged window"
+  },
+  "provenance_ok": true,
+  "valid": true,
+  "invalid_reasons": []
+}

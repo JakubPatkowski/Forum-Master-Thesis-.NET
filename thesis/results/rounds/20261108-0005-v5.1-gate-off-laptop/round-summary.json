@@ -1,0 +1,2812 @@
+{
+  "round": "20261108-0005-v5.1-gate-off-laptop",
+  "runs": [
+    {
+      "target": "a",
+      "profile": "smoke",
+      "repeat": 1,
+      "position_in_pair": 1,
+      "started_epoch": 1794092877,
+      "finished_epoch": 1794092963,
+      "seed_before": {
+        "users": 800,
+        "threads": 1606,
+        "comments": 9027,
+        "reactions": 15031,
+        "messages": 2010
+      },
+      "seed_after": {
+        "users": 800,
+        "threads": 1620,
+        "comments": 9095,
+        "reactions": 15104,
+        "messages": 2035
+      },
+      "write_check": {
+        "comments": {
+          "accepted": 68,
+          "new_rows": 68
+        },
+        "threads": {
+          "accepted": 14,
+          "new_rows": 14
+        },
+        "messages": {
+          "accepted": 25,
+          "new_rows": 25
+        }
+      },
+      "checks_failed": 0,
+      "checks_failed_pct": 0,
+      "pod_restarts_during_run": [],
+      "k6_cpu": {
+        "mean_pct": 2.5,
+        "peak_pct": 3.8,
+        "judged_mean_pct": 2.5,
+        "judged_peak_pct": 3.8,
+        "judged_until_epoch": null,
+        "host_cores": 8,
+        "peak_limit_pct": 200.0,
+        "rule": "whole run"
+      },
+      "host_mem": {
+        "swap_out_mib": 4.3,
+        "swap_in_mib": 0.2,
+        "mem_available_min_mib": 4157,
+        "swap_used_start_mib": 22,
+        "swap_used_max_mib": 26,
+        "samples": 16,
+        "judged_until_epoch": null,
+        "rule": "invalid if swap_in > 64 MiB, swap_out > 512 MiB or MemAvailable < 768 MiB in the judged window"
+      },
+      "provenance_ok": true,
+      "valid": true,
+      "invalid_reasons": [],
+      "dir": "smoke/A/run-1",
+      "k6": {
+        "cpu_pct_max": 3.8,
+        "cpu_pct_mean": 2.548888888888889,
+        "rss_mib_max": 93
+      }
+    },
+    {
+      "target": "b",
+      "profile": "smoke",
+      "repeat": 1,
+      "position_in_pair": 2,
+      "started_epoch": 1794093202,
+      "finished_epoch": 1794093286,
+      "seed_before": {
+        "users": 800,
+        "threads": 1612,
+        "comments": 9038,
+        "reactions": 15032,
+        "messages": 2016
+      },
+      "seed_after": {
+        "users": 800,
+        "threads": 1634,
+        "comments": 9103,
+        "reactions": 15086,
+        "messages": 2042
+      },
+      "write_check": {
+        "comments": {
+          "accepted": 65,
+          "new_rows": 65
+        },
+        "threads": {
+          "accepted": 22,
+          "new_rows": 22
+        },
+        "messages": {
+          "accepted": 26,
+          "new_rows": 26
+        }
+      },
+      "checks_failed": 0,
+      "checks_failed_pct": 0,
+      "pod_restarts_during_run": [],
+      "k6_cpu": {
+        "mean_pct": 2.8,
+        "peak_pct": 9.7,
+        "judged_mean_pct": 2.8,
+        "judged_peak_pct": 9.7,
+        "judged_until_epoch": null,
+        "host_cores": 8,
+        "peak_limit_pct": 200.0,
+        "rule": "whole run"
+      },
+      "host_mem": {
+        "swap_out_mib": 8.0,
+        "swap_in_mib": 0.3,
+        "mem_available_min_mib": 4405,
+        "swap_used_start_mib": 61,
+        "swap_used_max_mib": 68,
+        "samples": 16,
+        "judged_until_epoch": null,
+        "rule": "invalid if swap_in > 64 MiB, swap_out > 512 MiB or MemAvailable < 768 MiB in the judged window"
+      },
+      "provenance_ok": true,
+      "valid": true,
+      "invalid_reasons": [],
+      "dir": "smoke/B/run-1",
+      "k6": {
+        "cpu_pct_max": 9.666666666666666,
+        "cpu_pct_mean": 2.7688888888888887,
+        "rss_mib_max": 84
+      }
+    }
+  ],
+  "summary": {
+    "smoke/a": {
+      "runs": 1,
+      "journeys": {
+        "J1": {
+          "per_second": {
+            "n": 1,
+            "mean": 2.95,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 2.95,
+            "p25": 2.95,
+            "p75": 2.95,
+            "min": 2.95,
+            "max": 2.95,
+            "values": [
+              2.95
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 9,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 9,
+            "p25": 9,
+            "p75": 9,
+            "min": 9,
+            "max": 9,
+            "values": [
+              9
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 19,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 19,
+            "p25": 19,
+            "p75": 19,
+            "min": 19,
+            "max": 19,
+            "values": [
+              19
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 21,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 21,
+            "p25": 21,
+            "p75": 21,
+            "min": 21,
+            "max": 21,
+            "values": [
+              21
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 177,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 177,
+            "p25": 177,
+            "p75": 177,
+            "min": 177,
+            "max": 177,
+            "values": [
+              177
+            ]
+          }
+        },
+        "J2": {
+          "per_second": {
+            "n": 1,
+            "mean": 1.933,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 1.933,
+            "p25": 1.933,
+            "p75": 1.933,
+            "min": 1.933,
+            "max": 1.933,
+            "values": [
+              1.933
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 6,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 6,
+            "p25": 6,
+            "p75": 6,
+            "min": 6,
+            "max": 6,
+            "values": [
+              6
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 9,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 9,
+            "p25": 9,
+            "p75": 9,
+            "min": 9,
+            "max": 9,
+            "values": [
+              9
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 10,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 10,
+            "p25": 10,
+            "p75": 10,
+            "min": 10,
+            "max": 10,
+            "values": [
+              10
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 116,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 116,
+            "p25": 116,
+            "p75": 116,
+            "min": 116,
+            "max": 116,
+            "values": [
+              116
+            ]
+          }
+        },
+        "J3": {
+          "per_second": {
+            "n": 1,
+            "mean": 1,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "min": 1,
+            "max": 1,
+            "values": [
+              1
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 6,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 6,
+            "p25": 6,
+            "p75": 6,
+            "min": 6,
+            "max": 6,
+            "values": [
+              6
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 10,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 10,
+            "p25": 10,
+            "p75": 10,
+            "min": 10,
+            "max": 10,
+            "values": [
+              10
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 10.409999999999997,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 10.409999999999997,
+            "p25": 10.409999999999997,
+            "p75": 10.409999999999997,
+            "min": 10.409999999999997,
+            "max": 10.409999999999997,
+            "values": [
+              10.409999999999997
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 60,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 60,
+            "p25": 60,
+            "p75": 60,
+            "min": 60,
+            "max": 60,
+            "values": [
+              60
+            ]
+          }
+        },
+        "J4": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.233,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.233,
+            "p25": 0.233,
+            "p75": 0.233,
+            "min": 0.233,
+            "max": 0.233,
+            "values": [
+              0.233
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 39.5,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 39.5,
+            "p25": 39.5,
+            "p75": 39.5,
+            "min": 39.5,
+            "max": 39.5,
+            "values": [
+              39.5
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 82.35,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 82.35,
+            "p25": 82.35,
+            "p75": 82.35,
+            "min": 82.35,
+            "max": 82.35,
+            "values": [
+              82.35
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 82.87,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 82.87,
+            "p25": 82.87,
+            "p75": 82.87,
+            "min": 82.87,
+            "max": 82.87,
+            "values": [
+              82.87
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 14,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 14,
+            "p25": 14,
+            "p75": 14,
+            "min": 14,
+            "max": 14,
+            "values": [
+              14
+            ]
+          }
+        },
+        "J5": {
+          "per_second": {
+            "n": 1,
+            "mean": 1.217,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 1.217,
+            "p25": 1.217,
+            "p75": 1.217,
+            "min": 1.217,
+            "max": 1.217,
+            "values": [
+              1.217
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 7,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 7,
+            "p25": 7,
+            "p75": 7,
+            "min": 7,
+            "max": 7,
+            "values": [
+              7
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 10,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 10,
+            "p25": 10,
+            "p75": 10,
+            "min": 10,
+            "max": 10,
+            "values": [
+              10
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 11.560000000000002,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 11.560000000000002,
+            "p25": 11.560000000000002,
+            "p75": 11.560000000000002,
+            "min": 11.560000000000002,
+            "max": 11.560000000000002,
+            "values": [
+              11.560000000000002
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 73,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 73,
+            "p25": 73,
+            "p75": 73,
+            "min": 73,
+            "max": 73,
+            "values": [
+              73
+            ]
+          }
+        },
+        "J6": {
+          "per_second": {
+            "n": 1,
+            "mean": 1.283,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 1.283,
+            "p25": 1.283,
+            "p75": 1.283,
+            "min": 1.283,
+            "max": 1.283,
+            "values": [
+              1.283
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 7,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 7,
+            "p25": 7,
+            "p75": 7,
+            "min": 7,
+            "max": 7,
+            "values": [
+              7
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 8,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 8,
+            "p25": 8,
+            "p75": 8,
+            "min": 8,
+            "max": 8,
+            "values": [
+              8
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 10.159999999999954,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 10.159999999999954,
+            "p25": 10.159999999999954,
+            "p75": 10.159999999999954,
+            "min": 10.159999999999954,
+            "max": 10.159999999999954,
+            "values": [
+              10.159999999999954
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 77,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 77,
+            "p25": 77,
+            "p75": 77,
+            "min": 77,
+            "max": 77,
+            "values": [
+              77
+            ]
+          }
+        },
+        "J7": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.3,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.3,
+            "p25": 0.3,
+            "p75": 0.3,
+            "min": 0.3,
+            "max": 0.3,
+            "values": [
+              0.3
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 4,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 4,
+            "p25": 4,
+            "p75": 4,
+            "min": 4,
+            "max": 4,
+            "values": [
+              4
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 10.299999999999997,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 10.299999999999997,
+            "p25": 10.299999999999997,
+            "p75": 10.299999999999997,
+            "min": 10.299999999999997,
+            "max": 10.299999999999997,
+            "values": [
+              10.299999999999997
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 11.659999999999997,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 11.659999999999997,
+            "p25": 11.659999999999997,
+            "p75": 11.659999999999997,
+            "min": 11.659999999999997,
+            "max": 11.659999999999997,
+            "values": [
+              11.659999999999997
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 18,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 18,
+            "p25": 18,
+            "p75": 18,
+            "min": 18,
+            "max": 18,
+            "values": [
+              18
+            ]
+          }
+        },
+        "J8": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.067,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.067,
+            "p25": 0.067,
+            "p75": 0.067,
+            "min": 0.067,
+            "max": 0.067,
+            "values": [
+              0.067
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 0,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 0,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 0,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 4,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 4,
+            "p25": 4,
+            "p75": 4,
+            "min": 4,
+            "max": 4,
+            "values": [
+              4
+            ]
+          }
+        },
+        "J9": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.417,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.417,
+            "p25": 0.417,
+            "p75": 0.417,
+            "min": 0.417,
+            "max": 0.417,
+            "values": [
+              0.417
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 12,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 12,
+            "p25": 12,
+            "p75": 12,
+            "min": 12,
+            "max": 12,
+            "values": [
+              12
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 20.39999999999999,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 20.39999999999999,
+            "p25": 20.39999999999999,
+            "p75": 20.39999999999999,
+            "min": 20.39999999999999,
+            "max": 20.39999999999999,
+            "values": [
+              20.39999999999999
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 27.079999999999984,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 27.079999999999984,
+            "p25": 27.079999999999984,
+            "p75": 27.079999999999984,
+            "min": 27.079999999999984,
+            "max": 27.079999999999984,
+            "values": [
+              27.079999999999984
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 25,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 25,
+            "p25": 25,
+            "p75": 25,
+            "min": 25,
+            "max": 25,
+            "values": [
+              25
+            ]
+          }
+        },
+        "nav": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.567,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.567,
+            "p25": 0.567,
+            "p75": 0.567,
+            "min": 0.567,
+            "max": 0.567,
+            "values": [
+              0.567
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 3,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 3,
+            "p25": 3,
+            "p75": 3,
+            "min": 3,
+            "max": 3,
+            "values": [
+              3
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 4.349999999999998,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 4.349999999999998,
+            "p25": 4.349999999999998,
+            "p75": 4.349999999999998,
+            "min": 4.349999999999998,
+            "max": 4.349999999999998,
+            "values": [
+              4.349999999999998
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 9.02000000000001,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 9.02000000000001,
+            "p25": 9.02000000000001,
+            "p75": 9.02000000000001,
+            "min": 9.02000000000001,
+            "max": 9.02000000000001,
+            "values": [
+              9.02000000000001
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 34,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 34,
+            "p25": 34,
+            "p75": 34,
+            "min": 34,
+            "max": 34,
+            "values": [
+              34
+            ]
+          }
+        }
+      },
+      "totals": {
+        "http_journeys_per_second": {
+          "n": 1,
+          "mean": 9.9,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 9.9,
+          "p25": 9.9,
+          "p75": 9.9,
+          "min": 9.9,
+          "max": 9.9,
+          "values": [
+            9.9
+          ]
+        },
+        "journey_p95_ms": {
+          "n": 1,
+          "mean": 19,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 19,
+          "p25": 19,
+          "p75": 19,
+          "min": 19,
+          "max": 19,
+          "values": [
+            19
+          ]
+        },
+        "journey_med_ms": {
+          "n": 1,
+          "mean": 7,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 7,
+          "p25": 7,
+          "p75": 7,
+          "min": 7,
+          "max": 7,
+          "values": [
+            7
+          ]
+        },
+        "journey_core_p95_ms": {
+          "n": 1,
+          "mean": 17,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 17,
+          "p25": 17,
+          "p75": 17,
+          "min": 17,
+          "max": 17,
+          "values": [
+            17
+          ]
+        },
+        "journey_core_med_ms": {
+          "n": 1,
+          "mean": 7,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 7,
+          "p25": 7,
+          "p75": 7,
+          "min": 7,
+          "max": 7,
+          "values": [
+            7
+          ]
+        },
+        "http_req_p95_ms": {
+          "n": 1,
+          "mean": 8.704610049999992,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 8.704610049999992,
+          "p25": 8.704610049999992,
+          "p75": 8.704610049999992,
+          "min": 8.704610049999992,
+          "max": 8.704610049999992,
+          "values": [
+            8.704610049999992
+          ]
+        },
+        "http_req_failed_pct": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "checks_failed_pct": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "checks_failed": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "http_reqs": {
+          "n": 1,
+          "mean": 1252,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 1252,
+          "p25": 1252,
+          "p75": 1252,
+          "min": 1252,
+          "max": 1252,
+          "values": [
+            1252
+          ]
+        },
+        "kib_received_per_journey": {
+          "n": 1,
+          "mean": 3.277,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 3.277,
+          "p25": 3.277,
+          "p75": 3.277,
+          "min": 3.277,
+          "max": 3.277,
+          "values": [
+            3.277
+          ]
+        }
+      },
+      "resources": {
+        "app_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 14.0471,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 14.0471,
+          "p25": 14.0471,
+          "p75": 14.0471,
+          "min": 14.0471,
+          "max": 14.0471,
+          "values": [
+            14.0471
+          ]
+        },
+        "app_marginal_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 11.8855,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 11.8855,
+          "p25": 11.8855,
+          "p75": 11.8855,
+          "min": 11.8855,
+          "max": 11.8855,
+          "values": [
+            11.8855
+          ]
+        },
+        "app_idle_avg_cores": {
+          "n": 1,
+          "mean": 0.0214,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.0214,
+          "p25": 0.0214,
+          "p75": 0.0214,
+          "min": 0.0214,
+          "max": 0.0214,
+          "values": [
+            0.0214
+          ]
+        },
+        "app_avg_cores": {
+          "n": 1,
+          "mean": 0.1391,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.1391,
+          "p25": 0.1391,
+          "p75": 0.1391,
+          "min": 0.1391,
+          "max": 0.1391,
+          "values": [
+            0.1391
+          ]
+        },
+        "app_mem_avg_mib": {
+          "n": 1,
+          "mean": 496.4,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 496.4,
+          "p25": 496.4,
+          "p75": 496.4,
+          "min": 496.4,
+          "max": 496.4,
+          "values": [
+            496.4
+          ]
+        },
+        "app_mem_max_mib": {
+          "n": 1,
+          "mean": 500.7,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 500.7,
+          "p25": 500.7,
+          "p75": 500.7,
+          "min": 500.7,
+          "max": 500.7,
+          "values": [
+            500.7
+          ]
+        },
+        "db_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 4.4209,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 4.4209,
+          "p25": 4.4209,
+          "p75": 4.4209,
+          "min": 4.4209,
+          "max": 4.4209,
+          "values": [
+            4.4209
+          ]
+        },
+        "db_idle_avg_cores": {
+          "n": 1,
+          "mean": 0.0067,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.0067,
+          "p25": 0.0067,
+          "p75": 0.0067,
+          "min": 0.0067,
+          "max": 0.0067,
+          "values": [
+            0.0067
+          ]
+        },
+        "db_mem_avg_mib": {
+          "n": 1,
+          "mean": 141.9,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 141.9,
+          "p25": 141.9,
+          "p75": 141.9,
+          "min": 141.9,
+          "max": 141.9,
+          "values": [
+            141.9
+          ]
+        },
+        "bus_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 11.2946,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 11.2946,
+          "p25": 11.2946,
+          "p75": 11.2946,
+          "min": 11.2946,
+          "max": 11.2946,
+          "values": [
+            11.2946
+          ]
+        },
+        "bus_idle_avg_cores": {
+          "n": 1,
+          "mean": 0.075,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.075,
+          "p25": 0.075,
+          "p75": 0.075,
+          "min": 0.075,
+          "max": 0.075,
+          "values": [
+            0.075
+          ]
+        },
+        "bus_mem_avg_mib": {
+          "n": 1,
+          "mean": 172.0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 172.0,
+          "p25": 172.0,
+          "p75": 172.0,
+          "min": 172.0,
+          "max": 172.0,
+          "values": [
+            172.0
+          ]
+        },
+        "frontend_mem_avg_mib": {
+          "n": 1,
+          "mean": 63.5,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 63.5,
+          "p25": 63.5,
+          "p75": 63.5,
+          "min": 63.5,
+          "max": 63.5,
+          "values": [
+            63.5
+          ]
+        },
+        "ns_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 30.0455,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 30.0455,
+          "p25": 30.0455,
+          "p75": 30.0455,
+          "min": 30.0455,
+          "max": 30.0455,
+          "values": [
+            30.0455
+          ]
+        },
+        "ns_marginal_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 19.3889,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 19.3889,
+          "p25": 19.3889,
+          "p75": 19.3889,
+          "min": 19.3889,
+          "max": 19.3889,
+          "values": [
+            19.3889
+          ]
+        },
+        "ns_idle_avg_cores": {
+          "n": 1,
+          "mean": 0.1055,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.1055,
+          "p25": 0.1055,
+          "p75": 0.1055,
+          "min": 0.1055,
+          "max": 0.1055,
+          "values": [
+            0.1055
+          ]
+        },
+        "ns_mem_avg_mib": {
+          "n": 1,
+          "mean": 1013.7,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 1013.7,
+          "p25": 1013.7,
+          "p75": 1013.7,
+          "min": 1013.7,
+          "max": 1013.7,
+          "values": [
+            1013.7
+          ]
+        },
+        "ingress_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 1.3146,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 1.3146,
+          "p25": 1.3146,
+          "p75": 1.3146,
+          "min": 1.3146,
+          "max": 1.3146,
+          "values": [
+            1.3146
+          ]
+        },
+        "node_busy_cores_avg": {
+          "n": 1,
+          "mean": 1.023,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 1.023,
+          "p25": 1.023,
+          "p75": 1.023,
+          "min": 1.023,
+          "max": 1.023,
+          "values": [
+            1.023
+          ]
+        }
+      },
+      "k6": {
+        "cpu_pct_max": {
+          "n": 1,
+          "mean": 3.8,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 3.8,
+          "p25": 3.8,
+          "p75": 3.8,
+          "min": 3.8,
+          "max": 3.8,
+          "values": [
+            3.8
+          ]
+        },
+        "rss_mib_max": {
+          "n": 1,
+          "mean": 93,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 93,
+          "p25": 93,
+          "p75": 93,
+          "min": 93,
+          "max": 93,
+          "values": [
+            93
+          ]
+        }
+      },
+      "ws": {
+        "subscribed": {
+          "n": 1,
+          "mean": 4,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 4,
+          "p25": 4,
+          "p75": 4,
+          "min": 4,
+          "max": 4,
+          "values": [
+            4
+          ]
+        },
+        "notifications": {
+          "n": 1,
+          "mean": 85,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 85,
+          "p25": 85,
+          "p75": 85,
+          "min": 85,
+          "max": 85,
+          "values": [
+            85
+          ]
+        },
+        "errors": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "early_close": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "probes_sent": {
+          "n": 1,
+          "mean": 8,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 8,
+          "p25": 8,
+          "p75": 8,
+          "min": 8,
+          "max": 8,
+          "values": [
+            8
+          ]
+        },
+        "probes_received": {
+          "n": 1,
+          "mean": 8,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 8,
+          "p25": 8,
+          "p75": 8,
+          "min": 8,
+          "max": 8,
+          "values": [
+            8
+          ]
+        },
+        "probe_loss_pct": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "probe_late_pct": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "receipt_med_ms": {
+          "n": 1,
+          "mean": 9.5,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 9.5,
+          "p25": 9.5,
+          "p75": 9.5,
+          "min": 9.5,
+          "max": 9.5,
+          "values": [
+            9.5
+          ]
+        },
+        "receipt_p95_ms": {
+          "n": 1,
+          "mean": 10.649999999999999,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 10.649999999999999,
+          "p25": 10.649999999999999,
+          "p75": 10.649999999999999,
+          "min": 10.649999999999999,
+          "max": 10.649999999999999,
+          "values": [
+            10.649999999999999
+          ]
+        },
+        "receipt_max_ms": {
+          "n": 1,
+          "mean": 11,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 11,
+          "p25": 11,
+          "p75": 11,
+          "min": 11,
+          "max": 11,
+          "values": [
+            11
+          ]
+        }
+      },
+      "host_mem": {
+        "runs_with_data": 1,
+        "swap_in_mib_worst": 0.2,
+        "swap_out_mib_worst": 4.3,
+        "mem_available_min_mib_worst": 4157
+      }
+    },
+    "smoke/b": {
+      "runs": 1,
+      "journeys": {
+        "J1": {
+          "per_second": {
+            "n": 1,
+            "mean": 2.783,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 2.783,
+            "p25": 2.783,
+            "p75": 2.783,
+            "min": 2.783,
+            "max": 2.783,
+            "values": [
+              2.783
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 4,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 4,
+            "p25": 4,
+            "p75": 4,
+            "min": 4,
+            "max": 4,
+            "values": [
+              4
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 11,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 11,
+            "p25": 11,
+            "p75": 11,
+            "min": 11,
+            "max": 11,
+            "values": [
+              11
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 13.680000000000007,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 13.680000000000007,
+            "p25": 13.680000000000007,
+            "p75": 13.680000000000007,
+            "min": 13.680000000000007,
+            "max": 13.680000000000007,
+            "values": [
+              13.680000000000007
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 167,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 167,
+            "p25": 167,
+            "p75": 167,
+            "min": 167,
+            "max": 167,
+            "values": [
+              167
+            ]
+          }
+        },
+        "J2": {
+          "per_second": {
+            "n": 1,
+            "mean": 2.017,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 2.017,
+            "p25": 2.017,
+            "p75": 2.017,
+            "min": 2.017,
+            "max": 2.017,
+            "values": [
+              2.017
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 3,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 3,
+            "p25": 3,
+            "p75": 3,
+            "min": 3,
+            "max": 3,
+            "values": [
+              3
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 4,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 4,
+            "p25": 4,
+            "p75": 4,
+            "min": 4,
+            "max": 4,
+            "values": [
+              4
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 9.199999999999989,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 9.199999999999989,
+            "p25": 9.199999999999989,
+            "p75": 9.199999999999989,
+            "min": 9.199999999999989,
+            "max": 9.199999999999989,
+            "values": [
+              9.199999999999989
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 121,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 121,
+            "p25": 121,
+            "p75": 121,
+            "min": 121,
+            "max": 121,
+            "values": [
+              121
+            ]
+          }
+        },
+        "J3": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.95,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.95,
+            "p25": 0.95,
+            "p75": 0.95,
+            "min": 0.95,
+            "max": 0.95,
+            "values": [
+              0.95
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 4,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 4,
+            "p25": 4,
+            "p75": 4,
+            "min": 4,
+            "max": 4,
+            "values": [
+              4
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 8,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 8,
+            "p25": 8,
+            "p75": 8,
+            "min": 8,
+            "max": 8,
+            "values": [
+              8
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 14.279999999999973,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 14.279999999999973,
+            "p25": 14.279999999999973,
+            "p75": 14.279999999999973,
+            "min": 14.279999999999973,
+            "max": 14.279999999999973,
+            "values": [
+              14.279999999999973
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 57,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 57,
+            "p25": 57,
+            "p75": 57,
+            "min": 57,
+            "max": 57,
+            "values": [
+              57
+            ]
+          }
+        },
+        "J4": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.367,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.367,
+            "p25": 0.367,
+            "p75": 0.367,
+            "min": 0.367,
+            "max": 0.367,
+            "values": [
+              0.367
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 172,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 172,
+            "p25": 172,
+            "p75": 172,
+            "min": 172,
+            "max": 172,
+            "values": [
+              172
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 212.14999999999998,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 212.14999999999998,
+            "p25": 212.14999999999998,
+            "p75": 212.14999999999998,
+            "min": 212.14999999999998,
+            "max": 212.14999999999998,
+            "values": [
+              212.14999999999998
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 218.74,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 218.74,
+            "p25": 218.74,
+            "p75": 218.74,
+            "min": 218.74,
+            "max": 218.74,
+            "values": [
+              218.74
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 22,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 22,
+            "p25": 22,
+            "p75": 22,
+            "min": 22,
+            "max": 22,
+            "values": [
+              22
+            ]
+          }
+        },
+        "J5": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.9,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.9,
+            "p25": 0.9,
+            "p75": 0.9,
+            "min": 0.9,
+            "max": 0.9,
+            "values": [
+              0.9
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 4.5,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 4.5,
+            "p25": 4.5,
+            "p75": 4.5,
+            "min": 4.5,
+            "max": 4.5,
+            "values": [
+              4.5
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 7,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 7,
+            "p25": 7,
+            "p75": 7,
+            "min": 7,
+            "max": 7,
+            "values": [
+              7
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 8.939999999999998,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 8.939999999999998,
+            "p25": 8.939999999999998,
+            "p75": 8.939999999999998,
+            "min": 8.939999999999998,
+            "max": 8.939999999999998,
+            "values": [
+              8.939999999999998
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 54,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 54,
+            "p25": 54,
+            "p75": 54,
+            "min": 54,
+            "max": 54,
+            "values": [
+              54
+            ]
+          }
+        },
+        "J6": {
+          "per_second": {
+            "n": 1,
+            "mean": 1.033,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 1.033,
+            "p25": 1.033,
+            "p75": 1.033,
+            "min": 1.033,
+            "max": 1.033,
+            "values": [
+              1.033
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 7,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 7,
+            "p25": 7,
+            "p75": 7,
+            "min": 7,
+            "max": 7,
+            "values": [
+              7
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 10,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 10,
+            "p25": 10,
+            "p75": 10,
+            "min": 10,
+            "max": 10,
+            "values": [
+              10
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 11.39,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 11.39,
+            "p25": 11.39,
+            "p75": 11.39,
+            "min": 11.39,
+            "max": 11.39,
+            "values": [
+              11.39
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 62,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 62,
+            "p25": 62,
+            "p75": 62,
+            "min": 62,
+            "max": 62,
+            "values": [
+              62
+            ]
+          }
+        },
+        "J7": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.233,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.233,
+            "p25": 0.233,
+            "p75": 0.233,
+            "min": 0.233,
+            "max": 0.233,
+            "values": [
+              0.233
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 3,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 3,
+            "p25": 3,
+            "p75": 3,
+            "min": 3,
+            "max": 3,
+            "values": [
+              3
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 5,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 5,
+            "p25": 5,
+            "p75": 5,
+            "min": 5,
+            "max": 5,
+            "values": [
+              5
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 5,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 5,
+            "p25": 5,
+            "p75": 5,
+            "min": 5,
+            "max": 5,
+            "values": [
+              5
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 14,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 14,
+            "p25": 14,
+            "p75": 14,
+            "min": 14,
+            "max": 14,
+            "values": [
+              14
+            ]
+          }
+        },
+        "J8": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.067,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.067,
+            "p25": 0.067,
+            "p75": 0.067,
+            "min": 0.067,
+            "max": 0.067,
+            "values": [
+              0.067
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 0,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 0,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 0,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "min": 0,
+            "max": 0,
+            "values": [
+              0
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 4,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 4,
+            "p25": 4,
+            "p75": 4,
+            "min": 4,
+            "max": 4,
+            "values": [
+              4
+            ]
+          }
+        },
+        "J9": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.433,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.433,
+            "p25": 0.433,
+            "p75": 0.433,
+            "min": 0.433,
+            "max": 0.433,
+            "values": [
+              0.433
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 5,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 5,
+            "p25": 5,
+            "p75": 5,
+            "min": 5,
+            "max": 5,
+            "values": [
+              5
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 8.75,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 8.75,
+            "p25": 8.75,
+            "p75": 8.75,
+            "min": 8.75,
+            "max": 8.75,
+            "values": [
+              8.75
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 9.75,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 9.75,
+            "p25": 9.75,
+            "p75": 9.75,
+            "min": 9.75,
+            "max": 9.75,
+            "values": [
+              9.75
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 26,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 26,
+            "p25": 26,
+            "p75": 26,
+            "min": 26,
+            "max": 26,
+            "values": [
+              26
+            ]
+          }
+        },
+        "nav": {
+          "per_second": {
+            "n": 1,
+            "mean": 0.867,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 0.867,
+            "p25": 0.867,
+            "p75": 0.867,
+            "min": 0.867,
+            "max": 0.867,
+            "values": [
+              0.867
+            ]
+          },
+          "med_ms": {
+            "n": 1,
+            "mean": 2,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "min": 2,
+            "max": 2,
+            "values": [
+              2
+            ]
+          },
+          "p95_ms": {
+            "n": 1,
+            "mean": 3,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 3,
+            "p25": 3,
+            "p75": 3,
+            "min": 3,
+            "max": 3,
+            "values": [
+              3
+            ]
+          },
+          "p99_ms": {
+            "n": 1,
+            "mean": 4.490000000000002,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 4.490000000000002,
+            "p25": 4.490000000000002,
+            "p75": 4.490000000000002,
+            "min": 4.490000000000002,
+            "max": 4.490000000000002,
+            "values": [
+              4.490000000000002
+            ]
+          },
+          "count": {
+            "n": 1,
+            "mean": 52,
+            "sd": 0.0,
+            "ci95": null,
+            "median": 52,
+            "p25": 52,
+            "p75": 52,
+            "min": 52,
+            "max": 52,
+            "values": [
+              52
+            ]
+          }
+        }
+      },
+      "totals": {
+        "http_journeys_per_second": {
+          "n": 1,
+          "mean": 9.583,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 9.583,
+          "p25": 9.583,
+          "p75": 9.583,
+          "min": 9.583,
+          "max": 9.583,
+          "values": [
+            9.583
+          ]
+        },
+        "journey_p95_ms": {
+          "n": 1,
+          "mean": 11,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 11,
+          "p25": 11,
+          "p75": 11,
+          "min": 11,
+          "max": 11,
+          "values": [
+            11
+          ]
+        },
+        "journey_med_ms": {
+          "n": 1,
+          "mean": 4,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 4,
+          "p25": 4,
+          "p75": 4,
+          "min": 4,
+          "max": 4,
+          "values": [
+            4
+          ]
+        },
+        "journey_core_p95_ms": {
+          "n": 1,
+          "mean": 10,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 10,
+          "p25": 10,
+          "p75": 10,
+          "min": 10,
+          "max": 10,
+          "values": [
+            10
+          ]
+        },
+        "journey_core_med_ms": {
+          "n": 1,
+          "mean": 4,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 4,
+          "p25": 4,
+          "p75": 4,
+          "min": 4,
+          "max": 4,
+          "values": [
+            4
+          ]
+        },
+        "http_req_p95_ms": {
+          "n": 1,
+          "mean": 8.983769500000001,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 8.983769500000001,
+          "p25": 8.983769500000001,
+          "p75": 8.983769500000001,
+          "min": 8.983769500000001,
+          "max": 8.983769500000001,
+          "values": [
+            8.983769500000001
+          ]
+        },
+        "http_req_failed_pct": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "checks_failed_pct": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "checks_failed": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "http_reqs": {
+          "n": 1,
+          "mean": 773,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 773,
+          "p25": 773,
+          "p75": 773,
+          "min": 773,
+          "max": 773,
+          "values": [
+            773
+          ]
+        },
+        "kib_received_per_journey": {
+          "n": 1,
+          "mean": 6.342,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 6.342,
+          "p25": 6.342,
+          "p75": 6.342,
+          "min": 6.342,
+          "max": 6.342,
+          "values": [
+            6.342
+          ]
+        }
+      },
+      "resources": {
+        "app_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 2.6174,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 2.6174,
+          "p25": 2.6174,
+          "p75": 2.6174,
+          "min": 2.6174,
+          "max": 2.6174,
+          "values": [
+            2.6174
+          ]
+        },
+        "app_marginal_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 2.0957,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 2.0957,
+          "p25": 2.0957,
+          "p75": 2.0957,
+          "min": 2.0957,
+          "max": 2.0957,
+          "values": [
+            2.0957
+          ]
+        },
+        "app_idle_avg_cores": {
+          "n": 1,
+          "mean": 0.005,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.005,
+          "p25": 0.005,
+          "p75": 0.005,
+          "min": 0.005,
+          "max": 0.005,
+          "values": [
+            0.005
+          ]
+        },
+        "app_avg_cores": {
+          "n": 1,
+          "mean": 0.0251,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.0251,
+          "p25": 0.0251,
+          "p75": 0.0251,
+          "min": 0.0251,
+          "max": 0.0251,
+          "values": [
+            0.0251
+          ]
+        },
+        "app_mem_avg_mib": {
+          "n": 1,
+          "mean": 52.9,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 52.9,
+          "p25": 52.9,
+          "p75": 52.9,
+          "min": 52.9,
+          "max": 52.9,
+          "values": [
+            52.9
+          ]
+        },
+        "app_mem_max_mib": {
+          "n": 1,
+          "mean": 55.3,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 55.3,
+          "p25": 55.3,
+          "p75": 55.3,
+          "min": 55.3,
+          "max": 55.3,
+          "values": [
+            55.3
+          ]
+        },
+        "db_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 2.4904,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 2.4904,
+          "p25": 2.4904,
+          "p75": 2.4904,
+          "min": 2.4904,
+          "max": 2.4904,
+          "values": [
+            2.4904
+          ]
+        },
+        "db_idle_avg_cores": {
+          "n": 1,
+          "mean": 0.0078,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.0078,
+          "p25": 0.0078,
+          "p75": 0.0078,
+          "min": 0.0078,
+          "max": 0.0078,
+          "values": [
+            0.0078
+          ]
+        },
+        "db_mem_avg_mib": {
+          "n": 1,
+          "mean": 181.3,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 181.3,
+          "p25": 181.3,
+          "p75": 181.3,
+          "min": 181.3,
+          "max": 181.3,
+          "values": [
+            181.3
+          ]
+        },
+        "bus_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 0.9443,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.9443,
+          "p25": 0.9443,
+          "p75": 0.9443,
+          "min": 0.9443,
+          "max": 0.9443,
+          "values": [
+            0.9443
+          ]
+        },
+        "bus_idle_avg_cores": {
+          "n": 1,
+          "mean": 0.0085,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.0085,
+          "p25": 0.0085,
+          "p75": 0.0085,
+          "min": 0.0085,
+          "max": 0.0085,
+          "values": [
+            0.0085
+          ]
+        },
+        "bus_mem_avg_mib": {
+          "n": 1,
+          "mean": 14.2,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 14.2,
+          "p25": 14.2,
+          "p75": 14.2,
+          "min": 14.2,
+          "max": 14.2,
+          "values": [
+            14.2
+          ]
+        },
+        "frontend_mem_avg_mib": null,
+        "ns_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 7.2557,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 7.2557,
+          "p25": 7.2557,
+          "p75": 7.2557,
+          "min": 7.2557,
+          "max": 7.2557,
+          "values": [
+            7.2557
+          ]
+        },
+        "ns_marginal_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 4.9809,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 4.9809,
+          "p25": 4.9809,
+          "p75": 4.9809,
+          "min": 4.9809,
+          "max": 4.9809,
+          "values": [
+            4.9809
+          ]
+        },
+        "ns_idle_avg_cores": {
+          "n": 1,
+          "mean": 0.0218,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.0218,
+          "p25": 0.0218,
+          "p75": 0.0218,
+          "min": 0.0218,
+          "max": 0.0218,
+          "values": [
+            0.0218
+          ]
+        },
+        "ns_mem_avg_mib": {
+          "n": 1,
+          "mean": 450.7,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 450.7,
+          "p25": 450.7,
+          "p75": 450.7,
+          "min": 450.7,
+          "max": 450.7,
+          "values": [
+            450.7
+          ]
+        },
+        "ingress_cpu_ms_per_journey": {
+          "n": 1,
+          "mean": 1.5132,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 1.5132,
+          "p25": 1.5132,
+          "p75": 1.5132,
+          "min": 1.5132,
+          "max": 1.5132,
+          "values": [
+            1.5132
+          ]
+        },
+        "node_busy_cores_avg": {
+          "n": 1,
+          "mean": 0.916,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0.916,
+          "p25": 0.916,
+          "p75": 0.916,
+          "min": 0.916,
+          "max": 0.916,
+          "values": [
+            0.916
+          ]
+        }
+      },
+      "k6": {
+        "cpu_pct_max": {
+          "n": 1,
+          "mean": 9.666666666666666,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 9.666666666666666,
+          "p25": 9.666666666666666,
+          "p75": 9.666666666666666,
+          "min": 9.666666666666666,
+          "max": 9.666666666666666,
+          "values": [
+            9.666666666666666
+          ]
+        },
+        "rss_mib_max": {
+          "n": 1,
+          "mean": 84,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 84,
+          "p25": 84,
+          "p75": 84,
+          "min": 84,
+          "max": 84,
+          "values": [
+            84
+          ]
+        }
+      },
+      "ws": {
+        "subscribed": {
+          "n": 1,
+          "mean": 4,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 4,
+          "p25": 4,
+          "p75": 4,
+          "min": 4,
+          "max": 4,
+          "values": [
+            4
+          ]
+        },
+        "notifications": {
+          "n": 1,
+          "mean": 172,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 172,
+          "p25": 172,
+          "p75": 172,
+          "min": 172,
+          "max": 172,
+          "values": [
+            172
+          ]
+        },
+        "errors": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "early_close": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "probes_sent": {
+          "n": 1,
+          "mean": 8,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 8,
+          "p25": 8,
+          "p75": 8,
+          "min": 8,
+          "max": 8,
+          "values": [
+            8
+          ]
+        },
+        "probes_received": {
+          "n": 1,
+          "mean": 8,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 8,
+          "p25": 8,
+          "p75": 8,
+          "min": 8,
+          "max": 8,
+          "values": [
+            8
+          ]
+        },
+        "probe_loss_pct": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "probe_late_pct": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "values": [
+            0
+          ]
+        },
+        "receipt_med_ms": {
+          "n": 1,
+          "mean": 6,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 6,
+          "p25": 6,
+          "p75": 6,
+          "min": 6,
+          "max": 6,
+          "values": [
+            6
+          ]
+        },
+        "receipt_p95_ms": {
+          "n": 1,
+          "mean": 8,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 8,
+          "p25": 8,
+          "p75": 8,
+          "min": 8,
+          "max": 8,
+          "values": [
+            8
+          ]
+        },
+        "receipt_max_ms": {
+          "n": 1,
+          "mean": 8,
+          "sd": 0.0,
+          "ci95": null,
+          "median": 8,
+          "p25": 8,
+          "p75": 8,
+          "min": 8,
+          "max": 8,
+          "values": [
+            8
+          ]
+        }
+      },
+      "host_mem": {
+        "runs_with_data": 1,
+        "swap_in_mib_worst": 0.3,
+        "swap_out_mib_worst": 8.0,
+        "mem_available_min_mib_worst": 4405
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+NAME                     READY   STATUS    RESTARTS         AGE     IP               NODE    NOMINATED NODE   READINESS GATES
+gomx-5599f5b976-r442m    1/1     Running   0                5m15s   10.244.133.143   forum   <none>           <none>
+gomx-5599f5b976-v65d9    1/1     Running   0                9m2s    10.244.133.171   forum   <none>           <none>
+minio-0                  1/1     Running   14 (5h34m ago)   21d     10.244.133.173   forum   <none>           <none>
+postgres-0               1/1     Running   0                2m13s   10.244.133.190   forum   <none>           <none>
+redis-677c94c855-xnc42   1/1     Running   3 (5h34m ago)    28h     10.244.133.150   forum   <none>           <none>

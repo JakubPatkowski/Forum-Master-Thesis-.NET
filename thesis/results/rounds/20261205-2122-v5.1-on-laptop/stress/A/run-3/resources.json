@@ -1,0 +1,153 @@
+{
+  "target": "a",
+  "namespace": "forum-dotnet",
+  "window": {
+    "start_ms": 1796520047052,
+    "end_ms": 1796520437052,
+    "scenario_s": 390,
+    "setup_s": 72.055
+  },
+  "window_s": 390,
+  "http_journeys": 73426,
+  "pods": {
+    "backend-fb6cfb576-l9h7l": {
+      "class": "app",
+      "cpu_core_s": 206.379,
+      "mem_avg_mib": 218.0,
+      "mem_max_mib": 252.5
+    },
+    "backend-fb6cfb576-nhz99": {
+      "class": "app",
+      "cpu_core_s": 209.466,
+      "mem_avg_mib": 216.7,
+      "mem_max_mib": 243.9
+    },
+    "frontend-67f77c9848-4p8nj": {
+      "class": "frontend",
+      "cpu_core_s": 0.173,
+      "mem_avg_mib": 50.5,
+      "mem_max_mib": 50.7
+    },
+    "minio-0": {
+      "class": "storage",
+      "cpu_core_s": 41.101,
+      "mem_avg_mib": 472.0,
+      "mem_max_mib": 494.6
+    },
+    "postgres-0": {
+      "class": "db",
+      "cpu_core_s": 223.682,
+      "mem_avg_mib": 468.2,
+      "mem_max_mib": 524.3
+    },
+    "rabbitmq-0": {
+      "class": "bus",
+      "cpu_core_s": 67.698,
+      "mem_avg_mib": 127.7,
+      "mem_max_mib": 222.9
+    }
+  },
+  "classes": {
+    "app": {
+      "pods": 2,
+      "cpu_core_s": 415.845,
+      "mem_avg_mib": 434.7,
+      "mem_max_mib": 496.4,
+      "cpu_ms_per_journey": 5.6635,
+      "avg_cores": 1.0663,
+      "idle_avg_cores": 0.0173,
+      "marginal_cpu_ms_per_journey": 5.5716
+    },
+    "frontend": {
+      "pods": 1,
+      "cpu_core_s": 0.173,
+      "mem_avg_mib": 50.5,
+      "mem_max_mib": 50.7,
+      "cpu_ms_per_journey": 0.0024,
+      "avg_cores": 0.0004,
+      "idle_avg_cores": 0.0004,
+      "marginal_cpu_ms_per_journey": 0.0002
+    },
+    "storage": {
+      "pods": 1,
+      "cpu_core_s": 41.101,
+      "mem_avg_mib": 472.0,
+      "mem_max_mib": 494.6,
+      "cpu_ms_per_journey": 0.5598,
+      "avg_cores": 0.1054,
+      "idle_avg_cores": 0.0002,
+      "marginal_cpu_ms_per_journey": 0.5587
+    },
+    "db": {
+      "pods": 1,
+      "cpu_core_s": 223.682,
+      "mem_avg_mib": 468.2,
+      "mem_max_mib": 524.3,
+      "cpu_ms_per_journey": 3.0464,
+      "avg_cores": 0.5735,
+      "idle_avg_cores": 0.0242,
+      "marginal_cpu_ms_per_journey": 2.9178
+    },
+    "bus": {
+      "pods": 1,
+      "cpu_core_s": 67.698,
+      "mem_avg_mib": 127.7,
+      "mem_max_mib": 222.9,
+      "cpu_ms_per_journey": 0.922,
+      "avg_cores": 0.1736,
+      "idle_avg_cores": 0.1128,
+      "marginal_cpu_ms_per_journey": 0.3229
+    }
+  },
+  "namespace_total": {
+    "pods": 6,
+    "cpu_core_s": 748.499,
+    "mem_avg_mib": 1553.1,
+    "mem_max_mib": 1788.9,
+    "cpu_ms_per_journey": 10.1939,
+    "avg_cores": 1.9192,
+    "idle_avg_cores": 0.1549,
+    "marginal_cpu_ms_per_journey": 9.3712
+  },
+  "ingress_nginx": {
+    "cpu_core_s": 112.815,
+    "cpu_ms_per_journey": 1.5364
+  },
+  "node_busy_cores_avg": 4.517,
+  "idle": {
+    "start_ms": 1796520487000.0,
+    "end_ms": 1796520517000.0,
+    "window_s": 30,
+    "classes": {
+      "bus": {
+        "pods": 1,
+        "cpu_core_s": 3.384,
+        "avg_cores": 0.1128
+      },
+      "frontend": {
+        "pods": 1,
+        "cpu_core_s": 0.012,
+        "avg_cores": 0.0004
+      },
+      "storage": {
+        "pods": 1,
+        "cpu_core_s": 0.007,
+        "avg_cores": 0.0002
+      },
+      "db": {
+        "pods": 1,
+        "cpu_core_s": 0.726,
+        "avg_cores": 0.0242
+      },
+      "app": {
+        "pods": 2,
+        "cpu_core_s": 0.52,
+        "avg_cores": 0.0173
+      }
+    },
+    "namespace_avg_cores": 0.1549,
+    "ingress_nginx_avg_cores": 0.0012
+  },
+  "steps": null,
+  "queried_at": 1796520562.097646
+}

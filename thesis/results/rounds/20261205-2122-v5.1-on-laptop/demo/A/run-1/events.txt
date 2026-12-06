@@ -1,0 +1,168 @@
+LAST SEEN   TYPE      REASON                 OBJECT                          MESSAGE
+24m         Normal    Scheduled              pod/backend-5bd6f878bf-8z9rb    Successfully assigned forum-dotnet/backend-5bd6f878bf-8z9rb to forum
+13m         Normal    Scheduled              pod/backend-7dc4f6868d-svwvw    Successfully assigned forum-dotnet/backend-7dc4f6868d-svwvw to forum
+23m         Normal    Scheduled              pod/backend-7dc4f6868d-sc9hj    Successfully assigned forum-dotnet/backend-7dc4f6868d-sc9hj to forum
+24m         Normal    Scheduled              pod/backend-5bd6f878bf-lz64l    Successfully assigned forum-dotnet/backend-5bd6f878bf-lz64l to forum
+10m         Normal    Scheduled              pod/backend-8bb554865-tgjbd     Successfully assigned forum-dotnet/backend-8bb554865-tgjbd to forum
+23m         Normal    Scheduled              pod/backend-7dc4f6868d-r4qlr    Successfully assigned forum-dotnet/backend-7dc4f6868d-r4qlr to forum
+10m         Normal    Scheduled              pod/db-seed-benchmark-rzrbv     Successfully assigned forum-dotnet/db-seed-benchmark-rzrbv to forum
+10m         Normal    Scheduled              pod/backend-8bb554865-8q994     Successfully assigned forum-dotnet/backend-8bb554865-8q994 to forum
+23m         Normal    Scheduled              pod/db-seed-benchmark-r4xrg     Successfully assigned forum-dotnet/db-seed-benchmark-r4xrg to forum
+13m         Normal    Scheduled              pod/backend-7dc4f6868d-pdpn4    Successfully assigned forum-dotnet/backend-7dc4f6868d-pdpn4 to forum
+13d         Normal    NoPods                 poddisruptionbudget/backend     No matching pods found
+13d         Normal    SandboxChanged         pod/postgres-0                  Pod sandbox changed, it will be killed and re-created.
+13d         Normal    SandboxChanged         pod/frontend-67f77c9848-4p8nj   Pod sandbox changed, it will be killed and re-created.
+13d         Normal    SandboxChanged         pod/rabbitmq-0                  Pod sandbox changed, it will be killed and re-created.
+13d         Normal    Created                pod/frontend-67f77c9848-4p8nj   Container created
+13d         Normal    Pulled                 pod/frontend-67f77c9848-4p8nj   Container image "forum-dotnet-web:git-1ae3c46" already present on machine and can be accessed by the pod
+13d         Normal    Started                pod/frontend-67f77c9848-4p8nj   Container started
+13d         Normal    SandboxChanged         pod/minio-0                     Pod sandbox changed, it will be killed and re-created.
+13d         Normal    Pulled                 pod/minio-0                     Container image "minio/minio:RELEASE.2025-09-07T16-13-09Z" already present on machine and can be accessed by the pod
+13d         Normal    Created                pod/minio-0                     Container created
+13d         Normal    Started                pod/minio-0                     Container started
+13d         Normal    Scheduled              pod/backend-867fd9545d-tt8gg    Successfully assigned forum-dotnet/backend-867fd9545d-tt8gg to forum
+13d         Normal    Scheduled              pod/backend-867fd9545d-lss22    Successfully assigned forum-dotnet/backend-867fd9545d-lss22 to forum
+13d         Normal    ScalingReplicaSet      deployment/backend              Scaled up replica set backend-867fd9545d from 0 to 2
+13d         Normal    SuccessfulCreate       replicaset/backend-867fd9545d   Created pod: backend-867fd9545d-lss22
+13d         Normal    SuccessfulCreate       replicaset/backend-867fd9545d   Created pod: backend-867fd9545d-tt8gg
+13d         Normal    Pulled                 pod/backend-867fd9545d-tt8gg    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+13d         Normal    Pulled                 pod/backend-867fd9545d-lss22    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+13d         Normal    Created                pod/backend-867fd9545d-tt8gg    Container created
+13d         Normal    Started                pod/backend-867fd9545d-tt8gg    Container started
+13d         Normal    Started                pod/backend-867fd9545d-lss22    Container started
+13d         Normal    Created                pod/backend-867fd9545d-lss22    Container created
+13d         Normal    Sync                   ingress/forum                   Scheduled for sync
+13d         Normal    Sync                   ingress/minio                   Scheduled for sync
+13d         Warning   Unhealthy              pod/rabbitmq-0                  Liveness probe failed: command timed out: "rabbitmq-diagnostics status" timed out after 30s
+13d         Warning   Unhealthy              pod/backend-867fd9545d-lss22    Liveness probe failed: Get "http://10.244.133.182:8080/health/live": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy              pod/postgres-0                  Liveness probe failed: command timed out: "pg_isready -U forum -d postgres" timed out after 5s
+13d         Normal    Killing                pod/postgres-0                  Container postgres failed liveness probe, will be restarted
+13d         Warning   Unhealthy              pod/rabbitmq-0                  Readiness probe failed: FailedPrecondition: container 9bf1a99a0fa4a6bc536344f4f9625052dc8412cf43e525a4235e433f9ed06c7b init process is not running: failed precondition
+13d         Normal    Pulled                 pod/postgres-0                  Container image "postgres:18" already present on machine and can be accessed by the pod
+13d         Warning   Unhealthy              pod/rabbitmq-0                  Readiness probe errored and resulted in unknown state: rpc error: code = Unknown desc = container not running (9bf1a99a0fa4a6bc536344f4f9625052dc8412cf43e525a4235e433f9ed06c7b)
+13d         Normal    Created                pod/postgres-0                  Container created
+13d         Normal    Started                pod/postgres-0                  Container started
+13d         Warning   Unhealthy              pod/backend-867fd9545d-lss22    Readiness probe failed: HTTP probe failed with statuscode: 503
+13d         Warning   Unhealthy              pod/backend-867fd9545d-tt8gg    Readiness probe failed: HTTP probe failed with statuscode: 503
+13d         Warning   NodeNotReady           pod/postgres-0                  Node is not ready
+13d         Warning   NodeNotReady           pod/frontend-67f77c9848-4p8nj   Node is not ready
+13d         Warning   NodeNotReady           pod/minio-0                     Node is not ready
+13d         Normal    TaintManagerEviction   pod/frontend-67f77c9848-4p8nj   Cancelling deletion of Pod forum-dotnet/frontend-67f77c9848-4p8nj
+13d         Normal    TaintManagerEviction   pod/minio-create-bucket-8kpr7   Cancelling deletion of Pod forum-dotnet/minio-create-bucket-8kpr7
+13d         Normal    TaintManagerEviction   pod/backend-867fd9545d-lss22    Cancelling deletion of Pod forum-dotnet/backend-867fd9545d-lss22
+13d         Normal    TaintManagerEviction   pod/minio-0                     Cancelling deletion of Pod forum-dotnet/minio-0
+13d         Normal    TaintManagerEviction   pod/postgres-0                  Cancelling deletion of Pod forum-dotnet/postgres-0
+13d         Normal    TaintManagerEviction   pod/rabbitmq-0                  Cancelling deletion of Pod forum-dotnet/rabbitmq-0
+13d         Normal    TaintManagerEviction   pod/backend-867fd9545d-tt8gg    Cancelling deletion of Pod forum-dotnet/backend-867fd9545d-tt8gg
+13d         Warning   Unhealthy              pod/frontend-67f77c9848-4p8nj   Liveness probe failed: Get "http://10.244.133.163:3000/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy              pod/backend-867fd9545d-tt8gg    Readiness probe failed: Get "http://10.244.133.148:8080/health/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy              pod/backend-867fd9545d-tt8gg    Liveness probe failed: Get "http://10.244.133.148:8080/health/live": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy              pod/minio-0                     Liveness probe failed: Get "http://10.244.133.130:9000/minio/health/live": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy              pod/postgres-0                  Readiness probe failed: command timed out: "pg_isready -U forum -d postgres" timed out after 5s
+13d         Warning   Unhealthy              pod/rabbitmq-0                  Readiness probe failed: command timed out: "rabbitmq-diagnostics check_port_connectivity" timed out after 15s
+13d         Normal    Killing                pod/rabbitmq-0                  Container rabbitmq failed liveness probe, will be restarted
+13d         Warning   Unhealthy              pod/minio-0                     Readiness probe failed: Get "http://10.244.133.130:9000/minio/health/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy              pod/frontend-67f77c9848-4p8nj   Readiness probe failed: Get "http://10.244.133.163:3000/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Warning   Unhealthy              pod/backend-867fd9545d-lss22    Readiness probe failed: Get "http://10.244.133.182:8080/health/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+13d         Normal    Pulled                 pod/rabbitmq-0                  Container image "rabbitmq:4-management" already present on machine and can be accessed by the pod
+13d         Normal    Created                pod/rabbitmq-0                  Container created
+13d         Normal    Started                pod/rabbitmq-0                  Container started
+26m         Normal    SandboxChanged         pod/frontend-67f77c9848-4p8nj   Pod sandbox changed, it will be killed and re-created.
+26m         Normal    Started                pod/frontend-67f77c9848-4p8nj   Container started
+26m         Normal    Pulled                 pod/frontend-67f77c9848-4p8nj   Container image "forum-dotnet-web:git-1ae3c46" already present on machine and can be accessed by the pod
+26m         Normal    Created                pod/frontend-67f77c9848-4p8nj   Container created
+26m         Normal    SandboxChanged         pod/postgres-0                  Pod sandbox changed, it will be killed and re-created.
+26m         Normal    Started                pod/postgres-0                  Container started
+26m         Normal    SandboxChanged         pod/minio-0                     Pod sandbox changed, it will be killed and re-created.
+26m         Normal    Created                pod/postgres-0                  Container created
+26m         Normal    SandboxChanged         pod/backend-867fd9545d-lss22    Pod sandbox changed, it will be killed and re-created.
+26m         Normal    Pulled                 pod/postgres-0                  Container image "postgres:18" already present on machine and can be accessed by the pod
+26m         Normal    Started                pod/backend-867fd9545d-lss22    Container started
+26m         Normal    SandboxChanged         pod/rabbitmq-0                  Pod sandbox changed, it will be killed and re-created.
+26m         Normal    Created                pod/backend-867fd9545d-lss22    Container created
+26m         Normal    Pulled                 pod/backend-867fd9545d-lss22    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+26m         Normal    Created                pod/minio-0                     Container created
+26m         Normal    Pulled                 pod/minio-0                     Container image "minio/minio:RELEASE.2025-09-07T16-13-09Z" already present on machine and can be accessed by the pod
+26m         Normal    Created                pod/rabbitmq-0                  Container created
+26m         Normal    SandboxChanged         pod/backend-867fd9545d-tt8gg    Pod sandbox changed, it will be killed and re-created.
+26m         Normal    Started                pod/minio-0                     Container started
+26m         Normal    Pulled                 pod/rabbitmq-0                  Container image "rabbitmq:4-management" already present on machine and can be accessed by the pod
+26m         Normal    Started                pod/rabbitmq-0                  Container started
+26m         Normal    Pulled                 pod/backend-867fd9545d-tt8gg    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+26m         Normal    Created                pod/backend-867fd9545d-tt8gg    Container created
+26m         Normal    Started                pod/backend-867fd9545d-tt8gg    Container started
+26m         Warning   Unhealthy              pod/backend-867fd9545d-lss22    Readiness probe failed: HTTP probe failed with statuscode: 503
+26m         Warning   Unhealthy              pod/frontend-67f77c9848-4p8nj   Readiness probe failed: Get "http://10.244.133.184:3000/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+25m         Warning   Unhealthy              pod/backend-867fd9545d-lss22    Readiness probe failed: Get "http://10.244.133.161:8080/health/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+25m         Warning   Unhealthy              pod/backend-867fd9545d-tt8gg    Readiness probe failed: Get "http://10.244.133.150:8080/health/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+25m         Normal    Sync                   ingress/minio                   Scheduled for sync
+25m         Normal    Sync                   ingress/forum                   Scheduled for sync
+24m         Normal    SuccessfulCreate       replicaset/backend-5bd6f878bf   Created pod: backend-5bd6f878bf-lz64l
+24m         Normal    ScalingReplicaSet      deployment/backend              Scaled up replica set backend-5bd6f878bf from 0 to 1
+24m         Normal    Created                pod/backend-5bd6f878bf-lz64l    Container created
+24m         Normal    Pulled                 pod/backend-5bd6f878bf-lz64l    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+24m         Normal    Started                pod/backend-5bd6f878bf-lz64l    Container started
+24m         Normal    ScalingReplicaSet      deployment/backend              Scaled down replica set backend-867fd9545d from 2 to 1
+24m         Normal    Killing                pod/backend-867fd9545d-tt8gg    Stopping container backend
+24m         Normal    SuccessfulDelete       replicaset/backend-867fd9545d   Deleted pod: backend-867fd9545d-tt8gg
+24m         Normal    SuccessfulCreate       replicaset/backend-5bd6f878bf   Created pod: backend-5bd6f878bf-8z9rb
+24m         Normal    ScalingReplicaSet      deployment/backend              Scaled up replica set backend-5bd6f878bf from 1 to 2
+24m         Normal    Started                pod/backend-5bd6f878bf-8z9rb    Container started
+24m         Normal    Created                pod/backend-5bd6f878bf-8z9rb    Container created
+24m         Normal    Pulled                 pod/backend-5bd6f878bf-8z9rb    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+24m         Normal    ScalingReplicaSet      deployment/backend              Scaled down replica set backend-867fd9545d from 1 to 0
+24m         Normal    Killing                pod/backend-867fd9545d-lss22    Stopping container backend
+24m         Normal    SuccessfulDelete       replicaset/backend-867fd9545d   Deleted pod: backend-867fd9545d-lss22
+23m         Normal    Created                pod/db-seed-benchmark-r4xrg     Container created
+23m         Normal    SuccessfulCreate       job/db-seed-benchmark           Created pod: db-seed-benchmark-r4xrg
+23m         Normal    Pulled                 pod/db-seed-benchmark-r4xrg     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+23m         Normal    Started                pod/db-seed-benchmark-r4xrg     Container started
+23m         Normal    Completed              job/db-seed-benchmark           Job completed
+23m         Normal    Started                pod/backend-7dc4f6868d-r4qlr    Container started
+23m         Normal    Pulled                 pod/backend-7dc4f6868d-r4qlr    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+23m         Normal    Created                pod/backend-7dc4f6868d-r4qlr    Container created
+23m         Normal    SuccessfulCreate       replicaset/backend-7dc4f6868d   Created pod: backend-7dc4f6868d-r4qlr
+23m         Normal    ScalingReplicaSet      deployment/backend              Scaled up replica set backend-7dc4f6868d from 0 to 1
+23m         Normal    Created                pod/backend-7dc4f6868d-sc9hj    Container created
+23m         Normal    ScalingReplicaSet      deployment/backend              Scaled up replica set backend-7dc4f6868d from 1 to 2
+23m         Normal    ScalingReplicaSet      deployment/backend              Scaled down replica set backend-5bd6f878bf from 2 to 1
+23m         Normal    SuccessfulCreate       replicaset/backend-7dc4f6868d   Created pod: backend-7dc4f6868d-sc9hj
+23m         Normal    SuccessfulDelete       replicaset/backend-5bd6f878bf   Deleted pod: backend-5bd6f878bf-8z9rb
+23m         Normal    Started                pod/backend-7dc4f6868d-sc9hj    Container started
+23m         Normal    Killing                pod/backend-5bd6f878bf-8z9rb    Stopping container backend
+23m         Normal    Pulled                 pod/backend-7dc4f6868d-sc9hj    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+22m         Normal    ScalingReplicaSet      deployment/backend              Scaled down replica set backend-5bd6f878bf from 1 to 0
+22m         Normal    Killing                pod/backend-5bd6f878bf-lz64l    Stopping container backend
+22m         Normal    SuccessfulDelete       replicaset/backend-5bd6f878bf   Deleted pod: backend-5bd6f878bf-lz64l
+18m         Normal    ScalingReplicaSet      deployment/backend              Scaled down replica set backend-7dc4f6868d from 2 to 0
+18m         Normal    Killing                pod/backend-7dc4f6868d-r4qlr    Stopping container backend
+18m         Normal    SuccessfulDelete       replicaset/backend-7dc4f6868d   Deleted pod: backend-7dc4f6868d-sc9hj
+18m         Normal    SuccessfulDelete       replicaset/backend-7dc4f6868d   Deleted pod: backend-7dc4f6868d-r4qlr
+18m         Normal    Killing                pod/backend-7dc4f6868d-sc9hj    Stopping container backend
+18m         Normal    NoPods                 poddisruptionbudget/backend     No matching pods found
+13m         Normal    Created                pod/backend-7dc4f6868d-svwvw    Container created
+13m         Normal    SuccessfulCreate       replicaset/backend-7dc4f6868d   Created pod: backend-7dc4f6868d-pdpn4
+13m         Normal    SuccessfulCreate       replicaset/backend-7dc4f6868d   Created pod: backend-7dc4f6868d-svwvw
+13m         Normal    Pulled                 pod/backend-7dc4f6868d-pdpn4    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+13m         Normal    Pulled                 pod/backend-7dc4f6868d-svwvw    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+13m         Normal    Created                pod/backend-7dc4f6868d-pdpn4    Container created
+13m         Normal    Started                pod/backend-7dc4f6868d-pdpn4    Container started
+13m         Normal    Started                pod/backend-7dc4f6868d-svwvw    Container started
+10m         Normal    Pulled                 pod/db-seed-benchmark-rzrbv     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+10m         Normal    Created                pod/db-seed-benchmark-rzrbv     Container created
+10m         Normal    SuccessfulCreate       job/db-seed-benchmark           Created pod: db-seed-benchmark-rzrbv
+10m         Normal    Started                pod/db-seed-benchmark-rzrbv     Container started
+10m         Normal    Completed              job/db-seed-benchmark           Job completed
+10m         Normal    SuccessfulCreate       replicaset/backend-8bb554865    Created pod: backend-8bb554865-tgjbd
+10m         Normal    Created                pod/backend-8bb554865-tgjbd     Container created
+10m         Normal    Pulled                 pod/backend-8bb554865-tgjbd     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+10m         Normal    Started                pod/backend-8bb554865-tgjbd     Container started
+10m         Normal    SuccessfulCreate       replicaset/backend-8bb554865    Created pod: backend-8bb554865-8q994
+10m         Normal    SuccessfulDelete       replicaset/backend-7dc4f6868d   Deleted pod: backend-7dc4f6868d-pdpn4
+10m         Normal    Killing                pod/backend-7dc4f6868d-pdpn4    Stopping container backend
+10m         Normal    Started                pod/backend-8bb554865-8q994     Container started
+10m         Normal    Created                pod/backend-8bb554865-8q994     Container created
+10m         Normal    Pulled                 pod/backend-8bb554865-8q994     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+9m51s       Normal    ScalingReplicaSet      deployment/backend              (combined from similar events): Scaled down replica set backend-7dc4f6868d from 1 to 0
+9m51s       Normal    SuccessfulDelete       replicaset/backend-7dc4f6868d   Deleted pod: backend-7dc4f6868d-svwvw
+9m51s       Normal    Killing                pod/backend-7dc4f6868d-svwvw    Stopping container backend

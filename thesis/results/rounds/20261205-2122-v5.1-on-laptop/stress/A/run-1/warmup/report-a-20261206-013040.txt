@@ -1,0 +1,39 @@
+
+target=a  profile=warmup  mix=v2  harness=h7-2026-11-06  base=https://forum.local  reads=anonymous
+http_reqs=2601  p95=12ms  p99=82ms  failed=0.00%  checks_failed=0 (0.00%)  (scenario 60s, setup excluded)
+
+endpoint          count    avg    med  p(95)  p(99)    max      ok  failed
+login                 2    809    809    843    846    847       0       0
+categories          120      4      3      5     21    135     120       0
+feed                598      7      6     10     15    337     598       0
+thread              283      5      3      6     30    362     283       0
+comments            283      9      4      8    127    442     283       0
+reactions_batch     881      4      3      5     11    418     881       0
+search              157     13      8     12    221    367     157       0
+comment_create       37     25     10     40    256    366      37       0
+thread_create        10     29     11    105    126    131      10       0
+reaction_add         32     17     10     48     87     94      32       0
+file_initiate        10     27     21     80    113    121      10       0
+file_put             10      8      8     10     10     10      10       0
+file_commit          10     52     14    210    253    263      10       0
+file_attach          10     21     10     68     72     73      10       0
+dm_open              10     21      8     76    103    109      10       0
+dm_send              12     32     14    116    149    157      12       0
+user_stats           51      4      4      7     13     13      51       0
+user_threads         51      5      4      8     10     11      51       0
+setup                34     21     14     60     76     80       0       0
+
+journey    count   /sec    med  p(95)  p(99)   (duration ms; /sec over the scenario window)
+J1           456   7.60     11     24     60
+J2           283   4.72      8     15    208
+J3            37   0.62     11     40    259
+J4            10   0.17     61    475    578
+J5            32   0.53     10     48     88
+J6           157   2.62      8     13    229
+J7            51   0.85      5      9     14
+J9            12   0.20     24    184    251
+nav          120   2.00      3      5     21
+core journeys (without J4): med=8ms  p95=24ms  p99=154ms  — the headline latency (B's J4 waits ≥ 1 s for its upload poll by design)
+
+all thresholds passed
+

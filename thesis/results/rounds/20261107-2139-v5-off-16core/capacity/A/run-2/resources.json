@@ -1,0 +1,286 @@
+{
+  "target": "a",
+  "namespace": "forum-dotnet",
+  "window": {
+    "start_ms": 1794101909065,
+    "end_ms": 1794102569065,
+    "scenario_s": 660,
+    "setup_s": 122.091
+  },
+  "window_s": 660,
+  "http_journeys": 146095,
+  "pods": {
+    "backend-85c54f9dd-2stg8": {
+      "class": "app",
+      "cpu_core_s": 301.867,
+      "mem_avg_mib": 197.4,
+      "mem_max_mib": 246.5
+    },
+    "backend-85c54f9dd-tqnbs": {
+      "class": "app",
+      "cpu_core_s": 305.326,
+      "mem_avg_mib": 210.0,
+      "mem_max_mib": 270.3
+    },
+    "frontend-56f5c59558-q5m2s": {
+      "class": "frontend",
+      "cpu_core_s": 0.244,
+      "mem_avg_mib": 50.6,
+      "mem_max_mib": 51.6
+    },
+    "minio-0": {
+      "class": "storage",
+      "cpu_core_s": 32.224,
+      "mem_avg_mib": 370.1,
+      "mem_max_mib": 419.0
+    },
+    "postgres-0": {
+      "class": "db",
+      "cpu_core_s": 399.652,
+      "mem_avg_mib": 358.5,
+      "mem_max_mib": 506.3
+    },
+    "rabbitmq-0": {
+      "class": "bus",
+      "cpu_core_s": 85.927,
+      "mem_avg_mib": 180.7,
+      "mem_max_mib": 251.1
+    }
+  },
+  "classes": {
+    "app": {
+      "pods": 2,
+      "cpu_core_s": 607.193,
+      "mem_avg_mib": 407.4,
+      "mem_max_mib": 516.8,
+      "cpu_ms_per_journey": 4.1562,
+      "avg_cores": 0.92,
+      "idle_avg_cores": 0.056,
+      "marginal_cpu_ms_per_journey": 3.9032
+    },
+    "frontend": {
+      "pods": 1,
+      "cpu_core_s": 0.244,
+      "mem_avg_mib": 50.6,
+      "mem_max_mib": 51.6,
+      "cpu_ms_per_journey": 0.0017,
+      "avg_cores": 0.0004,
+      "idle_avg_cores": 0.0001,
+      "marginal_cpu_ms_per_journey": 0.0012
+    },
+    "storage": {
+      "pods": 1,
+      "cpu_core_s": 32.224,
+      "mem_avg_mib": 370.1,
+      "mem_max_mib": 419.0,
+      "cpu_ms_per_journey": 0.2206,
+      "avg_cores": 0.0488,
+      "idle_avg_cores": 0.0004,
+      "marginal_cpu_ms_per_journey": 0.2188
+    },
+    "db": {
+      "pods": 1,
+      "cpu_core_s": 399.652,
+      "mem_avg_mib": 358.5,
+      "mem_max_mib": 506.3,
+      "cpu_ms_per_journey": 2.7356,
+      "avg_cores": 0.6055,
+      "idle_avg_cores": 0.0,
+      "marginal_cpu_ms_per_journey": 2.7356
+    },
+    "bus": {
+      "pods": 1,
+      "cpu_core_s": 85.927,
+      "mem_avg_mib": 180.7,
+      "mem_max_mib": 251.1,
+      "cpu_ms_per_journey": 0.5882,
+      "avg_cores": 0.1302,
+      "idle_avg_cores": 0.124,
+      "marginal_cpu_ms_per_journey": 0.028
+    }
+  },
+  "namespace_total": {
+    "pods": 6,
+    "cpu_core_s": 1125.24,
+    "mem_avg_mib": 1367.3,
+    "mem_max_mib": 1744.8,
+    "cpu_ms_per_journey": 7.7021,
+    "avg_cores": 1.7049,
+    "idle_avg_cores": 0.1805,
+    "marginal_cpu_ms_per_journey": 6.8867
+  },
+  "ingress_nginx": {
+    "cpu_core_s": 138.993,
+    "cpu_ms_per_journey": 0.9514
+  },
+  "node_busy_cores_avg": 3.855,
+  "idle": {
+    "start_ms": 1794102619000.0,
+    "end_ms": 1794102649000.0,
+    "window_s": 30,
+    "classes": {
+      "db": {
+        "pods": 1,
+        "cpu_core_s": 0.0,
+        "avg_cores": 0.0
+      },
+      "bus": {
+        "pods": 1,
+        "cpu_core_s": 3.72,
+        "avg_cores": 0.124
+      },
+      "storage": {
+        "pods": 1,
+        "cpu_core_s": 0.012,
+        "avg_cores": 0.0004
+      },
+      "frontend": {
+        "pods": 1,
+        "cpu_core_s": 0.003,
+        "avg_cores": 0.0001
+      },
+      "app": {
+        "pods": 2,
+        "cpu_core_s": 1.679,
+        "avg_cores": 0.056
+      }
+    },
+    "namespace_avg_cores": 0.1805,
+    "ingress_nginx_avg_cores": 0.0027
+  },
+  "steps": [
+    {
+      "step": "c01",
+      "offered_jps": 25,
+      "vus": null,
+      "achieved_jps": 25,
+      "p95_ms": 20,
+      "failed_pct": 0,
+      "app_cores": 0.254,
+      "db_cores": 0.111,
+      "bus_cores": 0.12,
+      "ingress_cores": 0.038
+    },
+    {
+      "step": "c02",
+      "offered_jps": 50,
+      "vus": null,
+      "achieved_jps": 50,
+      "p95_ms": 17,
+      "failed_pct": 0,
+      "app_cores": 0.307,
+      "db_cores": 0.179,
+      "bus_cores": 0.103,
+      "ingress_cores": 0.06
+    },
+    {
+      "step": "c03",
+      "offered_jps": 100,
+      "vus": null,
+      "achieved_jps": 100,
+      "p95_ms": 11,
+      "failed_pct": 0,
+      "app_cores": 0.448,
+      "db_cores": 0.272,
+      "bus_cores": 0.055,
+      "ingress_cores": 0.094
+    },
+    {
+      "step": "c04",
+      "offered_jps": 150,
+      "vus": null,
+      "achieved_jps": 150,
+      "p95_ms": 10,
+      "failed_pct": 0,
+      "app_cores": 0.647,
+      "db_cores": 0.355,
+      "bus_cores": 0.134,
+      "ingress_cores": 0.133
+    },
+    {
+      "step": "c05",
+      "offered_jps": 200,
+      "vus": null,
+      "achieved_jps": 200,
+      "p95_ms": 10,
+      "failed_pct": 0,
+      "app_cores": 0.862,
+      "db_cores": 0.472,
+      "bus_cores": 0.116,
+      "ingress_cores": 0.183
+    },
+    {
+      "step": "c06",
+      "offered_jps": 250,
+      "vus": null,
+      "achieved_jps": 248.889,
+      "p95_ms": 164.54999999999927,
+      "failed_pct": 0,
+      "app_cores": 1.115,
+      "db_cores": 0.58,
+      "bus_cores": 0.143,
+      "ingress_cores": 0.227
+    },
+    {
+      "step": "c07",
+      "offered_jps": 300,
+      "vus": null,
+      "achieved_jps": 299.511,
+      "p95_ms": 209,
+      "failed_pct": 0,
+      "app_cores": 1.462,
+      "db_cores": 0.783,
+      "bus_cores": 0.162,
+      "ingress_cores": 0.274
+    },
+    {
+      "step": "c08",
+      "offered_jps": 350,
+      "vus": null,
+      "achieved_jps": 349.6,
+      "p95_ms": 283.25,
+      "failed_pct": 0,
+      "app_cores": 1.539,
+      "db_cores": 0.872,
+      "bus_cores": 0.165,
+      "ingress_cores": 0.328
+    },
+    {
+      "step": "c09",
+      "offered_jps": 400,
+      "vus": null,
+      "achieved_jps": 361.022,
+      "p95_ms": 1551,
+      "failed_pct": 0,
+      "app_cores": 1.289,
+      "db_cores": 1.001,
+      "bus_cores": 0.153,
+      "ingress_cores": 0.35
+    },
+    {
+      "step": "c10",
+      "offered_jps": 450,
+      "vus": null,
+      "achieved_jps": 347.178,
+      "p95_ms": 1943.5999999999985,
+      "failed_pct": 0,
+      "app_cores": 1.174,
+      "db_cores": 1.001,
+      "bus_cores": 0.145,
+      "ingress_cores": 0.341
+    },
+    {
+      "step": "c11",
+      "offered_jps": 500,
+      "vus": null,
+      "achieved_jps": 349.889,
+      "p95_ms": 1743.1499999999996,
+      "failed_pct": 0,
+      "app_cores": 1.166,
+      "db_cores": 1.001,
+      "bus_cores": 0.152,
+      "ingress_cores": 0.329
+    }
+  ],
+  "queried_at": 1794102694.0511086
+}

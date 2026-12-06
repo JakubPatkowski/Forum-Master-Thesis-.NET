@@ -1,0 +1,114 @@
+LAST SEEN   TYPE      REASON                         OBJECT                         MESSAGE
+53m         Normal    SuccessfulCreate               replicaset/gomx-5599f5b976     Created pod: gomx-5599f5b976-gnpl9
+53m         Normal    Scheduled                      pod/gomx-5599f5b976-gnpl9      Successfully assigned gomx/gomx-5599f5b976-gnpl9 to forum
+53m         Normal    Pulled                         pod/gomx-5599f5b976-gnpl9      Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+53m         Normal    Created                        pod/gomx-5599f5b976-gnpl9      Container created
+53m         Normal    Created                        pod/gomx-5599f5b976-gnpl9      Container created
+53m         Normal    Started                        pod/gomx-5599f5b976-gnpl9      Container started
+53m         Normal    Pulled                         pod/gomx-5599f5b976-gnpl9      Container image "gomx:bench" already present on machine and can be accessed by the pod
+53m         Normal    Started                        pod/gomx-5599f5b976-gnpl9      Container started
+52m         Warning   Unhealthy                      pod/gomx-5599f5b976-gnpl9      Startup probe failed: Get "http://10.244.133.138:8080/healthz": dial tcp 10.244.133.138:8080: connect: connection refused
+52m         Normal    SuccessfulDelete               replicaset/gomx-5599f5b976     Deleted pod: gomx-5599f5b976-gnpl9
+52m         Normal    Killing                        pod/gomx-5599f5b976-gnpl9      Stopping container gomx
+52m         Warning   Unhealthy                      pod/gomx-5599f5b976-gnpl9      Readiness probe failed: Get "http://10.244.133.138:8080/readyz": dial tcp 10.244.133.138:8080: connect: invalid argument
+52m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-gnpl9      Pod "gomx"/"gomx-5599f5b976-gnpl9" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+52m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-gnpl9      Pod "gomx"/"gomx-5599f5b976-gnpl9" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+52m         Normal    NoPods                         poddisruptionbudget/gomx-pdb   No matching pods found
+52m         Normal    SuccessfulCreate               replicaset/gomx-5599f5b976     Created pod: gomx-5599f5b976-mcpk5
+52m         Normal    Scheduled                      pod/gomx-5599f5b976-79r9j      Successfully assigned gomx/gomx-5599f5b976-79r9j to forum
+52m         Normal    SuccessfulCreate               replicaset/gomx-5599f5b976     Created pod: gomx-5599f5b976-79r9j
+52m         Normal    Scheduled                      pod/gomx-5599f5b976-mcpk5      Successfully assigned gomx/gomx-5599f5b976-mcpk5 to forum
+52m         Normal    Started                        pod/gomx-5599f5b976-79r9j      Container started
+52m         Normal    Created                        pod/gomx-5599f5b976-79r9j      Container created
+52m         Normal    Created                        pod/gomx-5599f5b976-79r9j      Container created
+52m         Normal    Started                        pod/gomx-5599f5b976-79r9j      Container started
+52m         Normal    Pulled                         pod/gomx-5599f5b976-79r9j      Container image "gomx:bench" already present on machine and can be accessed by the pod
+52m         Normal    Pulled                         pod/gomx-5599f5b976-79r9j      Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+52m         Normal    Started                        pod/gomx-5599f5b976-mcpk5      Container started
+52m         Normal    Created                        pod/gomx-5599f5b976-mcpk5      Container created
+52m         Normal    Pulled                         pod/gomx-5599f5b976-mcpk5      Container image "gomx:bench" already present on machine and can be accessed by the pod
+52m         Normal    Started                        pod/gomx-5599f5b976-mcpk5      Container started
+52m         Normal    Created                        pod/gomx-5599f5b976-mcpk5      Container created
+52m         Normal    Pulled                         pod/gomx-5599f5b976-mcpk5      Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+52m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-mcpk5      Pod "gomx"/"gomx-5599f5b976-mcpk5" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+35m         Normal    SuccessfulDelete               replicaset/gomx-5599f5b976     Deleted pod: gomx-5599f5b976-79r9j
+35m         Normal    Killing                        pod/gomx-5599f5b976-mcpk5      Stopping container gomx
+35m         Normal    SuccessfulDelete               replicaset/gomx-5599f5b976     Deleted pod: gomx-5599f5b976-mcpk5
+35m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-79r9j      Pod "gomx"/"gomx-5599f5b976-79r9j" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+35m         Normal    Killing                        pod/gomx-5599f5b976-79r9j      Stopping container gomx
+35m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-79r9j      Pod "gomx"/"gomx-5599f5b976-79r9j" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+35m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-mcpk5      Pod "gomx"/"gomx-5599f5b976-mcpk5" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+22m         Normal    Scheduled                      pod/gomx-5599f5b976-fsqjg      Successfully assigned gomx/gomx-5599f5b976-fsqjg to forum
+22m         Normal    Pulled                         pod/gomx-5599f5b976-fsqjg      Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+22m         Normal    SuccessfulCreate               replicaset/gomx-5599f5b976     Created pod: gomx-5599f5b976-fsqjg
+22m         Normal    Created                        pod/gomx-5599f5b976-fsqjg      Container created
+22m         Normal    Pulled                         pod/gomx-5599f5b976-fsqjg      Container image "gomx:bench" already present on machine and can be accessed by the pod
+22m         Normal    Started                        pod/gomx-5599f5b976-fsqjg      Container started
+22m         Normal    Started                        pod/gomx-5599f5b976-fsqjg      Container started
+22m         Normal    Created                        pod/gomx-5599f5b976-fsqjg      Container created
+22m         Warning   Unhealthy                      pod/gomx-5599f5b976-fsqjg      Startup probe failed: Get "http://10.244.133.183:8080/healthz": dial tcp 10.244.133.183:8080: connect: connection refused
+22m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-fsqjg      Pod "gomx"/"gomx-5599f5b976-fsqjg" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+22m         Normal    SuccessfulDelete               replicaset/gomx-5599f5b976     Deleted pod: gomx-5599f5b976-fsqjg
+22m         Normal    Killing                        pod/gomx-5599f5b976-fsqjg      Stopping container gomx
+22m         Warning   Unhealthy                      pod/gomx-5599f5b976-fsqjg      Readiness probe failed: Get "http://10.244.133.183:8080/readyz": dial tcp 10.244.133.183:8080: connect: invalid argument
+22m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-fsqjg      Pod "gomx"/"gomx-5599f5b976-fsqjg" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+22m         Normal    Scheduled                      pod/gomx-5599f5b976-7b9mz      Successfully assigned gomx/gomx-5599f5b976-7b9mz to forum
+22m         Normal    SuccessfulCreate               replicaset/gomx-5599f5b976     Created pod: gomx-5599f5b976-7b9mz
+22m         Normal    SuccessfulCreate               replicaset/gomx-5599f5b976     Created pod: gomx-5599f5b976-nwsnn
+22m         Normal    Scheduled                      pod/gomx-5599f5b976-nwsnn      Successfully assigned gomx/gomx-5599f5b976-nwsnn to forum
+21m         Normal    Pulled                         pod/gomx-5599f5b976-nwsnn      Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+21m         Normal    Created                        pod/gomx-5599f5b976-nwsnn      Container created
+21m         Normal    Started                        pod/gomx-5599f5b976-7b9mz      Container started
+21m         Normal    Pulled                         pod/gomx-5599f5b976-7b9mz      Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+21m         Normal    Created                        pod/gomx-5599f5b976-7b9mz      Container created
+21m         Normal    Started                        pod/gomx-5599f5b976-nwsnn      Container started
+21m         Normal    Created                        pod/gomx-5599f5b976-nwsnn      Container created
+21m         Normal    Pulled                         pod/gomx-5599f5b976-nwsnn      Container image "gomx:bench" already present on machine and can be accessed by the pod
+21m         Normal    Started                        pod/gomx-5599f5b976-nwsnn      Container started
+21m         Normal    Pulled                         pod/gomx-5599f5b976-7b9mz      Container image "gomx:bench" already present on machine and can be accessed by the pod
+21m         Normal    Created                        pod/gomx-5599f5b976-7b9mz      Container created
+21m         Normal    Started                        pod/gomx-5599f5b976-7b9mz      Container started
+10m         Normal    Killing                        pod/gomx-5599f5b976-7b9mz      Stopping container gomx
+10m         Normal    ScalingReplicaSet              deployment/gomx                Scaled down replica set gomx-5599f5b976 from 2 to 0
+10m         Normal    Killing                        pod/gomx-5599f5b976-nwsnn      Stopping container gomx
+10m         Normal    SuccessfulDelete               replicaset/gomx-5599f5b976     Deleted pod: gomx-5599f5b976-nwsnn
+10m         Normal    SuccessfulDelete               replicaset/gomx-5599f5b976     Deleted pod: gomx-5599f5b976-7b9mz
+10m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-nwsnn      Pod "gomx"/"gomx-5599f5b976-nwsnn" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+10m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-7b9mz      Pod "gomx"/"gomx-5599f5b976-7b9mz" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+10m         Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-7b9mz      Pod "gomx"/"gomx-5599f5b976-7b9mz" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+10m         Normal    SuccessfulCreate               replicaset/gomx-5599f5b976     Created pod: gomx-5599f5b976-cpb6r
+10m         Normal    Created                        pod/gomx-5599f5b976-cpb6r      Container created
+10m         Normal    ScalingReplicaSet              deployment/gomx                Scaled up replica set gomx-5599f5b976 from 0 to 1
+10m         Normal    Scheduled                      pod/gomx-5599f5b976-cpb6r      Successfully assigned gomx/gomx-5599f5b976-cpb6r to forum
+10m         Normal    Started                        pod/gomx-5599f5b976-cpb6r      Container started
+10m         Normal    Pulled                         pod/gomx-5599f5b976-cpb6r      Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+10m         Normal    Started                        pod/gomx-5599f5b976-cpb6r      Container started
+10m         Normal    Created                        pod/gomx-5599f5b976-cpb6r      Container created
+10m         Normal    Pulled                         pod/gomx-5599f5b976-cpb6r      Container image "gomx:bench" already present on machine and can be accessed by the pod
+9m58s       Warning   Unhealthy                      pod/gomx-5599f5b976-cpb6r      Startup probe failed: Get "http://10.244.133.147:8080/healthz": dial tcp 10.244.133.147:8080: connect: connection refused
+9m48s       Normal    ScalingReplicaSet              deployment/gomx                Scaled down replica set gomx-5599f5b976 from 1 to 0
+9m48s       Normal    SuccessfulDelete               replicaset/gomx-5599f5b976     Deleted pod: gomx-5599f5b976-cpb6r
+9m46s       Normal    Killing                        pod/gomx-5599f5b976-cpb6r      Stopping container gomx
+9m42s       Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-cpb6r      Pod "gomx"/"gomx-5599f5b976-cpb6r" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+9m42s       Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-cpb6r      Pod "gomx"/"gomx-5599f5b976-cpb6r" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+9m42s       Normal    NoPods                         poddisruptionbudget/gomx       No matching pods found
+9m41s       Normal    Created                        pod/gomx-5599f5b976-5k7wh      Container created
+9m41s       Normal    SuccessfulCreate               replicaset/gomx-5599f5b976     Created pod: gomx-5599f5b976-bndtw
+9m41s       Normal    ScalingReplicaSet              deployment/gomx                Scaled up replica set gomx-5599f5b976 from 0 to 2
+9m41s       Normal    Started                        pod/gomx-5599f5b976-bndtw      Container started
+9m41s       Normal    Started                        pod/gomx-5599f5b976-5k7wh      Container started
+9m41s       Normal    Scheduled                      pod/gomx-5599f5b976-5k7wh      Successfully assigned gomx/gomx-5599f5b976-5k7wh to forum
+9m41s       Normal    Pulled                         pod/gomx-5599f5b976-5k7wh      Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+9m41s       Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-5k7wh      Pod "gomx"/"gomx-5599f5b976-5k7wh" matches multiple PodDisruptionBudgets.  Chose "gomx-pdb" arbitrarily.
+9m41s       Normal    SuccessfulCreate               replicaset/gomx-5599f5b976     Created pod: gomx-5599f5b976-5k7wh
+9m41s       Normal    Scheduled                      pod/gomx-5599f5b976-bndtw      Successfully assigned gomx/gomx-5599f5b976-bndtw to forum
+9m41s       Normal    Pulled                         pod/gomx-5599f5b976-bndtw      Container image "docker.io/library/busybox:1.36" already present on machine and can be accessed by the pod
+9m41s       Normal    Created                        pod/gomx-5599f5b976-bndtw      Container created
+9m40s       Normal    Started                        pod/gomx-5599f5b976-5k7wh      Container started
+9m40s       Normal    Pulled                         pod/gomx-5599f5b976-5k7wh      Container image "gomx:bench" already present on machine and can be accessed by the pod
+9m40s       Normal    Created                        pod/gomx-5599f5b976-5k7wh      Container created
+9m40s       Normal    Pulled                         pod/gomx-5599f5b976-bndtw      Container image "gomx:bench" already present on machine and can be accessed by the pod
+9m40s       Normal    Created                        pod/gomx-5599f5b976-bndtw      Container created
+9m40s       Normal    Started                        pod/gomx-5599f5b976-bndtw      Container started
+9m30s       Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-bndtw      Pod "gomx"/"gomx-5599f5b976-bndtw" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.
+9m30s       Warning   MultiplePodDisruptionBudgets   pod/gomx-5599f5b976-5k7wh      Pod "gomx"/"gomx-5599f5b976-5k7wh" matches multiple PodDisruptionBudgets.  Chose "gomx" arbitrarily.

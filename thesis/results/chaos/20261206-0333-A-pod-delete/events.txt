@@ -1,0 +1,166 @@
+LAST SEEN   TYPE      REASON              OBJECT                          MESSAGE
+55m         Normal    Scheduled           pod/backend-7bbc7656bf-tvncf    Successfully assigned forum-dotnet/backend-7bbc7656bf-tvncf to forum
+9m46s       Normal    Scheduled           pod/db-seed-benchmark-plsms     Successfully assigned forum-dotnet/db-seed-benchmark-plsms to forum
+30m         Normal    Scheduled           pod/backend-6bfd4c8958-mcl7t    Successfully assigned forum-dotnet/backend-6bfd4c8958-mcl7t to forum
+10m         Normal    Scheduled           pod/backend-6bfd4c8958-bnnqt    Successfully assigned forum-dotnet/backend-6bfd4c8958-bnnqt to forum
+60m         Normal    Scheduled           pod/backend-547496f5c-bjzgq     Successfully assigned forum-dotnet/backend-547496f5c-bjzgq to forum
+60m         Normal    Scheduled           pod/backend-547496f5c-kjttp     Successfully assigned forum-dotnet/backend-547496f5c-kjttp to forum
+35m         Normal    Scheduled           pod/backend-7bbc7656bf-6b4df    Successfully assigned forum-dotnet/backend-7bbc7656bf-6b4df to forum
+34m         Normal    Scheduled           pod/backend-6bfd4c8958-rnvhm    Successfully assigned forum-dotnet/backend-6bfd4c8958-rnvhm to forum
+10m         Normal    Scheduled           pod/backend-6bfd4c8958-b65bz    Successfully assigned forum-dotnet/backend-6bfd4c8958-b65bz to forum
+59m         Normal    Scheduled           pod/backend-7bbc7656bf-h4l7s    Successfully assigned forum-dotnet/backend-7bbc7656bf-h4l7s to forum
+34m         Normal    Scheduled           pod/db-seed-benchmark-clcqn     Successfully assigned forum-dotnet/db-seed-benchmark-clcqn to forum
+60m         Normal    Scheduled           pod/db-seed-benchmark-7p92f     Successfully assigned forum-dotnet/db-seed-benchmark-7p92f to forum
+9m10s       Normal    Scheduled           pod/backend-788c59fdfd-wqr9v    Successfully assigned forum-dotnet/backend-788c59fdfd-wqr9v to forum
+59m         Normal    Scheduled           pod/backend-7bbc7656bf-kcqfp    Successfully assigned forum-dotnet/backend-7bbc7656bf-kcqfp to forum
+34m         Normal    Scheduled           pod/backend-6bfd4c8958-7bs5b    Successfully assigned forum-dotnet/backend-6bfd4c8958-7bs5b to forum
+2m20s       Normal    Scheduled           pod/backend-788c59fdfd-wmmjn    Successfully assigned forum-dotnet/backend-788c59fdfd-wmmjn to forum
+9m23s       Normal    Scheduled           pod/backend-788c59fdfd-mkjmg    Successfully assigned forum-dotnet/backend-788c59fdfd-mkjmg to forum
+35m         Normal    Scheduled           pod/backend-7bbc7656bf-nw5rk    Successfully assigned forum-dotnet/backend-7bbc7656bf-nw5rk to forum
+52m         Normal    Scheduled           pod/backend-7bbc7656bf-qsjvd    Successfully assigned forum-dotnet/backend-7bbc7656bf-qsjvd to forum
+5m21s       Normal    Scheduled           pod/backend-788c59fdfd-swsqh    Successfully assigned forum-dotnet/backend-788c59fdfd-swsqh to forum
+27m         Normal    Scheduled           pod/backend-6bfd4c8958-9kmjd    Successfully assigned forum-dotnet/backend-6bfd4c8958-9kmjd to forum
+60m         Normal    Started             pod/backend-547496f5c-bjzgq     Container started
+60m         Normal    Pulled              pod/backend-547496f5c-bjzgq     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+60m         Normal    Created             pod/backend-547496f5c-bjzgq     Container created
+60m         Normal    SuccessfulCreate    replicaset/backend-547496f5c    Created pod: backend-547496f5c-bjzgq
+60m         Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-547496f5c from 0 to 1
+60m         Normal    SuccessfulCreate    replicaset/backend-547496f5c    Created pod: backend-547496f5c-kjttp
+60m         Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-fb6cfb576 from 2 to 1
+60m         Normal    SuccessfulDelete    replicaset/backend-fb6cfb576    Deleted pod: backend-fb6cfb576-2pbn7
+60m         Normal    Killing             pod/backend-fb6cfb576-2pbn7     Stopping container backend
+60m         Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-547496f5c from 1 to 2
+60m         Normal    Started             pod/backend-547496f5c-kjttp     Container started
+60m         Normal    Pulled              pod/backend-547496f5c-kjttp     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+60m         Normal    Created             pod/backend-547496f5c-kjttp     Container created
+60m         Normal    SuccessfulDelete    replicaset/backend-fb6cfb576    Deleted pod: backend-fb6cfb576-6zdv5
+60m         Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-fb6cfb576 from 1 to 0
+60m         Normal    Killing             pod/backend-fb6cfb576-6zdv5     Stopping container backend
+60m         Normal    SuccessfulCreate    job/db-seed-benchmark           Created pod: db-seed-benchmark-7p92f
+60m         Normal    Started             pod/db-seed-benchmark-7p92f     Container started
+60m         Normal    Created             pod/db-seed-benchmark-7p92f     Container created
+60m         Normal    Pulled              pod/db-seed-benchmark-7p92f     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+59m         Normal    Completed           job/db-seed-benchmark           Job completed
+59m         Normal    SuccessfulCreate    replicaset/backend-7bbc7656bf   Created pod: backend-7bbc7656bf-kcqfp
+59m         Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-7bbc7656bf from 0 to 1
+59m         Normal    Created             pod/backend-7bbc7656bf-kcqfp    Container created
+59m         Normal    Pulled              pod/backend-7bbc7656bf-kcqfp    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+59m         Normal    Started             pod/backend-7bbc7656bf-kcqfp    Container started
+59m         Normal    SuccessfulCreate    replicaset/backend-7bbc7656bf   Created pod: backend-7bbc7656bf-h4l7s
+59m         Normal    Pulled              pod/backend-7bbc7656bf-h4l7s    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+59m         Normal    Created             pod/backend-7bbc7656bf-h4l7s    Container created
+59m         Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-547496f5c from 2 to 1
+59m         Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-7bbc7656bf from 1 to 2
+59m         Normal    Killing             pod/backend-547496f5c-kjttp     Stopping container backend
+59m         Normal    SuccessfulDelete    replicaset/backend-547496f5c    Deleted pod: backend-547496f5c-kjttp
+59m         Normal    Started             pod/backend-7bbc7656bf-h4l7s    Container started
+59m         Normal    Killing             pod/backend-547496f5c-bjzgq     Stopping container backend
+59m         Normal    SuccessfulDelete    replicaset/backend-547496f5c    Deleted pod: backend-547496f5c-bjzgq
+59m         Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-547496f5c from 1 to 0
+55m         Normal    Killing             pod/backend-7bbc7656bf-h4l7s    Stopping container backend
+55m         Normal    SuccessfulCreate    replicaset/backend-7bbc7656bf   Created pod: backend-7bbc7656bf-tvncf
+55m         Normal    Pulled              pod/backend-7bbc7656bf-tvncf    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+55m         Normal    Created             pod/backend-7bbc7656bf-tvncf    Container created
+55m         Normal    Started             pod/backend-7bbc7656bf-tvncf    Container started
+55m         Warning   Unhealthy           pod/backend-7bbc7656bf-h4l7s    Readiness probe failed: Get "http://10.244.133.178:8080/health/ready": dial tcp 10.244.133.178:8080: connect: connection refused
+52m         Normal    SuccessfulCreate    replicaset/backend-7bbc7656bf   Created pod: backend-7bbc7656bf-qsjvd
+52m         Normal    Killing             pod/backend-7bbc7656bf-kcqfp    Stopping container backend
+52m         Normal    Pulled              pod/backend-7bbc7656bf-qsjvd    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+52m         Normal    Created             pod/backend-7bbc7656bf-qsjvd    Container created
+52m         Normal    Started             pod/backend-7bbc7656bf-qsjvd    Container started
+52m         Warning   Unhealthy           pod/backend-7bbc7656bf-kcqfp    Readiness probe failed: Get "http://10.244.133.188:8080/health/ready": dial tcp 10.244.133.188:8080: connect: connection refused
+48m         Normal    Killing             pod/backend-7bbc7656bf-qsjvd    Stopping container backend
+48m         Normal    Killing             pod/backend-7bbc7656bf-tvncf    Stopping container backend
+48m         Normal    SuccessfulDelete    replicaset/backend-7bbc7656bf   Deleted pod: backend-7bbc7656bf-qsjvd
+48m         Normal    SuccessfulDelete    replicaset/backend-7bbc7656bf   Deleted pod: backend-7bbc7656bf-tvncf
+48m         Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-7bbc7656bf from 2 to 0
+35m         Normal    Pulled              pod/backend-7bbc7656bf-nw5rk    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+35m         Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-7bbc7656bf from 0 to 2
+35m         Normal    SuccessfulCreate    replicaset/backend-7bbc7656bf   Created pod: backend-7bbc7656bf-nw5rk
+35m         Normal    SuccessfulCreate    replicaset/backend-7bbc7656bf   Created pod: backend-7bbc7656bf-6b4df
+35m         Normal    Created             pod/backend-7bbc7656bf-6b4df    Container created
+35m         Normal    Started             pod/backend-7bbc7656bf-nw5rk    Container started
+35m         Normal    Pulled              pod/backend-7bbc7656bf-6b4df    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+35m         Normal    Created             pod/backend-7bbc7656bf-nw5rk    Container created
+35m         Normal    Started             pod/backend-7bbc7656bf-6b4df    Container started
+34m         Normal    Started             pod/db-seed-benchmark-clcqn     Container started
+34m         Normal    SuccessfulCreate    job/db-seed-benchmark           Created pod: db-seed-benchmark-clcqn
+34m         Normal    Created             pod/db-seed-benchmark-clcqn     Container created
+34m         Normal    Pulled              pod/db-seed-benchmark-clcqn     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+34m         Normal    Completed           job/db-seed-benchmark           Job completed
+34m         Normal    Started             pod/backend-6bfd4c8958-rnvhm    Container started
+34m         Normal    Created             pod/backend-6bfd4c8958-rnvhm    Container created
+34m         Normal    Pulled              pod/backend-6bfd4c8958-rnvhm    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+34m         Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-6bfd4c8958 from 0 to 1
+34m         Normal    SuccessfulCreate    replicaset/backend-6bfd4c8958   Created pod: backend-6bfd4c8958-rnvhm
+34m         Normal    Killing             pod/backend-7bbc7656bf-nw5rk    Stopping container backend
+34m         Normal    Created             pod/backend-6bfd4c8958-7bs5b    Container created
+34m         Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-7bbc7656bf from 2 to 1
+34m         Normal    SuccessfulCreate    replicaset/backend-6bfd4c8958   Created pod: backend-6bfd4c8958-7bs5b
+34m         Normal    Pulled              pod/backend-6bfd4c8958-7bs5b    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+34m         Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-6bfd4c8958 from 1 to 2
+34m         Normal    SuccessfulDelete    replicaset/backend-7bbc7656bf   Deleted pod: backend-7bbc7656bf-nw5rk
+34m         Normal    Started             pod/backend-6bfd4c8958-7bs5b    Container started
+34m         Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-7bbc7656bf from 1 to 0
+34m         Normal    Killing             pod/backend-7bbc7656bf-6b4df    Stopping container backend
+34m         Normal    SuccessfulDelete    replicaset/backend-7bbc7656bf   Deleted pod: backend-7bbc7656bf-6b4df
+30m         Normal    Killing             pod/backend-6bfd4c8958-7bs5b    Stopping container backend
+30m         Normal    SuccessfulCreate    replicaset/backend-6bfd4c8958   Created pod: backend-6bfd4c8958-mcl7t
+30m         Normal    Started             pod/backend-6bfd4c8958-mcl7t    Container started
+30m         Normal    Created             pod/backend-6bfd4c8958-mcl7t    Container created
+30m         Normal    Pulled              pod/backend-6bfd4c8958-mcl7t    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+30m         Warning   Unhealthy           pod/backend-6bfd4c8958-7bs5b    Readiness probe failed: Get "http://10.244.133.145:8080/health/ready": dial tcp 10.244.133.145:8080: connect: connection refused
+27m         Normal    Killing             pod/backend-6bfd4c8958-mcl7t    Stopping container backend
+27m         Normal    SuccessfulCreate    replicaset/backend-6bfd4c8958   Created pod: backend-6bfd4c8958-9kmjd
+27m         Normal    Pulled              pod/backend-6bfd4c8958-9kmjd    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+27m         Normal    Created             pod/backend-6bfd4c8958-9kmjd    Container created
+27m         Normal    Started             pod/backend-6bfd4c8958-9kmjd    Container started
+27m         Warning   Unhealthy           pod/backend-6bfd4c8958-mcl7t    Readiness probe failed: Get "http://10.244.133.187:8080/health/ready": dial tcp 10.244.133.187:8080: connect: connection refused
+23m         Normal    SuccessfulDelete    replicaset/backend-6bfd4c8958   Deleted pod: backend-6bfd4c8958-rnvhm
+23m         Normal    SuccessfulDelete    replicaset/backend-6bfd4c8958   Deleted pod: backend-6bfd4c8958-9kmjd
+23m         Normal    Killing             pod/backend-6bfd4c8958-rnvhm    Stopping container backend
+23m         Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-6bfd4c8958 from 2 to 0
+23m         Normal    Killing             pod/backend-6bfd4c8958-9kmjd    Stopping container backend
+22m         Normal    NoPods              poddisruptionbudget/backend     No matching pods found
+10m         Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-6bfd4c8958 from 0 to 2
+10m         Normal    SuccessfulCreate    replicaset/backend-6bfd4c8958   Created pod: backend-6bfd4c8958-bnnqt
+10m         Normal    SuccessfulCreate    replicaset/backend-6bfd4c8958   Created pod: backend-6bfd4c8958-b65bz
+10m         Normal    Started             pod/backend-6bfd4c8958-b65bz    Container started
+10m         Normal    Started             pod/backend-6bfd4c8958-bnnqt    Container started
+10m         Normal    Created             pod/backend-6bfd4c8958-bnnqt    Container created
+10m         Normal    Pulled              pod/backend-6bfd4c8958-bnnqt    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+10m         Normal    Created             pod/backend-6bfd4c8958-b65bz    Container created
+10m         Normal    Pulled              pod/backend-6bfd4c8958-b65bz    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+9m47s       Normal    Pulled              pod/db-seed-benchmark-plsms     Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+9m47s       Normal    Created             pod/db-seed-benchmark-plsms     Container created
+9m47s       Normal    Started             pod/db-seed-benchmark-plsms     Container started
+9m47s       Normal    SuccessfulCreate    job/db-seed-benchmark           Created pod: db-seed-benchmark-plsms
+9m26s       Normal    Completed           job/db-seed-benchmark           Job completed
+9m24s       Normal    SuccessfulCreate    replicaset/backend-788c59fdfd   Created pod: backend-788c59fdfd-mkjmg
+9m24s       Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-788c59fdfd from 0 to 1
+9m23s       Normal    Pulled              pod/backend-788c59fdfd-mkjmg    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+9m23s       Normal    Started             pod/backend-788c59fdfd-mkjmg    Container started
+9m23s       Normal    Created             pod/backend-788c59fdfd-mkjmg    Container created
+9m11s       Normal    Killing             pod/backend-6bfd4c8958-bnnqt    Stopping container backend
+9m11s       Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-6bfd4c8958 from 2 to 1
+9m11s       Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-788c59fdfd from 1 to 2
+9m11s       Normal    SuccessfulDelete    replicaset/backend-6bfd4c8958   Deleted pod: backend-6bfd4c8958-bnnqt
+9m11s       Normal    SuccessfulCreate    replicaset/backend-788c59fdfd   Created pod: backend-788c59fdfd-wqr9v
+9m10s       Normal    Created             pod/backend-788c59fdfd-wqr9v    Container created
+9m10s       Normal    Pulled              pod/backend-788c59fdfd-wqr9v    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+9m10s       Normal    Started             pod/backend-788c59fdfd-wqr9v    Container started
+8m59s       Normal    ScalingReplicaSet   deployment/backend              Scaled down replica set backend-6bfd4c8958 from 1 to 0
+8m59s       Normal    Killing             pod/backend-6bfd4c8958-b65bz    Stopping container backend
+8m59s       Normal    SuccessfulDelete    replicaset/backend-6bfd4c8958   Deleted pod: backend-6bfd4c8958-b65bz
+5m21s       Normal    Created             pod/backend-788c59fdfd-swsqh    Container created
+5m21s       Normal    Started             pod/backend-788c59fdfd-swsqh    Container started
+5m21s       Normal    Pulled              pod/backend-788c59fdfd-swsqh    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+5m21s       Normal    SuccessfulCreate    replicaset/backend-788c59fdfd   Created pod: backend-788c59fdfd-swsqh
+5m21s       Normal    Killing             pod/backend-788c59fdfd-mkjmg    Stopping container backend
+4m51s       Warning   Unhealthy           pod/backend-788c59fdfd-mkjmg    Readiness probe failed: Get "http://10.244.133.136:8080/health/ready": dial tcp 10.244.133.136:8080: connect: connection refused
+2m21s       Normal    Killing             pod/backend-788c59fdfd-swsqh    Stopping container backend
+2m21s       Normal    SuccessfulCreate    replicaset/backend-788c59fdfd   Created pod: backend-788c59fdfd-wmmjn
+2m20s       Normal    Started             pod/backend-788c59fdfd-wmmjn    Container started
+2m20s       Normal    Created             pod/backend-788c59fdfd-wmmjn    Container created
+2m20s       Normal    Pulled              pod/backend-788c59fdfd-wmmjn    Container image "forum-dotnet-api:git-1ae3c46" already present on machine and can be accessed by the pod
+119s        Warning   Unhealthy           pod/backend-788c59fdfd-swsqh    Readiness probe failed: Get "http://10.244.133.148:8080/health/ready": dial tcp 10.244.133.148:8080: connect: connection refused

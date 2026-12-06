@@ -1,0 +1,34 @@
+
+target=b  profile=warmup  mix=v2  harness=h7-2026-11-06  base=https://gomx.local  reads=anonymous  htmx=boosted
+http_reqs=1429  p95=7ms  p99=13ms  failed=0.00%  checks_failed=0 (0.00%)  (scenario 60s, setup excluded)
+
+endpoint          count    avg    med  p(95)  p(99)    max      ok  failed
+login                 2     19     19     21     21     21       0       0
+communities         123      2      2      2      3      3     123       0
+space_page          462      3      3      4      6     14     462       0
+space_feed          132      3      3      4      5      8     132       0
+thread              280      3      3      4      8     16     280       0
+search              175      7      6     10     13     15     175       0
+profile              46      2      2      3      4      4      46       0
+comment_create       48      4      4      7      9     10      48       0
+vote                 34      4      3      7     12     14      34       0
+upload               14     18     13     39     61     67      14       0
+upload_poll          14      2      1      2      2      2      14       0
+thread_create        14      5      5      6      6      6      14       0
+dm_send              11      5      5      6      6      6      11       0
+setup                74      3      3      5      9     12       0       0
+
+journey    count   /sec    med  p(95)  p(99)   (duration ms; /sec over the scenario window)
+J1           462   7.70      4     10     12
+J2           280   4.67      3      4     16
+J3            48   0.80      4      7     10
+J4            14   0.23    172    198    220
+J5            34   0.57      4      7     12
+J6           175   2.92      6     10     22
+J7            46   0.77      3      4      5
+J9            11   0.18      6      6      6
+nav          123   2.05      2      3      3
+core journeys (without J4): med=3ms  p95=9ms  p99=14ms  — the headline latency (B's J4 waits ≥ 1 s for its upload poll by design)
+
+all thresholds passed
+

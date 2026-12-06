@@ -1,0 +1,157 @@
+{
+ "ALL": {
+  "core_incl_tests": {
+   "files": 307,
+   "nloc": 35370,
+   "functions": 2734,
+   "ccn_sum": 8499,
+   "ccn_gt10": 89,
+   "max_ccn": 40,
+   "ccn_per_kloc": 240.3,
+   "share_ccn_gt10_pct": 3.26,
+   "avg_ccn": 3.11
+  },
+  "prod_only": {
+   "files": 189,
+   "nloc": 22307,
+   "functions": 1834,
+   "ccn_sum": 5257,
+   "ccn_gt10": 39,
+   "max_ccn": 27,
+   "max_fn": "shared/providers/provide-shortcuts.ts:52 (anonymous)",
+   "ccn_per_kloc": 235.7,
+   "share_ccn_gt10_pct": 2.13,
+   "avg_ccn": 2.87
+  },
+  "tests_only": {
+   "files": 118,
+   "nloc": 13063,
+   "functions": 900,
+   "ccn_sum": 3242,
+   "ccn_gt10": 50,
+   "max_ccn": 40,
+   "max_fn": "app/forum/shared/postgres/postgres_test.go:109 anonymous__2",
+   "ccn_per_kloc": 248.2,
+   "share_ccn_gt10_pct": 5.56,
+   "avg_ccn": 3.6
+  }
+ },
+ "Go": {
+  "core_incl_tests": {
+   "files": 237,
+   "nloc": 28827,
+   "functions": 2113,
+   "ccn_sum": 6877,
+   "ccn_gt10": 75,
+   "max_ccn": 40,
+   "ccn_per_kloc": 238.6,
+   "share_ccn_gt10_pct": 3.55,
+   "avg_ccn": 3.25
+  },
+  "prod_only": {
+   "files": 134,
+   "nloc": 16642,
+   "functions": 1298,
+   "ccn_sum": 3735,
+   "ccn_gt10": 25,
+   "max_ccn": 20,
+   "max_fn": "app/forum/social/service.go:128 SendDirectMessage",
+   "ccn_per_kloc": 224.4,
+   "share_ccn_gt10_pct": 1.93,
+   "avg_ccn": 2.88
+  },
+  "tests_only": {
+   "files": 103,
+   "nloc": 12185,
+   "functions": 815,
+   "ccn_sum": 3142,
+   "ccn_gt10": 50,
+   "max_ccn": 40,
+   "max_fn": "app/forum/shared/postgres/postgres_test.go:109 anonymous__2",
+   "ccn_per_kloc": 257.9,
+   "share_ccn_gt10_pct": 6.13,
+   "avg_ccn": 3.86
+  }
+ },
+ "TypeScript": {
+  "core_incl_tests": {
+   "files": 70,
+   "nloc": 6543,
+   "functions": 621,
+   "ccn_sum": 1622,
+   "ccn_gt10": 14,
+   "max_ccn": 27,
+   "ccn_per_kloc": 247.9,
+   "share_ccn_gt10_pct": 2.25,
+   "avg_ccn": 2.61
+  },
+  "prod_only": {
+   "files": 55,
+   "nloc": 5665,
+   "functions": 536,
+   "ccn_sum": 1522,
+   "ccn_gt10": 14,
+   "max_ccn": 27,
+   "max_fn": "shared/providers/provide-shortcuts.ts:52 (anonymous)",
+   "ccn_per_kloc": 268.7,
+   "share_ccn_gt10_pct": 2.61,
+   "avg_ccn": 2.84
+  },
+  "tests_only": {
+   "files": 15,
+   "nloc": 878,
+   "functions": 85,
+   "ccn_sum": 100,
+   "ccn_gt10": 0,
+   "max_ccn": 3,
+   "max_fn": "shared/providers/provide-confirm.test.ts:22 (anonymous)",
+   "ccn_per_kloc": 113.9,
+   "share_ccn_gt10_pct": 0.0,
+   "avg_ccn": 1.18
+  }
+ },
+ "_skipped_non_lizard": 0,
+ "_top10_prod_ccn": [
+  [
+   27,
+   "shared/providers/provide-shortcuts.ts:52 (anonymous)"
+  ],
+  [
+   22,
+   "shared/providers/provide-passkey.ts:105 registerPasskey"
+  ],
+  [
+   20,
+   "app/forum/social/service.go:128 SendDirectMessage"
+  ],
+  [
+   19,
+   "shared/providers/provide-passkey.ts:206 loginWithPasskey"
+  ],
+  [
+   19,
+   "app/forum/web/live.go:111 onWSMessage"
+  ],
+  [
+   19,
+   "app/forum/web/i18n_errors.go:22 domainErrorKey"
+  ],
+  [
+   19,
+   "app/forum/inmem/content.go:451 ListCommentPage"
+  ],
+  [
+   17,
+   "shared/providers/provide-platform.ts:51 detectPlatform"
+  ],
+  [
+   17,
+   "app/forum/shared/seedbench.go:168 benchCommunities"
+  ],
+  [
+   17,
+   "app/forum/shared/postgres/content.go:308 ListCommunityPostsCursor"
+  ]
+ ],
+ "_lizard_version": "1.26.1"
+}
